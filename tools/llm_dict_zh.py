@@ -6,12 +6,16 @@ from pathlib import Path
 
 ap = argparse.ArgumentParser()
 ap.add_argument('dir'); ap.add_argument('shard', type=int); ap.add_argument('n', type=int); ap.add_argument('out')
-ap.add_argument('--model', default='Qwen/Qwen2.5-1.5B-Instruct'); ap.add_argument('--sample', type=int, default=0); ap.add_argument('--batch', type=int, default=16)
+ap.add_argument('--model', default='Qwen/Qwen2.5-1.5B-Instruct'); ap.add_argument('--common', default=''); ap.add_argument('--sample', type=int, default=0); ap.add_argument('--batch', type=int, default=16)
 a = ap.parse_args()
 
 rows, seen = [], set()
-for f in sorted(glob.glob(f'{a.dir}/*.json')):
-    for ks, rs, ss, *_ in json.load(open(f, encoding='utf-8')):
+# --common dict.json：常用词典里还没有中文释义的词条（第 5 项为空）
+src = [a.common] if a.common else sorted(glob.glob(f'{a.dir}/*.json'))
+for f in src:
+    for ks, rs, ss, *more in json.load(open(f, encoding='utf-8')):
+        if a.common and more[1:2] and more[1]:
+            continue
         key = (ks[0] if ks else rs[0]) + '|' + rs[0]
         if key in seen:
             continue

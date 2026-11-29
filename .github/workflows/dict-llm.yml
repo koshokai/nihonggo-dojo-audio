@@ -10,6 +10,10 @@ on:
       sample:
         description: 试跑条数（0 = 全部，分 20 片）
         default: '0'
+      common:
+        description: 只做常用词典 dict.json 里还没有中文的词条（结果放 dict-llm/common-<分片>.json）
+        type: boolean
+        default: false
 permissions:
   contents: write
 jobs:
@@ -30,7 +34,9 @@ jobs:
         with:
           repository: koshokai/nihonggo-dojo
           path: site
-          sparse-checkout: dict-more
+          sparse-checkout: |
+            dict-more
+            dict.json
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -44,6 +50,9 @@ jobs:
           M=$(basename "${{ inputs.model }}")
           if [ "${{ inputs.sample }}" != "0" ]; then
             python3 tools/llm_dict_zh.py site/dict-more 0 1 out/sample-$M.json --model "${{ inputs.model }}" --sample ${{ inputs.sample }}
+          elif [ "${{ inputs.common }}" = "true" ]; then
+            cp dict-llm/common-${{ matrix.shard }}.json out/ 2>/dev/null || true
+            python3 tools/llm_dict_zh.py site/dict-more ${{ matrix.shard }} 20 out/common-${{ matrix.shard }}.json --model "${{ inputs.model }}" --common site/dict.json || true
           else
             cp dict-llm/zh-${{ matrix.shard }}.json out/ 2>/dev/null || true
             timeout 20400 python3 tools/llm_dict_zh.py site/dict-more ${{ matrix.shard }} 20 out/zh-${{ matrix.shard }}.json --model "${{ inputs.model }}" || true
