@@ -1,0 +1,57 @@
+# 扩展词典（网站 dict-more/）的中文释义：英文释义用 opus-mt-en-zh（CC BY 4.0）机器翻译，结果放在 dict-mt/mt-zh-<分片>.json。在 Actions 页面手动运行。
+name: Dictionary Chinese (machine translation)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo
+          path: site
+          sparse-checkout: dict-more
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers sentencepiece sacremoses
+      - name: Translate
+        run: mkdir -p out && python3 tools/mt_dict_zh.py site/dict-more ${{ matrix.shard }} 16 out/mt-zh-${{ matrix.shard }}.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mt-${{ matrix.shard }}
+          path: out
+          retention-days: 3
+  commit:
+    needs: mt
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tools
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/art
+      - name: Commit
+        run: |
+          mkdir -p dict-mt && cp /tmp/art/*/mt-zh-*.json dict-mt/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse dict-mt
+          git diff --cached --quiet && exit 0
+          git commit -qm "dictionary: Chinese glosses by machine translation (opus-mt-en-zh)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
