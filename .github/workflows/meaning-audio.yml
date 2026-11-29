@@ -1,0 +1,88 @@
+# 通勤听力「意思」的母语录音：读 nihonggo-dojo-dev 的 tools/meaning_<语言>.json，生成 mean-<语言>/ 和 index-mean-<语言>.json，提交回本仓库。
+# ja = VOICEVOX（春日部つむぎ）、zh = MeloTTS、en = Kokoro。在 Actions 页面手动运行。
+name: Meaning audio (commute)
+on:
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 从 nihonggo-dojo-dev 的哪个分支取
+        required: false
+        default: wip-en
+permissions:
+  contents: write
+concurrency:
+  group: meaning-audio
+  cancel-in-progress: false
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        lang: [ja, zh, en]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+          sparse-checkout: /index-mean-*.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+          sparse-checkout: |
+            tools
+            lang
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.lang == 'zh' && '3.10' || '3.11' }}
+      - name: Install
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg espeak-ng
+          if [ "${{ matrix.lang }}" = ja ]; then
+            docker run -d --name voicevox --log-driver none -p 50021:50021 voicevox/voicevox_engine:cpu-latest > /dev/null
+            for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && break; sleep 3; done
+          elif [ "${{ matrix.lang }}" = zh ]; then
+            pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+            git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
+            pip install -q -e /tmp/MeloTTS numpy
+            python -m unidic download
+            python -c "import nltk; nltk.download('averaged_perceptron_tagger_eng', quiet=True); nltk.download('cmudict', quiet=True)"
+          else
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+            pip install -q "kokoro>=0.9" soundfile numpy
+          fi
+      - name: Generate
+        run: |
+          mkdir -p out
+          cp site/index-mean-${{ matrix.lang }}.json out/ 2>/dev/null || true
+          MEAN_OUT=$PWD/out python3 src/tools/gen_meaning_audio.py ${{ matrix.lang }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mean-${{ matrix.lang }}
+          path: out
+          retention-days: 2
+  commit:
+    needs: gen
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: /index-mean-*.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/art
+      - name: Merge and commit
+        run: |
+          for d in /tmp/art/*; do cp -r "$d/." .; done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse -A mean-ja mean-zh mean-en index-mean-*.json 2>/dev/null || git add --sparse -A .
+          git diff --cached --quiet && exit 0
+          git commit -qm "audio: commute meanings in the learner's own language (VOICEVOX / MeloTTS / Kokoro)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
