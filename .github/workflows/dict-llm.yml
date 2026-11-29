@@ -6,7 +6,7 @@ on:
     inputs:
       model:
         description: 模型
-        default: Qwen/Qwen2.5-1.5B-Instruct
+        default: Qwen/Qwen2.5-3B-Instruct
       sample:
         description: 试跑条数（0 = 全部，分 20 片）
         default: '0'

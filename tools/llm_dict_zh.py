@@ -31,7 +31,7 @@ from transformers import AutoModelForCausalLM, AutoTokenizer
 torch.set_num_threads(4)
 tok = AutoTokenizer.from_pretrained(a.model); tok.padding_side = 'left'
 model = AutoModelForCausalLM.from_pretrained(a.model, torch_dtype=torch.float32).eval()
-SYS = '你是日汉词典编辑。根据日语词条和英文释义，写出简洁准确的简体中文释义：只写释义本身，2–12 个字为宜，多个意思用「；」隔开，最多三个。不要解释，不要拼音，不要重复日语原词，不要英文。'
+SYS = '你是日汉词典编辑。根据日语词条和英文释义，写出简洁准确的简体中文释义：只写释义本身，2–12 个字为宜，多个意思用「；」隔开，最多三个。不要解释，不要拼音，不要重复日语原词，不要英文。年号、人名、地名、外来食物等专有名词：写中文通用名称；没有通用译名时直接用原词的汉字或音译，并在括号里注明类别，例如「平治（日本年号）」。'
 def prompt(ks, rs, ss):
     en = ' / '.join('; '.join(s[:3]) for s in ss[:2])
     w = ks[0] if ks else rs[0]
