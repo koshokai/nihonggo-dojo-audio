@@ -1,0 +1,77 @@
+# 扩展词典（网站 dict-more/）的中文释义：Qwen2.5-Instruct（Apache 2.0）看日语原词、读音和英文释义写中文。结果放在 dict-llm/zh-<分片>.json。
+# sample > 0：只抽这么多条试跑（看质量和速度），结果放 dict-llm/sample-<模型>.json
+name: Dictionary Chinese (LLM)
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: 模型
+        default: Qwen/Qwen2.5-1.5B-Instruct
+      sample:
+        description: 试跑条数（0 = 全部，分 20 片）
+        default: '0'
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(inputs.sample != '0' && '[0]' || '[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            dict-llm
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo
+          path: site
+          sparse-checkout: dict-more
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: |
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers accelerate
+      - name: Generate
+        run: |
+          mkdir -p out
+          M=$(basename "${{ inputs.model }}")
+          if [ "${{ inputs.sample }}" != "0" ]; then
+            python3 tools/llm_dict_zh.py site/dict-more 0 1 out/sample-$M.json --model "${{ inputs.model }}" --sample ${{ inputs.sample }}
+          else
+            cp dict-llm/zh-${{ matrix.shard }}.json out/ 2>/dev/null || true
+            timeout 20400 python3 tools/llm_dict_zh.py site/dict-more ${{ matrix.shard }} 20 out/zh-${{ matrix.shard }}.json --model "${{ inputs.model }}" || true
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: llm-${{ matrix.shard }}
+          path: out
+          retention-days: 3
+  commit:
+    needs: gen
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            dict-llm
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/art
+      - name: Commit
+        run: |
+          mkdir -p dict-llm && cp /tmp/art/*/*.json dict-llm/
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse dict-llm
+          git diff --cached --quiet && exit 0
+          git commit -qm "dictionary: Chinese glosses (Qwen2.5)"
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
