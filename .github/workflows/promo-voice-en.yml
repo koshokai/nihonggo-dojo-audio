@@ -33,5 +33,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add promo/voice-en promo/voice-en2 promo/voice-update-en 2>/dev/null; git add promo/voice-en* || true
+          git add promo/voice-* || true
           git diff --cached --quiet || { git commit -qm "promo: English voice (Kokoro)" && git pull -q --rebase && git push -q; }
