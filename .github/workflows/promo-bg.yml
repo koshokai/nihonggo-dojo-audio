@@ -1,0 +1,23 @@
+# 宣传视频的背景照片（Wikimedia Commons，CC0 / CC BY，作者见 promo/bg-photos.json）：取大图，提交到 promo/bg/
+name: Promo background photos
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [promo/bg-photos.json, promo/fetch_bg.py]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: promo
+      - run: python3 promo/fetch_bg.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add promo/bg || true
+          git diff --cached --quiet || { git commit -qm "promo: background photos (Wikimedia Commons)" && git pull -q --rebase && git push -q; }
