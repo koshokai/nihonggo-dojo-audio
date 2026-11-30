@@ -1,0 +1,21 @@
+[
+ ["h1", "Learning Japanese can feel impossible.", "日本語の勉強は、とても難しく感じるもの。"],
+ ["h2", "Three writing systems, thousands of kanji... where do you even start?", "三種類の文字に、何千もの漢字…どこから始めればいい？"],
+ ["h3", "Start with Neko Sensei. Everything is explained in plain English.", "ネコ先生と始めよう。すべて、わかりやすい英語で説明します。"],
+ ["k1q", "Kanji look like tiny drawings you could never write?", "漢字なんて、細かい絵みたいで絶対に書けない？"],
+ ["k1a", "Tap one. Watch the strokes, then trace it yourself.", "タップして書き順を見たら、自分でなぞって書くだけ。"],
+ ["k2q", "One kanji, many readings?", "一つの漢字に、読み方がたくさん？"],
+ ["k2a", "Every word shows its reading, and each kanji card lists real words that use it.", "どの単語にも読みがつき、漢字カードには実際の単語が並びます。"],
+ ["v1q", "Verbs keep changing shape?", "動詞の形が、どんどん変わる？"],
+ ["v1a", "See the verb group at a glance, and all nineteen forms, each with a note on when to use it.", "グループがひと目でわかり、十九の活用を使い方つきで。"],
+ ["v2q", "Two different verbs that both mean open?", "「開ける」と「開く」、どっちも open？"],
+ ["v2a", "Verb pairs show the difference: one for what you do, one for what happens.", "ペアで違いがわかる。自分がするのか、自然にそうなるのか。"],
+ ["p1q", "Worried about sounding flat?", "発音が平らに聞こえないか、心配？"],
+ ["p1a", "English has stress, Japanese has pitch. Now you can see the melody of every word.", "英語は強弱、日本語は高低。単語のメロディーが目で見える。"],
+ ["l1q", "Polite? Humble? Slang?", "丁寧？謙譲？それとも俗語？"],
+ ["l1a", "Labels tell you when a word is safe to use.", "ラベルで、いつ使える言葉かがわかる。"],
+ ["r1q", "Can't read kana yet?", "かなが、まだ読めない？"],
+ ["r1a", "Switch on romaji, and start today.", "ローマ字をオンにして、今日から始めよう。"],
+ ["e1", "Japanese is hard. Neko Sensei makes it make sense.", "日本語は難しい。でもネコ先生となら、ちゃんとわかる。"],
+ ["e2", "Try it free today!", "今すぐ無料で試してみよう！"]
+]
