@@ -2,6 +2,9 @@
 # ja = VOICEVOX（春日部つむぎ）、zh = MeloTTS、en = Kokoro。在 Actions 页面手动运行。
 name: Meaning audio (commute)
 on:
+  push:
+    branches: [main]
+    paths: [meaning-run.txt]   # 改这个文件（写一行备注）就会运行
   workflow_dispatch:
     inputs:
       ref:
@@ -31,7 +34,7 @@ jobs:
         with:
           repository: koshokai/nihonggo-dojo-dev
           token: ${{ secrets.MAIN_REPO_TOKEN }}
-          ref: ${{ inputs.ref }}
+          ref: ${{ inputs.ref || 'wip-en' }}
           path: src
           sparse-checkout: |
             tools
