@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-en.json, promo/lines-en2.json]
+    paths: [promo/lines-en.json, promo/lines-en2.json, promo/lines-update-en.json]
 permissions:
   contents: write
 jobs:
@@ -26,10 +26,11 @@ jobs:
       - name: Generate
         run: |
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-en.json; then python3 promo/voice_en.py; fi
-          python3 promo/voice_en.py promo/lines-en2.json promo/voice-en2 af_bella 1.1
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-en2.json; then python3 promo/voice_en.py promo/lines-en2.json promo/voice-en2 af_bella 1.1; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-update-en.json; then python3 promo/voice_en.py promo/lines-update-en.json promo/voice-update-en af_bella 1.08; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add promo/voice-en promo/voice-en2
+          git add promo/voice-en promo/voice-en2 promo/voice-update-en 2>/dev/null; git add promo/voice-en* || true
           git diff --cached --quiet || { git commit -qm "promo: English voice (Kokoro)" && git pull -q --rebase && git push -q; }
