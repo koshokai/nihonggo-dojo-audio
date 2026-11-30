@@ -1,0 +1,45 @@
+# 宣传动画的中文配音（MeloTTS）：读 promo/lines-update-zh.json，生成 promo/voice-update-zh/*.wav，提交回本仓库。
+name: Promo voice (Chinese, MeloTTS)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [promo/lines-update-zh.json]
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: promo
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: wip-en
+          path: src
+          sparse-checkout: |
+            tools
+            lang
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install MeloTTS
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
+          pip install -q -e /tmp/MeloTTS numpy
+          python -m unidic download
+          python -c "import nltk; nltk.download('averaged_perceptron_tagger_eng', quiet=True); nltk.download('cmudict', quiet=True)"
+      - name: Generate
+        run: python3 promo/voice_zh.py promo/lines-update-zh.json promo/voice-update-zh
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add promo/voice-update-zh
+          git diff --cached --quiet || { git commit -qm "promo: Chinese voice (MeloTTS)" && git pull -q --rebase && git push -q; }
