@@ -1,0 +1,37 @@
+# 把划成会员内容的录音从公开仓库 nihonggo-dojo-audio2 搬到 Supabase 私有存储 member-audio（脚本：主仓库 tools/move_member_audio.py）。
+# 改 member-move-run.txt 并推送就会运行：第一行写 check = 只算空间不上传；写 move = 搬。日志只有数字。
+name: Move member audio to private storage
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [member-move-run.txt]
+permissions:
+  contents: read
+jobs:
+  move:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: member-move-run.txt
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: wip-en
+          path: src
+          sparse-checkout: tools
+      - name: Audio files (public repo)
+        run: |
+          git clone -q --depth 1 --filter=blob:none --sparse https://github.com/koshokai/nihonggo-dojo-audio2 a2
+          cd a2 && git sparse-checkout set ja-c ja-d2 && ls ja-c | wc -l && ls ja-d2 | wc -l
+      - name: Move
+        env:
+          SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          test -n "$SUPABASE_SERVICE_ROLE_KEY" || { echo "没有设置 SUPABASE_SERVICE_ROLE_KEY"; exit 1; }
+          MODE=$(head -1 member-move-run.txt | grep -o '^[a-z]*')
+          python3 src/tools/move_member_audio.py a2 $([ "$MODE" = move ] || echo --check)
