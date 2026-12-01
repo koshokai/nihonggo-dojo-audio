@@ -31,6 +31,7 @@ jobs:
         env:
           SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          LIMIT_MB: '20000'   # 存储桶 2026-12 已有约 3.6 GB（不是 1 GB 的免费方案）；这次只加约 140 MB
         run: |
           test -n "$SUPABASE_SERVICE_ROLE_KEY" || { echo "没有设置 SUPABASE_SERVICE_ROLE_KEY"; exit 1; }
           MODE=$(head -1 member-move-run.txt | grep -o '^[a-z]*')
