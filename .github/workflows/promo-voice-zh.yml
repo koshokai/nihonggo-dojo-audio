@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-update-zh.json]
+    paths: [promo/lines-update-zh.json, promo/lines-pain-zh.json]
 permissions:
   contents: write
 jobs:
@@ -15,6 +15,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: promo
+          fetch-depth: 2
       - uses: actions/checkout@v4
         with:
           repository: koshokai/nihonggo-dojo-dev
@@ -36,10 +37,12 @@ jobs:
           python -m unidic download
           python -c "import nltk; nltk.download('averaged_perceptron_tagger_eng', quiet=True); nltk.download('cmudict', quiet=True)"
       - name: Generate
-        run: python3 promo/voice_zh.py promo/lines-update-zh.json promo/voice-update-zh
+        run: |
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-update-zh.json; then python3 promo/voice_zh.py promo/lines-update-zh.json promo/voice-update-zh; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-pain-zh.json; then python3 promo/voice_zh.py promo/lines-pain-zh.json promo/voice-pain-zh; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add promo/voice-update-zh
+          git add promo/voice-* || true
           git diff --cached --quiet || { git commit -qm "promo: Chinese voice (MeloTTS)" && git pull -q --rebase && git push -q; }

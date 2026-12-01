@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-ja2.json]
+    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json]
 permissions:
   contents: write
 jobs:
@@ -14,15 +14,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: promo
+          fetch-depth: 2
       - name: Engine
         run: |
           docker run -d --name voicevox --log-driver none -p 50021:50021 voicevox/voicevox_engine:cpu-latest > /dev/null
           for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && break; sleep 3; done
       - name: Generate
-        run: mkdir -p promo/voice-ja2 && python3 promo/voice.py promo/lines-ja2.json promo/voice-ja2 2
+        run: |
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-ja2.json; then mkdir -p promo/voice-ja2 && python3 promo/voice.py promo/lines-ja2.json promo/voice-ja2 2; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-pain-ja.json; then mkdir -p promo/voice-pain-ja && python3 promo/voice.py promo/lines-pain-ja.json promo/voice-pain-ja 14; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add promo/voice-ja2
+          git add promo/voice-* || true
           git diff --cached --quiet || { git commit -qm "promo: voice 2 (VOICEVOX:四国めたん)" && git pull -q --rebase && git push -q; }
