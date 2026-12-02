@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: ja-course / ja-listen / ja-biz / ja-read / ja-ex / anime-daily / zh / zh-voices / zh-check（中文听写检查，8 台）/ zh-voices-check（会员听力男声的听写检查）/ en（可以写几个，空格分开）
+        description: ja-lessons（主线课程的会员课）/ ja-course / ja-listen / ja-biz / ja-read / ja-ex / anime-daily / zh / zh-voices / zh-check（中文听写检查，8 台）/ zh-voices-check（会员听力男声的听写检查）/ en（可以写几个，空格分开）
         required: true
         default: 'zh en'
       ref:
@@ -32,7 +32,7 @@ env:
 jobs:
   # 日语：课程、听力、动漫每日一课在一台机器上跑（课程整段合成要全部句子）
   ja:
-    if: ${{ contains(inputs.mode, 'ja-course') || contains(inputs.mode, 'ja-listen') || contains(inputs.mode, 'anime-daily') }}
+    if: ${{ contains(inputs.mode, 'ja-course') || contains(inputs.mode, 'ja-listen') || contains(inputs.mode, 'anime-daily') || contains(inputs.mode, 'ja-lessons') }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
     concurrency:
@@ -71,7 +71,7 @@ jobs:
           test -n "$SUPABASE_SERVICE_ROLE_KEY" || { echo "没有设置 SUPABASE_SERVICE_ROLE_KEY"; exit 1; }
           for M in $MODES; do
             case "$WHICH:$M" in
-              solo:ja-course|solo:ja-listen|solo:anime-daily|shard:ja-biz|shard:ja-read|shard:ja-ex|shard:ja-grammar)
+              solo:ja-course|solo:ja-listen|solo:anime-daily|solo:ja-lessons|shard:ja-biz|shard:ja-read|shard:ja-ex|shard:ja-grammar)
                 python3 tools/gen_member_audio.py $M 2>&1 | python3 -u -c "$REDACT";;
             esac
           done
@@ -125,7 +125,7 @@ jobs:
           test -n "$SUPABASE_SERVICE_ROLE_KEY" || { echo "没有设置 SUPABASE_SERVICE_ROLE_KEY"; exit 1; }
           for M in $MODES; do
             case "$WHICH:$M" in
-              solo:ja-course|solo:ja-listen|solo:anime-daily|shard:ja-biz|shard:ja-read|shard:ja-ex|shard:ja-grammar)
+              solo:ja-course|solo:ja-listen|solo:anime-daily|solo:ja-lessons|shard:ja-biz|shard:ja-read|shard:ja-ex|shard:ja-grammar)
                 python3 tools/gen_member_audio.py $M 2>&1 | python3 -u -c "$REDACT";;
             esac
           done
