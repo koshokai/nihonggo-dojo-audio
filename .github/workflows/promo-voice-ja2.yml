@@ -1,10 +1,10 @@
-# 宣传动画的日语配音（第二版 VOICEVOX:四国めたん；痛点篇 冥鳴ひまり；一天篇 春日部つむぎ）：读 promo/lines-ja2.json，生成 promo/voice-ja2/*.wav 和口型用的音拍时间，提交回本仓库。
+# 宣传动画的日语配音（第二版 VOICEVOX:四国めたん；痛点篇 冥鳴ひまり；一天篇 春日部つむぎ；中文入门篇 No.7）：读 promo/lines-ja2.json，生成 promo/voice-ja2/*.wav 和口型用的音拍时间，提交回本仓库。
 name: Promo voice 2 (VOICEVOX)
 on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json, promo/lines-day-ja.json]
+    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json, promo/lines-day-ja.json, promo/lines-zhja-ja.json]
 permissions:
   contents: write
 jobs:
@@ -24,6 +24,7 @@ jobs:
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-ja2.json; then mkdir -p promo/voice-ja2 && python3 promo/voice.py promo/lines-ja2.json promo/voice-ja2 2; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-pain-ja.json; then mkdir -p promo/voice-pain-ja && python3 promo/voice.py promo/lines-pain-ja.json promo/voice-pain-ja 14; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-day-ja.json; then mkdir -p promo/voice-day-ja && python3 promo/voice.py promo/lines-day-ja.json promo/voice-day-ja 8; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-zhja-ja.json; then mkdir -p promo/voice-zhja-ja && python3 promo/voice.py promo/lines-zhja-ja.json promo/voice-zhja-ja 29; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"

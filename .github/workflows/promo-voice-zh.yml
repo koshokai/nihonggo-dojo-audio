@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-update-zh.json, promo/lines-pain-zh.json]
+    paths: [promo/lines-update-zh.json, promo/lines-pain-zh.json, promo/lines-zhja-zh.json]
 permissions:
   contents: write
 jobs:
@@ -40,6 +40,7 @@ jobs:
         run: |
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-update-zh.json; then python3 promo/voice_zh.py promo/lines-update-zh.json promo/voice-update-zh; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-pain-zh.json; then python3 promo/voice_zh.py promo/lines-pain-zh.json promo/voice-pain-zh; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-zhja-zh.json; then python3 promo/voice_zh.py promo/lines-zhja-zh.json promo/voice-zhja-zh; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
