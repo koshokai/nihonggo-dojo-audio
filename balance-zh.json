@@ -342,6 +342,266 @@
 "score": 0.0
 }
 }
+},
+{
+"checked": 65,
+"fixed": {
+"tts": 7
+},
+"unfixed": {
+"tts|刻苦": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"tts|遮挡": {
+"weak": 0,
+"absent": 1,
+"score": 0.0,
+"heard": "啊"
+},
+"tts|土豆": {
+"weak": 1,
+"absent": 0,
+"score": 1.0,
+"heard": "土豆"
+},
+"h2|别的": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "的"
+},
+"h2|打球": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "球"
+},
+"h|发展": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|堤坝": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|玩弄": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"tts|可靠": {
+"weak": 0,
+"absent": 1,
+"score": 0.0,
+"heard": "好"
+},
+"voice|M|可不是嘛。起初她死活不肯学，说那玩意儿不靠谱。后来发现菜市场的摊主都不爱找零钱了，她这才下定决心。现在比我还熟练，还教楼里的老姐妹们呢。": {
+"weak": 1,
+"absent": 0,
+"score": 1.0,
+"heard": "可不是马起初他死活不肯学说那玩意儿不靠谱后来发现菜市场的摊主都不爱找零钱了他这才下定决心现在比我还熟练还交楼里的老姐妹们呢"
+},
+"h2|笔记": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "记"
+},
+"h|助理": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|因此": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|打印": {
+"weak": 0,
+"absent": 1,
+"score": 1.0,
+"heard": "打印"
+},
+"h|袜子": {
+"weak": 1,
+"absent": 0,
+"score": 1.0,
+"heard": "袜子"
+},
+"tts|开辟": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"tts|迟缓": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h2|好看": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "看"
+},
+"h|凹凸": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|回避": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|往往": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|蒸发": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"tts|哈哈，那你来对地方了。你是做什么工作的？": {
+"weak": 0,
+"absent": 2,
+"score": 0.88,
+"heard": "那你来对地方了你是做什么工作的"
+},
+"tts|吃瓜": {
+"weak": 0,
+"absent": 1,
+"score": 0.0,
+"heard": "哇"
+},
+"tts|孕育": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h2|就是": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "是"
+},
+"h|介绍": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "绍"
+},
+"h|变故": {
+"weak": 0,
+"absent": 1,
+"score": 0.0,
+"heard": "病"
+},
+"h|复习": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "习"
+},
+"h|胡须": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"tts|洽谈": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "谈"
+},
+"voice|M|那就先把宣传方面的费用压一压，技术上的投入可不能减。": {
+"weak": 0,
+"absent": 1,
+"score": 0.96,
+"heard": "那就先把宣传方面的费用压压技术上的投入可不能减"
+},
+"h2|晚餐": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "餐"
+},
+"h|卑鄙": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|基因": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+},
+"h|教室": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "室"
+},
+"tts|畅通": {
+"weak": 1,
+"absent": 0,
+"score": 0.5,
+"heard": "陈通"
+},
+"h2|大学": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "学"
+},
+"h|保姆": {
+"weak": 0,
+"absent": 1,
+"score": 1.0,
+"heard": "保姆"
+},
+"h|号码": {
+"weak": 0,
+"absent": 1,
+"score": 0.5,
+"heard": "好"
+},
+"h|应聘": {
+"weak": 0,
+"absent": 1,
+"score": 0.0,
+"heard": "嗯"
+},
+"h|荒唐": {
+"weak": 0,
+"absent": 2,
+"score": 0.0,
+"heard": ""
+}
+}
 }
 ]
 }
