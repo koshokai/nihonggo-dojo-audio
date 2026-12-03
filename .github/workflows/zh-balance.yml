@@ -1,0 +1,163 @@
+# 中文录音「每个字都听得见」检查和修复（tools/zh_balance.py，在 koshokai/nihonggo-dojo-dev）：
+# 轻声等被吞掉、太小声的字调大音量；没读出来的 MeloTTS 录音重新合成。修好的放 zh2/，更新索引：
+#   MeloTTS 单词和句子 → index-zh2.json；听力说话人（Kokoro）→ index-zh-voices.json；本仓库的真人录音 → index-zh-human2.json；
+#   主站的真人录音（audio/zh-h/）→ balance-human.json（之后在主站更新 index-zh-human.json）。
+name: Chinese audio - balance (every syllable audible)
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 每片最多检查多少条（0 = 全部；先用小数字试）
+        required: false
+        default: '0'
+      ref:
+        description: 从 nihonggo-dojo-dev 的哪个分支取
+        required: false
+        default: wip-en
+
+permissions:
+  contents: write
+
+concurrency:
+  group: zh-balance
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+          sparse-checkout: |
+            /index-zh2.json
+            /index-zh-voices.json
+            /index-zh-human2.json
+            /zh2
+            /zh-v
+            /zh-h2
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+          sparse-checkout: |
+            tools
+            lang
+            audio/index-zh.json
+            audio/index-zh-human.json
+            audio/zh
+            audio/zh-h
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install
+        timeout-minutes: 25
+        run: |
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
+          pip install -q -e /tmp/MeloTTS numpy funasr modelscope cn2an
+          python -m unidic download
+          python -c "import nltk; nltk.download('averaged_perceptron_tagger_eng', quiet=True); nltk.download('cmudict', quiet=True)"
+      - name: Jobs
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          H = re.compile(r'[一-鿿]')
+          J = lambda p: json.load(open(p)) if os.path.exists(p) else {}
+          main, zh2 = J('src/audio/index-zh.json'), J('site/index-zh2.json')
+          hum, hum2, voices = J('src/audio/index-zh-human.json'), J('site/index-zh-human2.json'), J('site/index-zh-voices.json')
+          W = os.getcwd()
+          jobs = []
+          for k, v in {**main, **zh2}.items():   # 网页用的 MeloTTS 录音（本仓库的优先）；有真人录音的另外查
+              if k in hum or k in hum2 or len(H.findall(k)) < 2:
+                  continue
+              path = f'{W}/site/{v}' if k in zh2 else f'{W}/src/audio/{v}'
+              jobs.append(['tts|' + k, k, path, 1])
+          for k, v in voices.items():
+              t = k.split('|', 1)[1]
+              if len(H.findall(t)) >= 2:
+                  jobs.append(['voice|' + k, t, f'{W}/site/{v}', 0])
+          for k, v in hum2.items():
+              if len(H.findall(k)) >= 2:
+                  jobs.append(['h2|' + k, k, f'{W}/site/{v}', 0])
+          for k, v in hum.items():
+              if len(H.findall(k)) >= 2:
+                  jobs.append(['h|' + k, k, f'{W}/src/audio/{v}', 0])
+          json.dump(jobs, open('jobs.json', 'w'), ensure_ascii=False)
+          print('jobs', len(jobs))
+          PY
+      - name: Check and fix
+        run: python3 src/tools/zh_balance.py --jobs jobs.json --root / --out-dir out --prefix zh2 --result res-${{ matrix.shard }}.json --shard ${{ matrix.shard }}/6 --limit ${{ inputs.limit }} --regen
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: bal-${{ matrix.shard }}
+          path: |
+            res-${{ matrix.shard }}.json
+            out
+          if-no-files-found: ignore
+
+  merge:
+    needs: check
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+          sparse-checkout: |
+            /index-zh2.json
+            /index-zh-voices.json
+            /index-zh-human2.json
+            /balance-human.json
+            /balance-zh.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: bal-*
+          path: arts
+      - name: Merge and commit
+        run: |
+          set -e
+          mkdir -p site/zh2
+          for d in arts/bal-*; do [ -d "$d/out/zh2" ] && cp "$d"/out/zh2/*.mp3 site/zh2/ 2>/dev/null || true; done
+          python3 - <<'PY'
+          import json, glob, os
+          J = lambda p: json.load(open(p)) if os.path.exists(p) else {}
+          zh2, voices, hum2, humfix = J('site/index-zh2.json'), J('site/index-zh-voices.json'), J('site/index-zh-human2.json'), J('site/balance-human.json')
+          rep = J('site/balance-zh.json') or {'runs': []}
+          tot, bad = {}, {}
+          n = 0
+          for f in glob.glob('arts/bal-*/res-*.json'):
+              r = json.load(open(f))
+              n += r.get('n', 0)
+              bad.update(r.get('bad', {}))
+              for key, path in r.get('fixed', {}).items():
+                  kind, k = key.split('|', 1)
+                  {'tts': zh2, 'voice': voices, 'h2': hum2, 'h': humfix}[kind][k] = path
+                  tot[kind] = tot.get(kind, 0) + 1
+          D = lambda o, p: json.dump(o, open(p, 'w'), ensure_ascii=False, separators=(',', ':'))
+          D(zh2, 'site/index-zh2.json'); D(voices, 'site/index-zh-voices.json'); D(hum2, 'site/index-zh-human2.json'); D(humfix, 'site/balance-human.json')
+          rep['runs'].append({'checked': n, 'fixed': tot, 'unfixed': bad})
+          json.dump(rep, open('site/balance-zh.json', 'w'), ensure_ascii=False, indent=0)
+          print('checked', n, 'fixed', tot, 'unfixed', len(bad))
+          PY
+          cd site
+          git config user.name "zh-balance-bot"
+          git config user.email "zh-balance-bot@users.noreply.github.com"
+          git add --sparse -A index-zh2.json index-zh-voices.json index-zh-human2.json balance-human.json balance-zh.json zh2
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -qm "audio: Chinese balance - weak syllables fixed"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 10)); done
+          exit 1
