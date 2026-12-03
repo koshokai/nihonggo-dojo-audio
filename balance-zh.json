@@ -6,6 +6,342 @@
 "tts": 7
 },
 "unfixed": {}
+},
+{
+"checked": 10241,
+"fixed": {
+"tts": 830,
+"voice": 28,
+"h2": 10,
+"h": 76
+},
+"unfixed": {
+"tts|这家店很好吃，就是有点儿贵。": {
+"weak": 0,
+"absent": 1,
+"score": 0.92
+},
+"tts|可靠": {
+"weak": 0,
+"absent": 1,
+"score": 0.0
+},
+"tts|黄色有点儿太亮了。": {
+"weak": 0,
+"absent": 1,
+"score": 0.88
+},
+"voice|M|可不是嘛。起初她死活不肯学，说那玩意儿不靠谱。后来发现菜市场的摊主都不爱找零钱了，她这才下定决心。现在比我还熟练，还教楼里的老姐妹们呢。": {
+"weak": 1,
+"absent": 0,
+"score": 1.0
+},
+"h|发展": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|变故": {
+"weak": 0,
+"absent": 1,
+"score": 0.0
+},
+"h|号码": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h|堤坝": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"tts|鼓舞": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"tts|你想吃点儿什么吗？": {
+"weak": 0,
+"absent": 1,
+"score": 0.88
+},
+"tts|迟缓": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"tts|因为“筷子”和“快子”的发音一样，所以有的地方结婚的时候会送筷子，意思是希望早点儿有孩子。": {
+"weak": 1,
+"absent": 1,
+"score": 0.97
+},
+"tts|我只会说一点儿汉语。": {
+"weak": 0,
+"absent": 1,
+"score": 0.89
+},
+"tts|累了、冷了的时候，喝一杯热水，也会很舒服。": {
+"weak": 0,
+"absent": 1,
+"score": 0.88
+},
+"h2|就是": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h2|晚餐": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h|介绍": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h|卑鄙": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|胡须": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"tts|昨天晚上三十八度。今天好一点儿了。": {
+"weak": 0,
+"absent": 1,
+"score": 0.93
+},
+"tts|开辟": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"tts|波浪": {
+"weak": 0,
+"absent": 1,
+"score": 1.0
+},
+"tts|吃瓜": {
+"weak": 0,
+"absent": 1,
+"score": 0.0
+},
+"tts|这件衣服太贵了，有便宜一点儿的吗？": {
+"weak": 0,
+"absent": 1,
+"score": 0.93
+},
+"h2|打球": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h|往往": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|教室": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"tts|哈哈，那你来对地方了。你是做什么工作的？": {
+"weak": 0,
+"absent": 2,
+"score": 0.88
+},
+"tts|我有点儿发烧，嗓子也很疼。": {
+"weak": 0,
+"absent": 1,
+"score": 0.91
+},
+"tts|刻苦": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"tts|我在网上买的鞋到了，可是有点儿小。": {
+"weak": 0,
+"absent": 1,
+"score": 0.87
+},
+"tts|畅通": {
+"weak": 1,
+"absent": 0,
+"score": 0.5
+},
+"tts|这双鞋有点儿小，我想换大一号的。": {
+"weak": 0,
+"absent": 1,
+"score": 0.93
+},
+"tts|海水有点儿凉，但是很舒服。": {
+"weak": 0,
+"absent": 1,
+"score": 0.91
+},
+"tts|但是，四川菜有点儿辣，你要做好准备！": {
+"weak": 0,
+"absent": 1,
+"score": 0.87
+},
+"tts|您好，我有点儿感冒，嗓子疼，还一直流鼻涕。": {
+"weak": 0,
+"absent": 1,
+"score": 0.88
+},
+"tts|票号有点儿像今天的银行，商人在这里存了钱，到了别的城市，也能把钱取出来。": {
+"weak": 0,
+"absent": 1,
+"score": 0.97
+},
+"voice|M|那就先把宣传方面的费用压一压，技术上的投入可不能减。": {
+"weak": 0,
+"absent": 1,
+"score": 0.96
+},
+"h2|好看": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h|基因": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|复习": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h|玩弄": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|袜子": {
+"weak": 1,
+"absent": 0,
+"score": 1.0
+},
+"tts|幅度": {
+"weak": 1,
+"absent": 0,
+"score": 1.0
+},
+"tts|洽谈": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"tts|孕育": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"tts|螺蛳是一种生活在河里的小动物，样子有点儿像小蜗牛。": {
+"weak": 0,
+"absent": 1,
+"score": 0.96
+},
+"h2|别的": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h2|大学": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h2|笔记": {
+"weak": 0,
+"absent": 1,
+"score": 0.5
+},
+"h|凹凸": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|回避": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|应聘": {
+"weak": 0,
+"absent": 1,
+"score": 0.0
+},
+"h|蒸发": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"tts|媒体": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"tts|遮挡": {
+"weak": 0,
+"absent": 1,
+"score": 0.0
+},
+"tts|这套房子离地铁站很近，就是房租有点儿贵，一个月四千五。": {
+"weak": 0,
+"absent": 1,
+"score": 0.96
+},
+"tts|土豆": {
+"weak": 1,
+"absent": 0,
+"score": 1.0
+},
+"tts|在中国，熟悉的朋友之间常常直接叫名字，例如“小明”“晓雨”。": {
+"weak": 1,
+"absent": 0,
+"score": 1.0
+},
+"tts|现在一点儿问题都没有。": {
+"weak": 0,
+"absent": 1,
+"score": 0.9
+},
+"h|保姆": {
+"weak": 0,
+"absent": 1,
+"score": 1.0
+},
+"h|助理": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|因此": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+},
+"h|打印": {
+"weak": 0,
+"absent": 1,
+"score": 1.0
+},
+"h|荒唐": {
+"weak": 0,
+"absent": 2,
+"score": 0.0
+}
+}
 }
 ]
 }
