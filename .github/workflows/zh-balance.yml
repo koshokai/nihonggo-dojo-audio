@@ -15,6 +15,10 @@ on:
         description: 从 nihonggo-dojo-dev 的哪个分支取
         required: false
         default: wip-en
+      retry:
+        description: 只重查上一次没修好的（balance-zh.json 里最后一次的 unfixed）
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -42,6 +46,7 @@ jobs:
             /zh2
             /zh-v
             /zh-h2
+            /balance-zh.json
           sparse-checkout-cone-mode: false
       - uses: actions/checkout@v4
         with:
@@ -94,6 +99,9 @@ jobs:
           for k, v in hum.items():
               if len(H.findall(k)) >= 2:
                   jobs.append(['h|' + k, k, f'{W}/src/audio/{v}', 0])
+          if '${{ inputs.retry }}' == 'true':
+              last = (J('site/balance-zh.json').get('runs') or [{}])[-1].get('unfixed', {})
+              jobs = [j for j in jobs if j[0] in last]
           json.dump(jobs, open('jobs.json', 'w'), ensure_ascii=False)
           print('jobs', len(jobs))
           PY
