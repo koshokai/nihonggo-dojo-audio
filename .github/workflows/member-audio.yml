@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: ja-lessons（主线课程的会员课）/ ja-course / ja-listen / ja-biz / ja-read / ja-ex / anime-daily / zh / zh-voices / zh-check（中文听写检查，8 台）/ zh-voices-check（会员听力男声的听写检查）/ en（可以写几个，空格分开）
+        description: ja-lessons（主线课程的会员课）/ ja-course / ja-listen / ja-biz / ja-read / ja-ex / anime-daily / zh / zh-voices / zh-check（中文听写检查，8 台）/ zh-voices-check（会员听力男声的听写检查）/ zh-balance（中文每个字都听得见：轻声太小声的修好，8 台）/ en（可以写几个，空格分开）
         required: true
         default: 'zh en'
       ref:
@@ -274,6 +274,69 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         shell: bash -o pipefail {0}
         run: pip install -q requests >/dev/null; python3 tools/gen_member_audio.py zh-check-merge 2>&1 | python3 -u -c "$REDACT"
+
+  # 中文会员录音「每个字都听得见」检查（tools/zh_balance.py）：8 台同时查，太小声的字调大音量、没读出来的重新合成，最后合并进索引
+  zh-balance:
+    if: ${{ contains(format(' {0} ', inputs.mode), ' zh-balance ') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ['0', '1', '2', '3', '4', '5', '6', '7']
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+          sparse-checkout: |
+            tools
+            lang
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Install MeloTTS + Kokoro + FunASR
+        run: |
+          sudo apt-get update -q && sudo apt-get install -yq ffmpeg espeak-ng
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
+          pip install -q -e /tmp/MeloTTS funasr modelscope cn2an "kokoro>=0.9" "misaki[zh]" soundfile
+          python -m unidic download
+          python -c "import nltk; nltk.download('averaged_perceptron_tagger_eng', quiet=True); nltk.download('cmudict', quiet=True)"
+      - name: Check & fix
+        working-directory: src
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          ZH_SHARD: ${{ matrix.shard }}/8
+        shell: bash -o pipefail {0}
+        run: python3 tools/gen_member_audio.py zh-balance 2>&1 | python3 -u -c "$REDACT"
+
+  zh-balance-merge:
+    needs: zh-balance
+    if: ${{ always() && contains(format(' {0} ', inputs.mode), ' zh-balance ') }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: member-audio-zh
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+          sparse-checkout: |
+            tools
+          sparse-checkout-cone-mode: false
+      - name: Merge
+        working-directory: src
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        shell: bash -o pipefail {0}
+        run: pip install -q requests >/dev/null; python3 tools/gen_member_audio.py zh-balance-merge 2>&1 | python3 -u -c "$REDACT"
 
   zh-voices:
     # 中文会员听力里男声、第二个女声的台词（Kokoro 普通话声音，和 zh-voices.yml 生成的网站录音同样）
