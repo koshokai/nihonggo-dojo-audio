@@ -25,7 +25,7 @@ jobs:
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-pain-ja.json; then mkdir -p promo/voice-pain-ja && python3 promo/voice.py promo/lines-pain-ja.json promo/voice-pain-ja 14; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-day-ja.json; then mkdir -p promo/voice-day-ja && python3 promo/voice.py promo/lines-day-ja.json promo/voice-day-ja 8; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-zhja-ja.json; then mkdir -p promo/voice-zhja-ja && python3 promo/voice.py promo/lines-zhja-ja.json promo/voice-zhja-ja 29; fi
-          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-plan-ja.json; then mkdir -p promo/voice-plan-ja && python3 promo/voice.py promo/lines-plan-ja.json promo/voice-plan-ja 13; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-plan-ja.json; then mkdir -p promo/voice-plan-ja && python3 promo/voice.py promo/lines-plan-ja.json promo/voice-plan-ja 10; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-enja-ja.json; then mkdir -p promo/voice-enja-ja && python3 promo/voice.py promo/lines-enja-ja.json promo/voice-enja-ja 29; fi
       - name: Commit
         run: |
