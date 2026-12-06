@@ -16,10 +16,7 @@ jobs:
         with:
           sparse-checkout: promo/avatar
       - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate safetensors
-      - run: python3 promo/avatar/face.py promo/avatar/face.json
-      - name: Commit
-        run: |
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add promo/avatar/face-*.jpg
-          git diff --cached --quiet || { git commit -qm "promo: avatar candidates (SDXL, fictional person)" && git pull -q --rebase && git push -q; }
+          python3 promo/avatar/face.py promo/avatar/face.json
