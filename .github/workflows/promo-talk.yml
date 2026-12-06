@@ -38,10 +38,10 @@ jobs:
           S=$(python3 -c "import json;print(json.load(open('../promo/avatar/talk.json')).get('size',256))")
           case $F in examples/*) IMG=$F;; *) IMG=../promo/avatar/$F;; esac   # examples/… = SadTalker 自带的示例图（只用来试流程）
           python3 inference.py --driven_audio ../promo/avatar/$A --source_image $IMG --result_dir out --still --preprocess full --size $S --expression_scale 1.0 --cpu
-          cp "$(find out -name '*.mp4' | head -1)" ../promo/avatar/talk.mp4
+          cp "$(find out -name "*.mp4" | head -1)" ../promo/avatar/talk-$(basename ${F%.*}).mp4
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add promo/avatar/talk.mp4
+          git add promo/avatar/talk-*.mp4
           git diff --cached --quiet || { git commit -qm "promo: talking head (SadTalker)" && git pull -q --rebase && git push -q; }
