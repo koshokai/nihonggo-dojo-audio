@@ -1,0 +1,6 @@
+{
+  "prompt": "professional photo of a friendly Japanese woman in her late 20s, language teacher presenting to camera, shoulder-length dark brown hair, warm natural smile, cream knit sweater, upper body, centered, looking at the camera, bright minimal studio, soft peach and cream background, soft window daylight, 85mm lens, natural skin texture, sharp focus, vertical portrait",
+  "negative": "cartoon, anime, illustration, 3d render, painting, deformed, distorted face, asymmetric eyes, extra fingers, hands, text, watermark, logo, blurry, lowres, heavy makeup, nsfw",
+  "seeds": [11, 23, 37, 41, 58, 64],
+  "w": 832, "h": 1216, "steps": 28, "cfg": 6.0
+}

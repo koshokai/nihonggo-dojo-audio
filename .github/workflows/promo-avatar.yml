@@ -1,0 +1,25 @@
+# 宣传视频的虚拟主持人（AI 生成的虚构人物）：改 promo/avatar/face.json → 生成候选头像 promo/avatar/face-*.jpg 并提交
+name: Promo avatar
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [promo/avatar/face.json]
+permissions:
+  contents: write
+jobs:
+  face:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: promo/avatar
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate safetensors
+      - run: python3 promo/avatar/face.py promo/avatar/face.json
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add promo/avatar/face-*.jpg
+          git diff --cached --quiet || { git commit -qm "promo: avatar candidates (SDXL, fictional person)" && git pull -q --rebase && git push -q; }
