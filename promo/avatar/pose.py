@@ -17,7 +17,7 @@ if REF:
     kw['ip_adapter_image'] = Image.open('promo/avatar/' + REF).convert('RGB').crop(tuple(cfg['ref_box'])).resize((224, 224))
 else:
     pipe = StableDiffusionXLPipeline.from_pretrained('stabilityai/stable-diffusion-xl-base-1.0', torch_dtype=torch.float32, use_safetensors=True, low_cpu_mem_usage=True)
-prompt = cfg['base'] + ', ' + P['prompt']
+prompt = P['prompt'] + ', ' + cfg['base']   # 姿势放前面（CLIP 只读前 77 个词元，放后面会被截掉）
 with torch.no_grad():   # 先算好文本向量，再释放两个文本编码器（省内存）
     pe, ne, pp, npool = pipe.encode_prompt(prompt, negative_prompt=cfg['negative'], device='cpu', do_classifier_free_guidance=True)
 pipe.text_encoder = pipe.text_encoder_2 = None; gc.collect()

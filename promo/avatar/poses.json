@@ -1,5 +1,5 @@
 {
- "base": "professional photo of a cute Japanese woman in her early 20s, big bright eyes, soft see-through bangs, shoulder-length light brown hair, sweet natural smile, pastel cream cardigan over a white blouse, plain soft peach studio background, bright soft daylight, 50mm lens, natural skin texture, sharp focus, waist-up, vertical portrait",
+ "base": "photo of a cute Japanese woman in her early 20s, see-through bangs, long light brown hair, pastel cream cardigan, white blouse, soft peach background, soft daylight, natural skin, sharp focus",
  "negative": "cartoon, anime, illustration, 3d render, painting, doll, deformed, distorted face, asymmetric eyes, extra fingers, missing fingers, fused fingers, extra arms, bad hands, text, watermark, logo, blurry, lowres, heavy makeup, child, nsfw",
  "ref": "pose-cute-a-305.jpg",
  "ref_box": [
@@ -8,21 +8,21 @@
   570,
   490
  ],
- "ip_scale": 0.65,
+ "ip_scale": 0.45,
  "w": 832,
  "h": 1216,
  "steps": 26,
- "cfg": 6.0,
+ "cfg": 7.0,
  "seeds": [
-  101,
-  202
+  303,
+  404
  ],
  "poses": {
-  "wave": "waving hello with her right hand raised beside her face, open palm, big friendly smile, looking at the camera",
-  "point": "pointing with her index finger to the upper left of the frame toward empty space, looking at the camera, cheerful expression",
-  "phone": "holding a smartphone in both hands at chest height, looking down at the phone screen and smiling",
-  "think": "thinking pose with her index finger touching her chin, looking up thoughtfully, slight smile",
-  "listen": "wearing small white wireless earbuds, eyes gently closed, relaxed happy smile, holding a smartphone near her chest",
-  "thumb": "giving a thumbs up toward the camera with her right hand, confident bright smile, looking at the camera"
+  "wave": "waist-up, she raises her right hand high and waves hello, open palm next to her face, big smile",
+  "point": "waist-up, she points her index finger up to the side with arm extended, cheerful, looking at camera",
+  "phone": "waist-up, she holds a smartphone with both hands in front of her chest, looking down at the screen, smiling",
+  "think": "close-up, she touches her chin with her index finger, looking up and thinking, small smile",
+  "listen": "waist-up, she wears white wireless earbuds, eyes closed, enjoying music, hands holding a smartphone",
+  "thumb": "waist-up, she gives a big thumbs up with her right hand toward the camera, wink, bright smile"
  }
 }
