@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json, promo/lines-day-ja.json, promo/lines-zhja-ja.json, promo/lines-enja-ja.json, promo/lines-plan-ja.json, promo/lines-plan-zhja-ja.json]
+    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json, promo/lines-day-ja.json, promo/lines-zhja-ja.json, promo/lines-enja-ja.json, promo/lines-plan-ja.json, promo/lines-plan-zhja-ja.json, promo/lines-avatar-ja.json]
 permissions:
   contents: write
 jobs:
@@ -28,6 +28,7 @@ jobs:
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-plan-zhja-ja.json; then mkdir -p promo/voice-plan-zhja-ja && python3 promo/voice.py promo/lines-plan-zhja-ja.json promo/voice-plan-zhja-ja 13; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-plan-ja.json; then mkdir -p promo/voice-plan-ja && python3 promo/voice.py promo/lines-plan-ja.json promo/voice-plan-ja 13; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-enja-ja.json; then mkdir -p promo/voice-enja-ja && python3 promo/voice.py promo/lines-enja-ja.json promo/voice-enja-ja 29; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-avatar-ja.json; then mkdir -p promo/voice-avatar-ja && python3 promo/voice.py promo/lines-avatar-ja.json promo/voice-avatar-ja 29; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
