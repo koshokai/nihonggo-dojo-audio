@@ -1,0 +1,37 @@
+# 虚拟主持人（AI 生成的虚构人物）的姿势图：改 promo/avatar/poses.json → 每个姿势一个并行任务，生成 promo/avatar/pose-*.jpg 并提交
+name: Promo avatar poses
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [promo/avatar/poses.json]
+permissions:
+  contents: write
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      poses: ${{ steps.p.outputs.poses }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: promo/avatar
+      - id: p
+        run: echo "poses=$(python3 -c "import json;print(json.dumps(list(json.load(open('promo/avatar/poses.json'))['poses'])))")" >> "$GITHUB_OUTPUT"
+  pose:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        pose: ${{ fromJSON(needs.list.outputs.poses) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: promo/avatar
+      - run: pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate safetensors
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 promo/avatar/pose.py promo/avatar/poses.json ${{ matrix.pose }}

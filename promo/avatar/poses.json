@@ -1,0 +1,14 @@
+{
+ "base": "professional photo of a friendly Japanese woman in her late 20s, shoulder-length dark brown bob hair, white collar under a beige knit sweater, plain soft peach studio background, soft window daylight, 50mm lens, natural skin texture, sharp focus, waist-up, vertical portrait",
+ "negative": "cartoon, anime, illustration, 3d render, painting, deformed, distorted face, asymmetric eyes, extra fingers, missing fingers, fused fingers, extra arms, bad hands, text, watermark, logo, blurry, lowres, heavy makeup, nsfw",
+ "ref": "face-23.jpg", "ref_box": [190, 90, 570, 470], "ip_scale": 0.6,
+ "w": 832, "h": 1216, "steps": 26, "cfg": 6.0, "seeds": [101, 202],
+ "poses": {
+  "wave": "waving hello with her right hand raised beside her face, open palm, big friendly smile, looking at the camera",
+  "point": "pointing with her index finger to the left side of the frame toward empty space, looking at the camera, cheerful expression",
+  "phone": "holding a smartphone in both hands at chest height, looking down at the phone screen and smiling",
+  "think": "thinking pose with her index finger touching her chin, looking up thoughtfully, slight smile",
+  "listen": "wearing small white wireless earbuds, eyes gently closed, relaxed happy smile, holding a smartphone near her chest",
+  "thumb": "giving a thumbs up toward the camera with her right hand, confident bright smile, looking at the camera"
+ }
+}
