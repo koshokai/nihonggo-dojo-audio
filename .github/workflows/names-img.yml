@@ -1,0 +1,43 @@
+# 「这个日语叫什么？」的照片：names/queries.json 一更新就按搜索词在 Wikimedia Commons 找自由授权的照片，
+# 存成 names/img/<id>.webp，出处和授权在 names/img/credits.json（tools/names_img.py，已有的跳过）。
+name: Names images
+
+on:
+  push:
+    branches: [main]
+    paths: ['names/queries.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: names-img
+  cancel-in-progress: false
+
+jobs:
+  img:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            /names/
+            /tools/names_img.py
+          sparse-checkout-cone-mode: false
+      - name: Images
+        run: |
+          python3 -c "import PIL" 2>/dev/null || pip install -q pillow
+          python3 tools/names_img.py
+      - name: Commit
+        run: |
+          set -e
+          git config user.name "names-bot"
+          git config user.email "names-bot@users.noreply.github.com"
+          git add --sparse names/img
+          git diff --cached --quiet && { echo "nothing new"; exit 0; }
+          git commit -qm "names: images from Wikimedia Commons"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 10)); done
+          exit 1

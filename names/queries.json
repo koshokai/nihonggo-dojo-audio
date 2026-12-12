@@ -1,0 +1,450 @@
+{
+ "manaita": {
+  "q": "manaita cutting board",
+  "w": "まな板"
+ },
+ "houchou": {
+  "q": "santoku knife",
+  "w": "包丁"
+ },
+ "otama": {
+  "q": "ladle kitchen utensil",
+  "w": "おたま"
+ },
+ "furaigaeshi": {
+  "q": "kitchen spatula turner",
+  "w": "フライ返し"
+ },
+ "saibashi": {
+  "q": "saibashi cooking chopsticks",
+  "w": "菜箸"
+ },
+ "zaru": {
+  "q": "colander strainer",
+  "w": "ざる"
+ },
+ "bouru": {
+  "q": "stainless steel mixing bowl",
+  "w": "ボウル"
+ },
+ "awadateki": {
+  "q": "whisk kitchen",
+  "w": "泡立て器"
+ },
+ "piiraa": {
+  "q": "vegetable peeler",
+  "w": "ピーラー"
+ },
+ "oroshigane": {
+  "q": "oroshigane grater",
+  "w": "おろし金"
+ },
+ "keiryoukappu": {
+  "q": "measuring cup",
+  "w": "計量カップ"
+ },
+ "keiryousupuun": {
+  "q": "measuring spoons",
+  "w": "計量スプーン"
+ },
+ "furaipan": {
+  "q": "frying pan",
+  "w": "フライパン"
+ },
+ "nabe": {
+  "q": "nabe pot",
+  "w": "鍋"
+ },
+ "donabe": {
+  "q": "donabe",
+  "w": "土鍋"
+ },
+ "yakan": {
+  "q": "kettle stove",
+  "w": "やかん"
+ },
+ "kyuusu": {
+  "q": "kyusu teapot",
+  "w": "急須"
+ },
+ "suihanki": {
+  "q": "rice cooker",
+  "w": "炊飯器"
+ },
+ "shamoji": {
+  "q": "shamoji rice paddle",
+  "w": "しゃもじ"
+ },
+ "sennuki": {
+  "q": "bottle opener",
+  "w": "栓抜き"
+ },
+ "kankiri": {
+  "q": "can opener",
+  "w": "缶切り"
+ },
+ "rappu": {
+  "q": "plastic wrap food",
+  "w": "ラップ"
+ },
+ "arumihoiru": {
+  "q": "aluminium foil",
+  "w": "アルミホイル"
+ },
+ "sankakukoonaa": {
+  "q": "sink corner strainer",
+  "w": "三角コーナー"
+ },
+ "kankisen": {
+  "q": "range hood kitchen",
+  "w": "換気扇"
+ },
+ "yatai": {
+  "q": "yatai Fukuoka",
+  "w": "屋台"
+ },
+ "takoyaki": {
+  "q": "takoyaki",
+  "w": "たこ焼き"
+ },
+ "yakigaki": {
+  "q": "grilled oysters Miyajima",
+  "w": "焼き牡蠣"
+ },
+ "okonomiyaki": {
+  "q": "okonomiyaki",
+  "w": "お好み焼き"
+ },
+ "yakisoba": {
+  "q": "yakisoba",
+  "w": "焼きそば"
+ },
+ "ikayaki": {
+  "q": "ikayaki grilled squid",
+  "w": "いか焼き"
+ },
+ "yakitori": {
+  "q": "yakitori",
+  "w": "焼き鳥"
+ },
+ "gyuukushi": {
+  "q": "beef skewer Japan",
+  "w": "牛串"
+ },
+ "toumorokoshi": {
+  "q": "yaki tomorokoshi grilled corn",
+  "w": "焼きとうもろこし"
+ },
+ "ringoame": {
+  "q": "ringo ame candy apple",
+  "w": "りんご飴"
+ },
+ "wataame": {
+  "q": "cotton candy festival Japan",
+  "w": "わたあめ"
+ },
+ "chocobanana": {
+  "q": "choco banana festival",
+  "w": "チョコバナナ"
+ },
+ "babykasutera": {
+  "q": "baby castella",
+  "w": "ベビーカステラ"
+ },
+ "taiyaki": {
+  "q": "taiyaki",
+  "w": "たい焼き"
+ },
+ "imagawayaki": {
+  "q": "imagawayaki",
+  "w": "今川焼き"
+ },
+ "mitarashi": {
+  "q": "mitarashi dango",
+  "w": "みたらし団子"
+ },
+ "nikuman": {
+  "q": "nikuman",
+  "w": "肉まん"
+ },
+ "oden": {
+  "q": "oden",
+  "w": "おでん"
+ },
+ "kakigoori": {
+  "q": "kakigori shaved ice",
+  "w": "かき氷"
+ },
+ "softcream": {
+  "q": "soft serve ice cream Japan",
+  "w": "ソフトクリーム"
+ },
+ "ramune": {
+  "q": "ramune bottle",
+  "w": "ラムネ"
+ },
+ "namabiiru": {
+  "q": "draft beer mug Japan",
+  "w": "生ビール"
+ },
+ "lemonsour": {
+  "q": "lemon sour drink",
+  "w": "レモンサワー"
+ },
+ "lemonbeer": {
+  "q": "lemon beer",
+  "w": "レモンビール"
+ },
+ "amazake": {
+  "q": "amazake",
+  "w": "甘酒"
+ },
+ "yakiimo": {
+  "q": "yaki imo roasted sweet potato",
+  "w": "焼き芋"
+ },
+ "melonpan": {
+  "q": "melonpan",
+  "w": "メロンパン"
+ },
+ "senbei": {
+  "q": "senbei grilling",
+  "w": "せんべい"
+ },
+ "torii": {
+  "q": "torii",
+  "w": "鳥居"
+ },
+ "sandou": {
+  "q": "sando shrine approach",
+  "w": "参道"
+ },
+ "komainu": {
+  "q": "komainu",
+  "w": "狛犬"
+ },
+ "chouzuya": {
+  "q": "chozuya temizuya",
+  "w": "手水舎"
+ },
+ "saisenbako": {
+  "q": "saisen box",
+  "w": "賽銭箱"
+ },
+ "suzu": {
+  "q": "shrine bell rope",
+  "w": "鈴"
+ },
+ "haiden": {
+  "q": "haiden shrine",
+  "w": "拝殿"
+ },
+ "honden": {
+  "q": "honden shrine",
+  "w": "本殿"
+ },
+ "shimenawa": {
+  "q": "shimenawa",
+  "w": "しめ縄"
+ },
+ "omamori": {
+  "q": "omamori",
+  "w": "お守り"
+ },
+ "omikuji": {
+  "q": "omikuji",
+  "w": "おみくじ"
+ },
+ "ema": {
+  "q": "ema shrine",
+  "w": "絵馬"
+ },
+ "goshuin": {
+  "q": "goshuin",
+  "w": "御朱印"
+ },
+ "miko": {
+  "q": "miko shrine maiden",
+  "w": "巫女"
+ },
+ "chouchin": {
+  "q": "chochin lantern",
+  "w": "提灯"
+ },
+ "sanmon": {
+  "q": "sanmon temple gate",
+  "w": "山門"
+ },
+ "niouzou": {
+  "q": "nio statue",
+  "w": "仁王像"
+ },
+ "gojuunotou": {
+  "q": "five-storied pagoda",
+  "w": "五重塔"
+ },
+ "senkou": {
+  "q": "senko incense burner temple",
+  "w": "線香"
+ },
+ "keidai": {
+  "q": "shrine precincts",
+  "w": "境内"
+ },
+ "hatsumoude": {
+  "q": "hatsumode",
+  "w": "初詣"
+ },
+ "ryokan": {
+  "q": "ryokan",
+  "w": "旅館"
+ },
+ "nakai": {
+  "q": "nakai ryokan",
+  "w": "仲居さん"
+ },
+ "okami": {
+  "q": "okami ryokan",
+  "w": "女将"
+ },
+ "yukata": {
+  "q": "yukata ryokan",
+  "w": "浴衣"
+ },
+ "obi": {
+  "q": "obi yukata",
+  "w": "帯"
+ },
+ "haori": {
+  "q": "haori",
+  "w": "羽織"
+ },
+ "tatami": {
+  "q": "tatami room",
+  "w": "畳"
+ },
+ "zabuton": {
+  "q": "zabuton",
+  "w": "座布団"
+ },
+ "zataku": {
+  "q": "zataku low table",
+  "w": "座卓"
+ },
+ "tokonoma": {
+  "q": "tokonoma",
+  "w": "床の間"
+ },
+ "kakejiku": {
+  "q": "kakejiku",
+  "w": "掛け軸"
+ },
+ "shouji": {
+  "q": "shoji",
+  "w": "障子"
+ },
+ "fusuma": {
+  "q": "fusuma",
+  "w": "襖"
+ },
+ "futon": {
+  "q": "futon tatami room",
+  "w": "布団"
+ },
+ "rotenburo": {
+  "q": "rotenburo",
+  "w": "露天風呂"
+ },
+ "daiyokujou": {
+  "q": "daiyokujo bath",
+  "w": "大浴場"
+ },
+ "kashikiriburo": {
+  "q": "kashikiri buro private bath",
+  "w": "貸切風呂"
+ },
+ "noren": {
+  "q": "noren onsen",
+  "w": "のれん"
+ },
+ "yunomi": {
+  "q": "yunomi",
+  "w": "湯のみ"
+ },
+ "chagashi": {
+  "q": "wagashi tea",
+  "w": "茶菓子"
+ },
+ "kaiseki": {
+  "q": "kaiseki ryokan dinner",
+  "w": "会席料理"
+ },
+ "geta": {
+  "q": "geta sandals",
+  "w": "下駄"
+ },
+ "teien": {
+  "q": "Japanese garden",
+  "w": "日本庭園"
+ },
+ "tsukiyama": {
+  "q": "tsukiyama garden",
+  "w": "築山"
+ },
+ "ike": {
+  "q": "Japanese garden pond",
+  "w": "池"
+ },
+ "nishikigoi": {
+  "q": "nishikigoi",
+  "w": "錦鯉"
+ },
+ "ishidourou": {
+  "q": "ishidoro stone lantern",
+  "w": "石灯籠"
+ },
+ "tobiishi": {
+  "q": "tobiishi stepping stones",
+  "w": "飛び石"
+ },
+ "karesansui": {
+  "q": "karesansui",
+  "w": "枯山水"
+ },
+ "shishiodoshi": {
+  "q": "shishi-odoshi",
+  "w": "鹿威し"
+ },
+ "taikobashi": {
+  "q": "taikobashi",
+  "w": "太鼓橋"
+ },
+ "koke": {
+  "q": "moss garden Kyoto",
+  "w": "苔"
+ },
+ "takegaki": {
+  "q": "takegaki bamboo fence",
+  "w": "竹垣"
+ },
+ "azumaya": {
+  "q": "azumaya pavilion",
+  "w": "東屋"
+ },
+ "chashitsu": {
+  "q": "chashitsu tea house",
+  "w": "茶室"
+ },
+ "tsukubai": {
+  "q": "tsukubai",
+  "w": "蹲踞"
+ },
+ "matsu": {
+  "q": "yukitsuri pine",
+  "w": "松"
+ },
+ "shakkei": {
+  "q": "shakkei borrowed scenery",
+  "w": "借景"
+ }
+}
