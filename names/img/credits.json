@@ -1325,5 +1325,178 @@
    "File:Shimonoseki jiejing.jpg",
    "File:TRB-jiejing.jpg"
   ]
+ },
+ "shika": {
+  "key": "Miyajima deer",
+  "file": "File:Sika deer on Miyajima island, Japan, 20240816 1749 4103.jpg",
+  "by": "Jakub Hałun",
+  "lic": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sika_deer_on_Miyajima_island,_Japan,_20240816_1749_4103.jpg",
+  "alt": [
+   "File:Sika Deer, Miyajima, Japan, 20240816 1653 3982.jpg",
+   "File:Sika deer on Miyajima island, Japan, 20240816 1700 3989.jpg",
+   "File:Sika deer on Miyajima island, Japan, 20240816 1653 3981.jpg",
+   "File:Sika deer on Miyajima island, Japan, 20240816 1659 3987.jpg",
+   "File:20190318 Miyajima deer.jpg"
+  ]
+ },
+ "yuuransen": {
+  "key": "Miyajima sightseeing boat",
+  "file": "File:遊覧船待合処.jpg",
+  "by": "Souka Kinmei",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E9%81%8A%E8%A6%A7%E8%88%B9%E5%BE%85%E5%90%88%E5%87%A6.jpg",
+  "alt": [
+   "File:遊覧船乗り場 - panoramio.jpg",
+   "File:遊覧船（Pleasure boat） - panoramio.jpg",
+   "File:箱根 芦ノ湖遊覧船.jpg",
+   "File:仁王島と遊覧船 - panoramio.jpg",
+   "File:中禅寺湖、遊覧船乗り場 - panoramio.jpg"
+  ]
+ },
+ "ferii": {
+  "key": "Miyajima ferry",
+  "file": "File:Miyajima Ferry Terminal 001.jpg",
+  "by": "Naokijp",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Miyajima_Ferry_Terminal_001.jpg",
+  "alt": [
+   "File:Itsukushima Island, Mt Misen, Torii of Itsukushima Shrine and Ferry for Miyajima Route 001.jpg",
+   "File:JR Ferry, Miyajima Maru 001.jpg",
+   "File:The Miyajima Ferry (14681152481).jpg",
+   "File:Carrying Oysters, Miyajima ferry (15278212503).jpg",
+   "File:Itsukushima Island and JR Miyajima Ferry 2.JPG"
+  ]
+ },
+ "kanchou": {
+  "key": "Itsukushima torii low tide",
+  "file": "File:Torii and Itsukushima Shrine.jpg",
+  "by": "Bernard Gagnon",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Torii_and_Itsukushima_Shrine.jpg",
+  "alt": [
+   "File:MY - Great torii of Itsukushima Shrine at low tide, Miyajima, Japan, 2015.jpg",
+   "File:Itsukushima Shrine Torii 2014.jpg",
+   "File:Itsukushima Floating Torii Gate, Southeast view 20190417 2.jpg",
+   "File:Itsukushima Floating Torii Gate, East view 20190417 1.jpg",
+   "File:Lantern and Torii at low tide, Itsukushima Shrine, Hiroshima - Feb 21, 2009.jpg"
+  ]
+ },
+ "manchou": {
+  "key": "Itsukushima torii high tide",
+  "file": "File:The Torii gate of the Itsukushima shrine- it gets partially submerged during high tide (49494998183).jpg",
+  "by": "shankar s. from Poona (pune), India, India",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_Torii_gate_of_the_Itsukushima_shrine-_it_gets_partially_submerged_during_high_tide_(49494998183).jpg",
+  "alt": [
+   "File:Itsukushima Shrine Torii seen from the east corridor at low tide - spring 2019.jpg",
+   "File:Itsukushima Shrine at high tide.jpg",
+   "File:Another long shot of the torii gate which gets submerged partially during high tide (49495488461).jpg",
+   "File:A selfie by the distant torii gate at Itsukushima- I couldn't wait until high tide (49494966073).jpg",
+   "File:The torii gate in the distance is partially submerged during high tide (49495494131).jpg"
+  ]
+ },
+ "manhooru": {
+  "key": "Japanese design manhole cover color",
+  "file": "File:Manhole cover at Viborg Katedralskole.jpg",
+  "by": "W.carter",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Manhole_cover_at_Viborg_Katedralskole.jpg",
+  "alt": [
+   "File:2017-09-14 (107) Manhole cover by Wallner & Neubert at Bahnhof Rekawinkel.jpg",
+   "File:2018-02-13 (605) Manhole cover by Meier Guss at Bahnhof Mauthausen.jpg",
+   "File:Manhole cover, Berlin (IMG 20190806 094407).jpg",
+   "File:A manhole cover 19.09.24 in Istanbul 10.jpg",
+   "File:A manhole cover 19.09.24 in Istanbul 11.jpg"
+  ]
+ },
+ "benchi": {
+  "key": "bench by the sea",
+  "file": "File:Wave-cut platform below Allt Wen - geograph.org.uk - 1750017.jpg",
+  "by": "Rudi Winter",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Wave-cut_platform_below_Allt_Wen_-_geograph.org.uk_-_1750017.jpg",
+  "alt": [
+   "File:Wave-cut platform.jpg",
+   "File:Wave-cut-platforms.jpg",
+   "File:Wave-cut platform below Allt Wen - geograph.org.uk - 1751658.jpg",
+   "File:Wave-cut platform below Allt Wen - geograph.org.uk - 1751689.jpg",
+   "File:Arikok National Park, limestone wave-cut terrace- Aruba.jpg"
+  ]
+ },
+ "anaba": {
+  "key": "quiet temple path Japan",
+  "file": "File:ガチャの穴場 (29258865177).jpg",
+  "by": "Fabio Achilli from Milano, Italy",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%82%AC%E3%83%81%E3%83%A3%E3%81%AE%E7%A9%B4%E5%A0%B4_(29258865177).jpg",
+  "alt": [
+   "File:有楽町駅前の穴場青果店 (4582454768).jpg",
+   "File:会場の至る所に給水スペースがありますが、ここは穴場@ジュニアSDGsキャンプ (54637019455).jpg",
+   "File:ANA BAR 20200103.jpg",
+   "File:JR貨物 岡山／倉敷(タ).jpg"
+  ]
+ },
+ "roji": {
+  "key": "roji alley Japan",
+  "file": "File:喫茶路地 - Flickr - m-louis.jpg",
+  "by": "m-louis .® from Osaka, Japan",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E5%96%AB%E8%8C%B6%E8%B7%AF%E5%9C%B0_-_Flickr_-_m-louis.jpg",
+  "alt": [
+   "File:Narrow alley (roji) off Pontocho, Kyoto, December 2022.jpg",
+   "File:真盛町路地薔薇 - Flickr - m-louis.jpg",
+   "File:Between the Doors - Flickr - m-louis.jpg"
+  ]
+ },
+ "hitogomi": {
+  "key": "crowded street Japan tourists",
+  "file": "File:Nakamise1411.jpg",
+  "by": "Wikimedia Commons",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Nakamise1411.jpg",
+  "alt": [
+   "File:Lascar Ueno-koen Park (1298835399).jpg"
+  ]
+ },
+ "tapioka": {
+  "key": "bubble tea",
+  "file": "File:Bubble tea by Johnny.jpg",
+  "by": "Baoothersks",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bubble_tea_by_Johnny.jpg",
+  "alt": [
+   "File:Pearl Milk Tea in Chun Shui Tang.jpg",
+   "File:Bubble tea six languages.jpg",
+   "File:Classic bubble tea.jpg",
+   "File:Thai Iced Bubble Tea - Sonoma Pho - Stierch - 2019.jpg",
+   "File:Mixue Ice Cream & Tea Pearl Milk Tea.png"
+  ]
+ },
+ "momijimanjuu": {
+  "key": "momiji manju",
+  "file": "File:Momiji manjū 001.jpg",
+  "by": "Ocdp",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Momiji_manj%C5%AB_001.jpg",
+  "alt": [
+   "File:Momiji manju of Fujiiya.jpg",
+   "File:Momiji manju of Awashimado.jpg",
+   "File:MomijiManjyuu.jpg",
+   "File:Momiji manju of Yamadaya variants.jpg",
+   "File:Momiji manju of Yamadaya (1).jpg"
+  ]
+ },
+ "omiyage": {
+  "key": "omiyage shop Japan",
+  "file": "File:7-ELEVEN Omiyage-Kaidō Kure shop.jpg",
+  "by": "Tokumeigakarinoaoshima",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:7-ELEVEN_Omiyage-Kaid%C5%8D_Kure_shop.jpg",
+  "alt": [
+   "File:Souvenirwinkel “Omiyage Kaidō” in Ekie Hiroshima, -17 oktober 2018.jpg",
+   "File:湯切り (5949175275).jpg",
+   "File:温泉たまご (46347383121).jpg"
+  ]
  }
 }
