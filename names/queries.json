@@ -569,5 +569,182 @@
  "omiyage": {
   "q": "omiyage shop Japan",
   "w": "お土産"
+ },
+ "konbini": {
+  "q": "konbini convenience store Japan",
+  "w": "コンビニ"
+ },
+ "reji": {
+  "q": "Japanese convenience store register",
+  "w": "レジ"
+ },
+ "rejibukuro": {
+  "q": "plastic shopping bag",
+  "w": "レジ袋"
+ },
+ "obentou": {
+  "q": "konbini bento",
+  "w": "お弁当"
+ },
+ "onigiri": {
+  "q": "onigiri convenience store",
+  "w": "おにぎり"
+ },
+ "ohashi": {
+  "q": "waribashi disposable chopsticks",
+  "w": "お箸"
+ },
+ "hottosunakku": {
+  "q": "konbini hot snack fried chicken",
+  "w": "ホットスナック"
+ },
+ "koohiimashin": {
+  "q": "convenience store coffee machine Japan",
+  "w": "コーヒーマシン"
+ },
+ "iitoin": {
+  "q": "convenience store eat-in Japan",
+  "w": "イートインスペース"
+ },
+ "koukyouryoukin": {
+  "q": "utility bill",
+  "w": "公共料金",
+  "skip": true
+ },
+ "takuhaibin": {
+  "q": "takkyubin parcel delivery Japan",
+  "w": "宅配便"
+ },
+ "kopiiki": {
+  "q": "multi copy machine convenience store Japan",
+  "w": "コピー機"
+ },
+ "pointokaado": {
+  "q": "point card",
+  "w": "ポイントカード",
+  "skip": true
+ },
+ "denshimanee": {
+  "q": "Suica card",
+  "w": "電子マネー"
+ },
+ "genkin": {
+  "q": "Japanese yen banknotes coins",
+  "w": "現金"
+ },
+ "shoumikigen": {
+  "q": "best before date label Japan",
+  "w": "賞味期限"
+ },
+ "shinshouhin": {
+  "q": "new product",
+  "w": "新商品",
+  "skip": true
+ },
+ "gomibako": {
+  "q": "trash bins convenience store Japan",
+  "w": "ゴミ箱"
+ },
+ "tenin": {
+  "q": "clerk",
+  "w": "店員",
+  "skip": true
+ },
+ "kaisatsu": {
+  "q": "ticket gates Japan station",
+  "w": "改札"
+ },
+ "kippu": {
+  "q": "Japanese train ticket",
+  "w": "切符"
+ },
+ "kenbaiki": {
+  "q": "ticket vending machine Japan station",
+  "w": "券売機"
+ },
+ "chaaji": {
+  "q": "top up",
+  "w": "チャージ",
+  "skip": true
+ },
+ "seisanki": {
+  "q": "fare adjustment machine Japan",
+  "w": "精算機"
+ },
+ "hoomu": {
+  "q": "train platform Japan",
+  "w": "ホーム"
+ },
+ "jikokuhyou": {
+  "q": "train timetable Japan station",
+  "w": "時刻表"
+ },
+ "kakuekiteisha": {
+  "q": "local train Japan",
+  "w": "各駅停車"
+ },
+ "kyuukou": {
+  "q": "express train sign Japan",
+  "w": "急行"
+ },
+ "norikae": {
+  "q": "transfer sign Japan station",
+  "w": "乗り換え",
+  "skip": true
+ },
+ "shuuden": {
+  "q": "last train",
+  "w": "終電",
+  "skip": true
+ },
+ "shihatsu": {
+  "q": "first train",
+  "w": "始発",
+  "skip": true
+ },
+ "maninndensha": {
+  "q": "crowded train Tokyo",
+  "w": "満員電車"
+ },
+ "yuusenseki": {
+  "q": "priority seat Japan train",
+  "w": "優先席"
+ },
+ "joseisenyou": {
+  "q": "women only car Japan",
+  "w": "女性専用車両"
+ },
+ "tsurikawa": {
+  "q": "tsurikawa train strap",
+  "w": "つり革"
+ },
+ "kiiroisen": {
+  "q": "yellow tactile line platform Japan",
+  "w": "黄色い線"
+ },
+ "deguchi": {
+  "q": "exit sign Japan station",
+  "w": "出口"
+ },
+ "koinrokkaa": {
+  "q": "coin lockers Japan station",
+  "w": "コインロッカー"
+ },
+ "ekiin": {
+  "q": "station staff",
+  "w": "駅員",
+  "skip": true
+ },
+ "chienshoumeisho": {
+  "q": "delay certificate Japan train",
+  "w": "遅延証明書"
+ },
+ "ekiben": {
+  "q": "ekiben",
+  "w": "駅弁"
+ },
+ "shinkansen": {
+  "q": "shinkansen",
+  "w": "新幹線"
  }
 }
