@@ -1341,18 +1341,12 @@
   ]
  },
  "yuuransen": {
-  "key": "Miyajima sightseeing boat",
-  "file": "File:遊覧船待合処.jpg",
-  "by": "Souka Kinmei",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E9%81%8A%E8%A6%A7%E8%88%B9%E5%BE%85%E5%90%88%E5%87%A6.jpg",
-  "alt": [
-   "File:遊覧船乗り場 - panoramio.jpg",
-   "File:遊覧船（Pleasure boat） - panoramio.jpg",
-   "File:箱根 芦ノ湖遊覧船.jpg",
-   "File:仁王島と遊覧船 - panoramio.jpg",
-   "File:中禅寺湖、遊覧船乗り場 - panoramio.jpg"
-  ]
+  "key": "File:箱根 芦ノ湖遊覧船.jpg",
+  "file": "File:箱根 芦ノ湖遊覧船.jpg",
+  "by": "Wikimedia Commons",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E7%AE%B1%E6%A0%B9_%E8%8A%A6%E3%83%8E%E6%B9%96%E9%81%8A%E8%A6%A7%E8%88%B9.jpg",
+  "alt": []
  },
  "ferii": {
   "key": "Miyajima ferry",
@@ -1383,21 +1377,15 @@
   ]
  },
  "manchou": {
-  "key": "Itsukushima torii high tide",
-  "file": "File:The Torii gate of the Itsukushima shrine- it gets partially submerged during high tide (49494998183).jpg",
-  "by": "shankar s. from Poona (pune), India, India",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:The_Torii_gate_of_the_Itsukushima_shrine-_it_gets_partially_submerged_during_high_tide_(49494998183).jpg",
-  "alt": [
-   "File:Itsukushima Shrine Torii seen from the east corridor at low tide - spring 2019.jpg",
-   "File:Itsukushima Shrine at high tide.jpg",
-   "File:Another long shot of the torii gate which gets submerged partially during high tide (49495488461).jpg",
-   "File:A selfie by the distant torii gate at Itsukushima- I couldn't wait until high tide (49494966073).jpg",
-   "File:The torii gate in the distance is partially submerged during high tide (49495494131).jpg"
-  ]
+  "key": "File:Itsukushima Shrine at high tide.jpg",
+  "file": "File:Itsukushima Shrine at high tide.jpg",
+  "by": "JohnnyOneSpeed",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Itsukushima_Shrine_at_high_tide.jpg",
+  "alt": []
  },
  "manhooru": {
-  "key": "Japanese design manhole cover color",
+  "key": "Japanese manhole cover colorful design",
   "file": "File:Manhole cover at Viborg Katedralskole.jpg",
   "by": "W.carter",
   "lic": "Public domain",
@@ -1411,30 +1399,17 @@
   ]
  },
  "benchi": {
-  "key": "bench by the sea",
-  "file": "File:Wave-cut platform below Allt Wen - geograph.org.uk - 1750017.jpg",
-  "by": "Rudi Winter",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Wave-cut_platform_below_Allt_Wen_-_geograph.org.uk_-_1750017.jpg",
+  "key": "park bench Japan",
+  "file": "File:Ōhori Park The stone bench Ōhorikōen Chūō-ku Fukuoka 20260518 173438.jpg",
+  "by": "Hirho",
+  "lic": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%C5%8Chori_Park_The_stone_bench_%C5%8Chorik%C5%8Den_Ch%C5%AB%C5%8D-ku_Fukuoka_20260518_173438.jpg",
   "alt": [
-   "File:Wave-cut platform.jpg",
-   "File:Wave-cut-platforms.jpg",
-   "File:Wave-cut platform below Allt Wen - geograph.org.uk - 1751658.jpg",
-   "File:Wave-cut platform below Allt Wen - geograph.org.uk - 1751689.jpg",
-   "File:Arikok National Park, limestone wave-cut terrace- Aruba.jpg"
-  ]
- },
- "anaba": {
-  "key": "quiet temple path Japan",
-  "file": "File:ガチャの穴場 (29258865177).jpg",
-  "by": "Fabio Achilli from Milano, Italy",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%82%AC%E3%83%81%E3%83%A3%E3%81%AE%E7%A9%B4%E5%A0%B4_(29258865177).jpg",
-  "alt": [
-   "File:有楽町駅前の穴場青果店 (4582454768).jpg",
-   "File:会場の至る所に給水スペースがありますが、ここは穴場@ジュニアSDGsキャンプ (54637019455).jpg",
-   "File:ANA BAR 20200103.jpg",
-   "File:JR貨物 岡山／倉敷(タ).jpg"
+   "File:Ōhori Park The stone bench Ōhorikōen Chūō-ku Fukuoka 20260518 164225.jpg",
+   "File:Ōhori Park The stone bench Ōhorikōen Chūō-ku Fukuoka 20260522 152908.jpg",
+   "File:Ōhori Park The bench with ivy-covered trellis Ōhorikōen Chūō-ku Fukuoka 20260518 173647.jpg",
+   "File:Ōhori Park The stone bench Ōhorikōen Chūō-ku Fukuoka 20260611 155528.jpg",
+   "File:Ōhori Park The octagonal tree bench Ōhorikōen Chūō-ku Fukuoka 20260518 154120.jpg"
   ]
  },
  "roji": {
