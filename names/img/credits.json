@@ -382,20 +382,6 @@
    "File:Butabara pork belly Yakiniku 焼き肉-焼肉 Samgyeopsalgui 삼겹살 Beef Saikoro beef Yakisoba 焼きそば 13.jpg"
   ]
  },
- "toumorokoshi": {
-  "key": "grilled corn soy sauce Japan",
-  "file": "File:Sopa paraguaya (porción de bandeja).jpg",
-  "by": "Tubby3",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Sopa_paraguaya_(porci%C3%B3n_de_bandeja).jpg",
-  "alt": [
-   "File:Sopa Paraguaya.jpg",
-   "File:Sopa paraguaya (servida en tabla de madera).jpg",
-   "File:Sopa paraguaya (horneada).jpg",
-   "File:Sopa Ryguasu.png",
-   "File:Sopa paraguaya (al horno).jpg"
-  ]
- },
  "ringoame": {
   "key": "ringo ame candy apple",
   "file": "File:Pommes d amour.jpg",
@@ -920,17 +906,6 @@
    "File:Kaminaka ryokan hotel, Takayama, 2021.jpg"
   ]
  },
- "yukata": {
-  "key": "yukata ryokan",
-  "file": "File:Tourists dinner in Japan.jpg",
-  "by": "Kinobiel",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Tourists_dinner_in_Japan.jpg",
-  "alt": [
-   "File:Yuuki Konno 2018.jpg",
-   "File:The great mr. Aso Ken (6156187786).jpg"
-  ]
- },
  "obi": {
   "key": "obi yukata",
   "file": "File:Himeji Yukata Matsuri 2009p1 055.jpg",
@@ -1349,34 +1324,6 @@
    "File:Fukuoka City Nishi-takamiya Public Hall entrance 7-16 Heiwa 1-chōme Minami-ku Fukuoka 20230509.jpg",
    "File:Shimonoseki jiejing.jpg",
    "File:TRB-jiejing.jpg"
-  ]
- },
- "saibashi": {
-  "key": "saibashi",
-  "file": "File:Dumplings, Vienna (20180812 150651).jpg",
-  "by": "Matti Blume",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Dumplings,_Vienna_(20180812_150651).jpg",
-  "alt": [
-   "File:Chopsticks-chopspoons.jpg",
-   "File:Sake, Chopsticks, Paper Rest.jpg",
-   "File:Chopsticks (59810130).jpeg",
-   "File:Utensil box for chopsticks and spoons on a table at Han Kki restaurant.jpg",
-   "File:Saibashi and ohashi.jpg"
-  ]
- },
- "zataku": {
-  "key": "chabudai",
-  "file": "File:Chabudai 2024-12-22.jpg",
-  "by": "Asanagi",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Chabudai_2024-12-22.jpg",
-  "alt": [
-   "File:Chabudai 2022-12-25.jpg",
-   "File:Former Kasuya Family House chabudai 2025-11-03.jpg",
-   "File:Farmhouse of Yoshino Family 20130323-07.jpg",
-   "File:Ryusenji no yu (Yokohama-Turugamine) 05.jpg",
-   "File:Tokyo - Tatemonoen (28131625701).jpg"
   ]
  }
 }
