@@ -1,12 +1,16 @@
 {
  "manaita": {
-  "key": "manaita cutting board",
-  "file": "File:Asuka Oni no manaita.jpg",
-  "by": "Wikimedia Commons",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Asuka_Oni_no_manaita.jpg",
+  "key": "cutting board vegetables knife",
+  "file": "File:Halved avocado with a knife on a cutting board in Tuntorp.jpg",
+  "by": "W.carter",
+  "lic": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Halved_avocado_with_a_knife_on_a_cutting_board_in_Tuntorp.jpg",
   "alt": [
-   "File:鬼の爼板 - panoramio.jpg"
+   "File:Woman prepares vegetables in kitchen with cutting board and knife during meal preparation.jpg",
+   "File:Chopping Welsh onion (Allium fistulosum) on a wooden cutting board.jpg",
+   "File:Woman cuts vegetables and fruits on a wooden board in a kitchen.jpg",
+   "File:Middle-aged woman prepares vegetables in kitchen while smiling and holding a knife.jpg",
+   "File:Messer mit Kräutern und Schneidebrett-20090708-RM-193038.jpg"
   ]
  },
  "houchou": {
@@ -24,32 +28,20 @@
   ]
  },
  "otama": {
-  "key": "ladle kitchen utensil",
-  "file": "File:Comines rond point grand perne.jpg",
-  "by": "Velvet",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Comines_rond_point_grand_perne.jpg",
-  "alt": [
-   "File:Pure Iron ladle.jpg",
-   "File:Traditional iron and aluminium ladles ( Himachal Pradesh) ,1.jpg",
-   "File:Ladle-Madagascar (British Museum).jpg",
-   "File:Ladle steel 18j07.JPG",
-   "File:Ladle-Madagascar (British Museum) (detail).jpg"
-  ]
+  "key": "File:Ladle steel 18j07.JPG",
+  "file": "File:Ladle steel 18j07.JPG",
+  "by": "Snowmanradio",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Ladle_steel_18j07.JPG",
+  "alt": []
  },
  "furaigaeshi": {
-  "key": "kitchen spatula turner",
-  "file": "File:Sarcelle cannelle (Spatula cyanoptera).jpg",
-  "by": "Clément Bardot",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Sarcelle_cannelle_(Spatula_cyanoptera).jpg",
-  "alt": [
-   "File:Fishslice1.jpg",
-   "File:Fish Slice 1814-15, W & S Knight, London.jpg",
-   "File:Spatula clypeata MHNT.ZOO.2010.11.18.2.jpg",
-   "File:Ike & Tina Turner, Bestanddeelnr 924-2170 - Restoration.jpg",
-   "File:Joseph Mallord William Turner - The Burning of the Houses of Lords and Commons, 16 October 1834 - 1942.647 - Cleveland Museum of Art.jpg"
-  ]
+  "key": "File:Fishslice1.jpg",
+  "file": "File:Fishslice1.jpg",
+  "by": "FreeDigitalPhotos.net",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Fishslice1.jpg",
+  "alt": []
  },
  "zaru": {
   "key": "colander strainer",
@@ -79,18 +71,12 @@
   ]
  },
  "awadateki": {
-  "key": "whisk kitchen",
-  "file": "File:Schneebesen -- 2022 -- 9748.jpg",
-  "by": "Dietmar Rabich",
+  "key": "File:Whisk (IMG 0265).jpg",
+  "file": "File:Whisk (IMG 0265).jpg",
+  "by": "Matti Blume",
   "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Schneebesen_--_2022_--_9748.jpg",
-  "alt": [
-   "File:Whisk and rubber scraper in a stainless steel kitchen bowl.jpg",
-   "File:Whisks and Wooden Spoons commonly used in Botswana.jpg",
-   "File:Whisk (IMG 0265).jpg",
-   "File:Schneebesen -- 2022 -- 9745.jpg",
-   "File:Okonomiyaki cooking 1 by yoppy.jpg"
-  ]
+  "url": "https://commons.wikimedia.org/wiki/File:Whisk_(IMG_0265).jpg",
+  "alt": []
  },
  "piiraa": {
   "key": "vegetable peeler",
@@ -143,32 +129,20 @@
   ]
  },
  "furaipan": {
-  "key": "frying pan",
-  "file": "File:Frying pan Naxos NAMA20935.jpg",
-  "by": "Jebulon",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Frying_pan_Naxos_NAMA20935.jpg",
-  "alt": [
-   "File:Pfanne (Edelstahl).jpg",
-   "File:Innervillgraten - Oberstalleralm - Almhütte vulgo Außer-Obergruber - 2.jpg",
-   "File:Frying pan pan.jpg",
-   "File:Frying pan with black handle.jpg",
-   "File:Frying Pan 2 2019-03-21.jpg"
-  ]
+  "key": "File:Frying pan with black handle.jpg",
+  "file": "File:Frying pan with black handle.jpg",
+  "by": "User:Lcarsdata",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Frying_pan_with_black_handle.jpg",
+  "alt": []
  },
  "nabe": {
-  "key": "nabe pot",
-  "file": "File:Biggest nabe pot in Japan monument.jpg",
-  "by": "Gpwitteveen",
+  "key": "File:Nabe Kansai style.jpg",
+  "file": "File:Nabe Kansai style.jpg",
+  "by": "User:Toki-ho and User:Ananda",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Biggest_nabe_pot_in_Japan_monument.jpg",
-  "alt": [
-   "File:Inside the little nabe pot. (4248466343).jpg",
-   "File:Nabe Kansai style.jpg",
-   "File:Mizore nabe of Matsudo.jpeg",
-   "File:About Nabemono (Cookings by Rosanjin).png",
-   "File:Crab Nabe Hot Pot (21746999300).jpg"
-  ]
+  "url": "https://commons.wikimedia.org/wiki/File:Nabe_Kansai_style.jpg",
+  "alt": []
  },
  "donabe": {
   "key": "donabe",
@@ -297,18 +271,12 @@
   ]
  },
  "kankisen": {
-  "key": "range hood kitchen",
-  "file": "File:Range hood exhaust pipe.jpg",
-  "by": "Fumikas Sagisavas",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Range_hood_exhaust_pipe.jpg",
-  "alt": [
-   "File:California Kitchen Range Hood.jpg",
-   "File:Exhaust hood air dampers.jpg",
-   "File:Exhaust hood (29272990684).jpg",
-   "File:EFTA00000398 - Small kitchen with white cabinets a stainless steel sink black and white checkered flooring and a range hood above the counter.jpg",
-   "File:Cappa d'aspirazione Silverline.jpg"
-  ]
+  "key": "File:California Kitchen Range Hood.jpg",
+  "file": "File:California Kitchen Range Hood.jpg",
+  "by": "Stilfehler",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:California_Kitchen_Range_Hood.jpg",
+  "alt": []
  },
  "yatai": {
   "key": "yatai Fukuoka",
@@ -365,18 +333,12 @@
   ]
  },
  "yakisoba": {
-  "key": "yakisoba",
-  "file": "File:Chicken yakisoba - Korpan.jpg",
-  "by": "Andy Li",
+  "key": "File:Yakisoba Houhi.jpg",
+  "file": "File:Yakisoba Houhi.jpg",
+  "by": "Kykk wiki",
   "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Chicken_yakisoba_-_Korpan.jpg",
-  "alt": [
-   "File:Pork yakisoba and tofu yakisoba, Korpan, Brighton.jpg",
-   "File:Yakisoba Houhi.jpg",
-   "File:Yakisoba - Tora Taverna Japonesa.jpg",
-   "File:Yakisoba amb verdures - Tora Taverna Japonesa.jpg",
-   "File:Fukaya Negi Curry Yakisoba by Kaede.jpg"
-  ]
+  "url": "https://commons.wikimedia.org/wiki/File:Yakisoba_Houhi.jpg",
+  "alt": []
  },
  "ikayaki": {
   "key": "ikayaki grilled squid",
@@ -421,7 +383,7 @@
   ]
  },
  "toumorokoshi": {
-  "key": "yaki tomorokoshi grilled corn",
+  "key": "grilled corn soy sauce Japan",
   "file": "File:Sopa paraguaya (porción de bandeja).jpg",
   "by": "Tubby3",
   "lic": "CC BY-SA 4.0",
@@ -430,7 +392,7 @@
    "File:Sopa Paraguaya.jpg",
    "File:Sopa paraguaya (servida en tabla de madera).jpg",
    "File:Sopa paraguaya (horneada).jpg",
-   "File:Sopa paraguaya (ración).jpg",
+   "File:Sopa Ryguasu.png",
    "File:Sopa paraguaya (al horno).jpg"
   ]
  },
@@ -473,18 +435,12 @@
   ]
  },
  "babykasutera": {
-  "key": "baby castella",
-  "file": "File:Castella,made in nagasaki-city,japan.JPG",
-  "by": "katorisi",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Castella,made_in_nagasaki-city,japan.JPG",
-  "alt": [
-   "File:Castella 001.jpg",
-   "File:Chinchin-yaki baby castella stall Kainan Shrine Summer Festival Misaki.jpg",
-   "File:ベビーカステラ (7575122356).jpg",
-   "File:Castella EchigoyaTareidou.jpg",
-   "File:鬼子母神社 Tokyo, Japan KODAK 500T 5219 Lomo LC-A+ (31781488612).jpg"
-  ]
+  "key": "File:ベビーカステラ (7575122356).jpg",
+  "file": "File:ベビーカステラ (7575122356).jpg",
+  "by": "Daniel Rubio from Sevilla, España",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%99%E3%83%93%E3%83%BC%E3%82%AB%E3%82%B9%E3%83%86%E3%83%A9_(7575122356).jpg",
+  "alt": []
  },
  "taiyaki": {
   "key": "taiyaki",
@@ -599,18 +555,12 @@
   ]
  },
  "namabiiru": {
-  "key": "draft beer mug Japan",
-  "file": "File:8 degree fresh beer 🍺.jpg",
-  "by": "Fumikas Sagisavas",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:8_degree_fresh_beer_%F0%9F%8D%BA.jpg",
-  "alt": [
-   "File:Pilsner urquell mug.jpg",
-   "File:Goldstar beer from the tap.JPG",
-   "File:Hacker-Pschorr Oktoberfest Girl Remix.jpg",
-   "File:Asahi Breweries Draught beer (For Chinese Market).jpg",
-   "File:BeerPro Draft Beer Equipment Example.jpg"
-  ]
+  "key": "File:Pilsner urquell mug.jpg",
+  "file": "File:Pilsner urquell mug.jpg",
+  "by": "Steven Walling",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pilsner_urquell_mug.jpg",
+  "alt": []
  },
  "lemonsour": {
   "key": "lemon sour drink",
@@ -627,18 +577,12 @@
   ]
  },
  "lemonbeer": {
-  "key": "lemon beer",
-  "file": "File:Korean beer-Cass Lemon-01.jpg",
-  "by": "Timber Tank",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Korean_beer-Cass_Lemon-01.jpg",
-  "alt": [
-   "File:Kamenitza lemon beer.4.JPG",
-   "File:Noma Beer with Lemon Myrtle and Cherry Ale (26102990926).jpg",
-   "File:Del Rio Lemon Agave.jpg",
-   "File:Willem Claesz Heda - Roemer, beer glass and lemon with a knife 442821 m 1.jpg",
-   "File:Landerbräu (AH) Radler Lemon 0.0.jpg"
-  ]
+  "key": "File:Kamenitza lemon beer.4.JPG",
+  "file": "File:Kamenitza lemon beer.4.JPG",
+  "by": "LeeKeoma",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Kamenitza_lemon_beer.4.JPG",
+  "alt": []
  },
  "amazake": {
   "key": "amazake",
@@ -763,18 +707,12 @@
   ]
  },
  "suzu": {
-  "key": "shrine bell rope",
-  "file": "File:Bell-rope.jpg",
-  "by": "些細な日常",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Bell-rope.jpg",
-  "alt": [
-   "File:Amenoshirahano shrine - ibaraki - bell rope zoom in - 2019-4-29.jpg",
-   "File:Japanese shrine Bell01.jpg",
-   "File:StRochDec07ChapelLadderBell.jpg",
-   "File:Cairo- Panorama, No. 1 (SM stf981).png",
-   "File:Alexandria of Egypt- General View, Left Part, No. 1 (SM stf547a).png"
-  ]
+  "key": "File:Japanese shrine Bell01.jpg",
+  "file": "File:Japanese shrine Bell01.jpg",
+  "by": "Wikimedia Commons",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Japanese_shrine_Bell01.jpg",
+  "alt": []
  },
  "haiden": {
   "key": "haiden shrine",
@@ -805,18 +743,12 @@
   ]
  },
  "shimenawa": {
-  "key": "shimenawa",
-  "file": "File:Shimenawa at Maruhan Namba.jpg",
-  "by": "Mr.ちゅらさん",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Shimenawa_at_Maruhan_Namba.jpg",
-  "alt": [
-   "File:Shimenawa - Meiji Shrine.jpg",
-   "File:Shimenawa at Kanda Myojin.jpg",
-   "File:Shimenawa shrine01.jpg",
-   "File:Shimenawa-Meigetsuin.jpg",
-   "File:Shimenawa decoration.jpg"
-  ]
+  "key": "File:Shimenawa - Meiji Shrine.jpg",
+  "file": "File:Shimenawa - Meiji Shrine.jpg",
+  "by": "Stéfan Le Dû from Nantes, France",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Shimenawa_-_Meiji_Shrine.jpg",
+  "alt": []
  },
  "omamori": {
   "key": "omamori",
@@ -889,32 +821,26 @@
   ]
  },
  "chouchin": {
-  "key": "chochin lantern",
-  "file": "File:Bura chochin collapsible lantern 1.JPG",
-  "by": "Samuraiantiqueworld",
+  "key": "Kaminarimon lantern",
+  "file": "File:Kaminarimon Lantern Condensed 2006.JPG",
+  "by": "Torsodog",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Bura_chochin_collapsible_lantern_1.JPG",
+  "url": "https://commons.wikimedia.org/wiki/File:Kaminarimon_Lantern_Condensed_2006.JPG",
   "alt": [
-   "File:Bura chochin collapsible lantern 2.JPG",
-   "File:Bura chochin collapsible lantern.JPG",
-   "File:Kuki Chōchin Matsuri 01.jpg",
-   "File:Kuki Chōchin Matsuri 05.jpg",
-   "File:Kuki Chōchin Matsuri 03.jpg"
+   "File:Kaminarimon lantern bottom 2006.JPG",
+   "File:Lantern of Kaminarimon Gate.JPG",
+   "File:Lantern of Kaminarimon Gate (2).JPG",
+   "File:Kaminarimon lantern bottom by cathykid in Tokyo.jpg",
+   "File:Lantern of Kaminarimon Gate (1).JPG"
   ]
  },
  "sanmon": {
-  "key": "sanmon temple gate",
-  "file": "File:View of Tenju-an temple from the Sanmon gate, Kyoto, 20240820 1210 5064.jpg",
+  "key": "File:Sanmon gate, Nanzenji Temple, Kyoto, 20240820 1205 5050.jpg",
+  "file": "File:Sanmon gate, Nanzenji Temple, Kyoto, 20240820 1205 5050.jpg",
   "by": "Jakub Hałun",
   "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:View_of_Tenju-an_temple_from_the_Sanmon_gate,_Kyoto,_20240820_1210_5064.jpg",
-  "alt": [
-   "File:View of Tenju-an temple from the Sanmon gate, Kyoto, 20240820 1208 5054.jpg",
-   "File:Tofukuji-Sanmon-M9589.jpg",
-   "File:Sanmon, Engaku-ji.jpg",
-   "File:Sanmon gate, Nanzenji Temple, Kyoto, 20240820 1205 5050.jpg",
-   "File:Daitokuji Sanmon Rue.jpg"
-  ]
+  "url": "https://commons.wikimedia.org/wiki/File:Sanmon_gate,_Nanzenji_Temple,_Kyoto,_20240820_1205_5050.jpg",
+  "alt": []
  },
  "niouzou": {
   "key": "nio statue",
@@ -945,18 +871,12 @@
   ]
  },
  "senkou": {
-  "key": "senko incense burner temple",
-  "file": "File:Incense in Vietnam.jpg",
-  "by": "Trantuanviet",
+  "key": "File:Smoke Incense AB.jpg",
+  "file": "File:Smoke Incense AB.jpg",
+  "by": "Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱",
   "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Incense_in_Vietnam.jpg",
-  "alt": [
-   "File:China-Schanghai-Jade Buddha-Temple-5176573.jpg",
-   "File:Incense stick.JPG",
-   "File:Jinan Thousand Buddhas Monastery Incense -20150520-RM-101936.jpg",
-   "File:Drying incense 65.jpg",
-   "File:Smoke Incense AB.jpg"
-  ]
+  "url": "https://commons.wikimedia.org/wiki/File:Smoke_Incense_AB.jpg",
+  "alt": []
  },
  "keidai": {
   "key": "shrine precincts",
@@ -998,30 +918,6 @@
    "File:Ryokan Kashima Honkan.jpg",
    "File:Kadoyonezawaya Ryokan, Youth Hostel, Japan.jpg",
    "File:Kaminaka ryokan hotel, Takayama, 2021.jpg"
-  ]
- },
- "nakai": {
-  "key": "nakai ryokan",
-  "file": "File:Kyu nakai ryokan.jpg",
-  "by": "Longstar",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Kyu_nakai_ryokan.jpg",
-  "alt": [
-   "File:A nakai dispatched by Fukudaya for a party at Rosanjin's home, in the back is Sidney Cardozo.png",
-   "File:Looking Capable- The Appearance of a Kyoto Waitress of the Meiji Era LACMA M.2007.152.62.jpg",
-   "File:251115 View of Nakai, Kanagawa 10.jpg",
-   "File:251115 View of Nakai, Kanagawa 05.jpg",
-   "File:Goryō jinja (Nakai, Shinjuku) 08.jpg"
-  ]
- },
- "okami": {
-  "key": "okami ryokan",
-  "file": "File:代县面塑—杨门女将.jpg",
-  "by": "安昊帅",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E4%BB%A3%E5%8E%BF%E9%9D%A2%E5%A1%91%E2%80%94%E6%9D%A8%E9%97%A8%E5%A5%B3%E5%B0%86.jpg",
-  "alt": [
-   "File:NDL1311282 南与兵衛・重次兵衛女将おはや／金神長五郎・南方重次兵衛.jpg"
   ]
  },
  "yukata": {
@@ -1078,18 +974,12 @@
   ]
  },
  "zabuton": {
-  "key": "zabuton",
-  "file": "File:Zabuton (9541262085).jpg",
-  "by": "Manabu Itoh",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Zabuton_(9541262085).jpg",
-  "alt": [
-   "File:E3-700 R18 Toreiyu car zabuton 20220205.JPG",
-   "File:This zabuton is super comfortable for taking nap! (9639028501).jpg",
-   "File:Zabuton.jpg",
-   "File:Japanese chair and armrest.jpg",
-   "File:A Tipical Reasaurant 01 (514409396).jpg"
-  ]
+  "key": "File:Zabuton.jpg",
+  "file": "File:Zabuton.jpg",
+  "by": "No machine-readable author provided. Lusheeta~commonswiki assumed (based on copy",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Zabuton.jpg",
+  "alt": []
  },
  "tokonoma": {
   "key": "tokonoma",
@@ -1134,18 +1024,12 @@
   ]
  },
  "fusuma": {
-  "key": "fusuma",
-  "file": "File:Decorated fusuma being thrown out by construction workers, in Shibuya.jpg",
-  "by": "Syced",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Decorated_fusuma_being_thrown_out_by_construction_workers,_in_Shibuya.jpg",
-  "alt": [
-   "File:Hearn1898-Boy-who-drew-cats-p07-boy-drew-on-fusuma.jpg",
-   "File:A SIX-MATTED ROOM AND VERANDAH. (1910) - illustration - page 041.png",
-   "File:Kotsu-ji fusuma 2023-05 (2).jpg",
-   "File:Fusuma with NOGUCHI Ujo's Poem.jpg",
-   "File:Kotsu-ji fusuma 2023-05 (3).jpg"
-  ]
+  "key": "File:Kotsu-ji fusuma 2023-05 (2).jpg",
+  "file": "File:Kotsu-ji fusuma 2023-05 (2).jpg",
+  "by": "Asturio Cantabrio",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kotsu-ji_fusuma_2023-05_(2).jpg",
+  "alt": []
  },
  "futon": {
   "key": "futon tatami room",
@@ -1162,18 +1046,12 @@
   ]
  },
  "rotenburo": {
-  "key": "rotenburo",
-  "file": "File:Orange Spring Mound at Mammoth Hot Springs.jpg",
-  "by": "Brocken Inaglory",
+  "key": "File:Tsurunoyu onsen rotenburo2.JPG",
+  "file": "File:Tsurunoyu onsen rotenburo2.JPG",
+  "by": "Markmark28",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Orange_Spring_Mound_at_Mammoth_Hot_Springs.jpg",
-  "alt": [
-   "File:Dead trees at Mammoth Hot Springs.jpg",
-   "File:Upper Terraces of Mammoth Hot Springs.jpg",
-   "File:Crepuscular rays and Dead trees at Mammoth Hot Springs.jpg",
-   "File:Hot spring system in Yuzawa.jpg",
-   "File:Tsurunoyu onsen rotenburo2.JPG"
-  ]
+  "url": "https://commons.wikimedia.org/wiki/File:Tsurunoyu_onsen_rotenburo2.JPG",
+  "alt": []
  },
  "daiyokujou": {
   "key": "daiyokujo bath",
@@ -1190,18 +1068,12 @@
   ]
  },
  "kashikiriburo": {
-  "key": "kashikiri buro private bath",
-  "file": "File:Family bath (34475722520).jpg",
-  "by": "hedera.baltica from Wrocław, Poland",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Family_bath_(34475722520).jpg",
-  "alt": [
-   "File:Family Bath Time (12119998563).jpg",
-   "File:Spa Kinjyou, family bath, Kanazawa, Ishikawa Prefecture.jpg",
-   "File:Sunset in Bath on the Pamlico River - panoramio.jpg",
-   "File:渋温泉金具屋旅館の斎月の湯.jpg",
-   "File:Le Bain de famille (BM 1999,0627.59).jpg"
-  ]
+  "key": "File:渋温泉金具屋旅館の斎月の湯.jpg",
+  "file": "File:渋温泉金具屋旅館の斎月の湯.jpg",
+  "by": "Komoro no kaze",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E6%B8%8B%E6%B8%A9%E6%B3%89%E9%87%91%E5%85%B7%E5%B1%8B%E6%97%85%E9%A4%A8%E3%81%AE%E6%96%8E%E6%9C%88%E3%81%AE%E6%B9%AF.jpg",
+  "alt": []
  },
  "noren": {
   "key": "noren onsen",
@@ -1285,17 +1157,14 @@
   ]
  },
  "tsukiyama": {
-  "key": "tsukiyama garden",
-  "file": "File:築山図庭画畫 余慶作り庭の図-A Compendium of Model Gardens (Tsukiyama no zu niwa zukushi; Yokei tsukuri niwa no zu) MET JIB86 004.jpg",
-  "by": "Hishikawa Moronobu",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E7%AF%89%E5%B1%B1%E5%9B%B3%E5%BA%AD%E7%94%BB%E7%95%AB_%E4%BD%99%E6%85%B6%E4%BD%9C%E3%82%8A%E5%BA%AD%E3%81%AE%E5%9B%B3-A_Compendium_of_Model_Gardens_(Tsukiyama_no_zu_niwa_zukushi;_Yokei_tsukuri_niwa_no_zu)_MET_JIB86_004.jpg",
+  "key": "tsukiyama Japanese garden hill",
+  "file": "File:Tsukiyama Chisen Garden at Kōko-en 1.jpg",
+  "by": "Christophe95",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Tsukiyama_Chisen_Garden_at_K%C5%8Dko-en_1.jpg",
   "alt": [
-   "File:築山図庭画畫 余慶作り庭の図-A Compendium of Model Gardens (Tsukiyama no zu niwa zukushi; Yokei tsukuri niwa no zu) MET JIB86 006.jpg",
-   "File:築山図庭画畫 余慶作り庭の図-A Compendium of Model Gardens (Tsukiyama no zu niwa zukushi; Yokei tsukuri niwa no zu) MET JIB86 008.jpg",
-   "File:築山図庭画畫 余慶作り庭の図-A Compendium of Model Gardens (Tsukiyama no zu niwa zukushi; Yokei tsukuri niwa no zu) MET JIB86 001.jpg",
-   "File:築山図庭画畫 余慶作り庭の図-A Compendium of Model Gardens (Tsukiyama no zu niwa zukushi; Yokei tsukuri niwa no zu) MET JIB86 005.jpg",
-   "File:築山図庭画畫 余慶作り庭の図-A Compendium of Model Gardens (Tsukiyama no zu niwa zukushi; Yokei tsukuri niwa no zu) MET JIB86 002.jpg"
+   "File:Tsukiyama Chisen Garden at Kōko-en 2.jpg",
+   "File:Tsukiyama Chisen Garden at Kōko-en 3.jpg"
   ]
  },
  "ike": {
@@ -1411,18 +1280,12 @@
   ]
  },
  "takegaki": {
-  "key": "takegaki bamboo fence",
-  "file": "File:Children playing at sunset on a Mekong bank in Si Phan Don.jpg",
-  "by": "Basile Morin",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Children_playing_at_sunset_on_a_Mekong_bank_in_Si_Phan_Don.jpg",
-  "alt": [
-   "File:Giant tarpaulin covering a road under construction at sunrise with a colorful sky in Don Det Laos.jpg",
-   "File:Tiny house surrounded by trees, inhabited in the middle of green paddy fields in sunshine under a stormy sky at golden hour in Laos.jpg",
-   "File:Bamboo Fence and Gate (8407445679).jpg",
-   "File:Bamboo fence surrounding a compund in zada.jpg",
-   "File:Bamboo Fence - Agri-Horticultural Society of India - Alipore - Kolkata 2013-01-05 2371.JPG"
-  ]
+  "key": "File:Bamboo Fence and Gate (8407445679).jpg",
+  "file": "File:Bamboo Fence and Gate (8407445679).jpg",
+  "by": "Michael Coghlan from Adelaide, Australia",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bamboo_Fence_and_Gate_(8407445679).jpg",
+  "alt": []
  },
  "azumaya": {
   "key": "azumaya pavilion",
@@ -1439,18 +1302,12 @@
   ]
  },
  "chashitsu": {
-  "key": "chashitsu tea house",
-  "file": "File:2019 Japanese Garden Moscow Chashitsu 01.jpg",
-  "by": "Andrey Korzun",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:2019_Japanese_Garden_Moscow_Chashitsu_01.jpg",
-  "alt": [
-   "File:2019 Japanese Garden Moscow Chashitsu 03.jpg",
-   "File:Tea house hamburg.jpg",
-   "File:Urakuen Joan.jpg",
-   "File:Afternoon-Tea-at-Japanese-Village-Knightsbridge-1886.jpg",
-   "File:Tea house window japanese gardens hermann park 1994 houston.png"
-  ]
+  "key": "File:Urakuen Joan.jpg",
+  "file": "File:Urakuen Joan.jpg",
+  "by": "Lombroso",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Urakuen_Joan.jpg",
+  "alt": []
  },
  "tsukubai": {
   "key": "tsukubai",
@@ -1492,6 +1349,34 @@
    "File:Fukuoka City Nishi-takamiya Public Hall entrance 7-16 Heiwa 1-chōme Minami-ku Fukuoka 20230509.jpg",
    "File:Shimonoseki jiejing.jpg",
    "File:TRB-jiejing.jpg"
+  ]
+ },
+ "saibashi": {
+  "key": "saibashi",
+  "file": "File:Dumplings, Vienna (20180812 150651).jpg",
+  "by": "Matti Blume",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dumplings,_Vienna_(20180812_150651).jpg",
+  "alt": [
+   "File:Chopsticks-chopspoons.jpg",
+   "File:Sake, Chopsticks, Paper Rest.jpg",
+   "File:Chopsticks (59810130).jpeg",
+   "File:Utensil box for chopsticks and spoons on a table at Han Kki restaurant.jpg",
+   "File:Saibashi and ohashi.jpg"
+  ]
+ },
+ "zataku": {
+  "key": "chabudai",
+  "file": "File:Chabudai 2024-12-22.jpg",
+  "by": "Asanagi",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chabudai_2024-12-22.jpg",
+  "alt": [
+   "File:Chabudai 2022-12-25.jpg",
+   "File:Former Kasuya Family House chabudai 2025-11-03.jpg",
+   "File:Farmhouse of Yoshino Family 20130323-07.jpg",
+   "File:Ryusenji no yu (Yokohama-Turugamine) 05.jpg",
+   "File:Tokyo - Tatemonoen (28131625701).jpg"
   ]
  }
 }
