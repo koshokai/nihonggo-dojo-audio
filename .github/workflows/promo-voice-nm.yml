@@ -1,0 +1,40 @@
+# 宣传视频「一看就懂的日语」对话版的配音：英语对话（Kokoro：af_heart = ミケ，am_michael = パン），日语单词（VOICEVOX:春日部つむぎ）。
+# 读 promo/lines-nm-*.json，生成 promo/voice-nm-*/，提交回本仓库。
+name: Promo voice (names)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['promo/lines-nm-*.json']
+permissions:
+  contents: write
+jobs:
+  voice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: promo
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install
+        run: |
+          docker run -d --name voicevox --log-driver none -p 50021:50021 voicevox/voicevox_engine:cpu-latest > /dev/null
+          sudo apt-get update -q && sudo apt-get install -yq espeak-ng
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "kokoro>=0.9" soundfile numpy
+      - name: English
+        run: |
+          python3 promo/voice_en.py promo/lines-nm-en-a.json promo/voice-nm-en-a af_heart 1.0
+          python3 promo/voice_en.py promo/lines-nm-en-b.json promo/voice-nm-en-b am_michael 1.0
+      - name: Japanese
+        run: |
+          for i in $(seq 1 60); do curl -sf http://127.0.0.1:50021/version && break; sleep 3; done
+          mkdir -p promo/voice-nm-ja && SPEED=0.92 python3 promo/voice.py promo/lines-nm-ja.json promo/voice-nm-ja 8
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add promo/voice-nm-*
+          git diff --cached --quiet || { git commit -qm "promo: names dialogue voice (Kokoro, VOICEVOX:春日部つむぎ)" && git pull -q --rebase && git push -q; }
