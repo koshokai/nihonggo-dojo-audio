@@ -473,5 +473,97 @@
  "shakkei": {
   "q": "shakkei borrowed scenery",
   "w": "借景"
+ },
+ "shika": {
+  "q": "Miyajima deer",
+  "w": "鹿"
+ },
+ "kowagaru": {
+  "q": "scared",
+  "w": "怖がる",
+  "skip": true
+ },
+ "bibiru": {
+  "q": "spooked",
+  "w": "ビビる",
+  "skip": true
+ },
+ "koshigahikeru": {
+  "q": "shrink back",
+  "w": "腰が引ける",
+  "skip": true
+ },
+ "osoruosoru": {
+  "q": "timidly",
+  "w": "おそるおそる",
+  "skip": true
+ },
+ "yokeru": {
+  "q": "dodge",
+  "w": "よける",
+  "skip": true
+ },
+ "yuuransen": {
+  "q": "Miyajima sightseeing boat",
+  "w": "遊覧船"
+ },
+ "ferii": {
+  "q": "Miyajima ferry",
+  "w": "フェリー"
+ },
+ "kanchou": {
+  "q": "Itsukushima torii low tide",
+  "w": "干潮"
+ },
+ "manchou": {
+  "q": "Itsukushima torii high tide",
+  "w": "満潮"
+ },
+ "manhooru": {
+  "q": "Japanese design manhole cover color",
+  "w": "マンホール"
+ },
+ "benchi": {
+  "q": "bench by the sea",
+  "w": "ベンチ"
+ },
+ "ningenkansatsu": {
+  "q": "people watching",
+  "w": "人間観察",
+  "skip": true
+ },
+ "anaba": {
+  "q": "quiet temple path Japan",
+  "w": "穴場"
+ },
+ "roji": {
+  "q": "roji alley Japan",
+  "w": "路地"
+ },
+ "hitogomi": {
+  "q": "crowded street Japan tourists",
+  "w": "人混み"
+ },
+ "inbaundo": {
+  "q": "inbound",
+  "w": "インバウンド",
+  "skip": true
+ },
+ "jidori": {
+  "q": "selfie",
+  "w": "自撮り",
+  "skip": true
+ },
+ "tapioka": {
+  "q": "bubble tea",
+  "w": "タピオカミルクティー"
+ },
+ "momijimanjuu": {
+  "q": "momiji manju",
+  "w": "もみじ饅頭"
+ },
+ "omiyage": {
+  "q": "omiyage shop Japan",
+  "w": "お土産"
  }
 }
