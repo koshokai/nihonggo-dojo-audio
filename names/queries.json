@@ -523,7 +523,8 @@
  },
  "manhooru": {
   "q": "Japanese manhole cover colorful design",
-  "w": "マンホール"
+  "w": "マンホール",
+  "skip": true
  },
  "benchi": {
   "q": "park bench Japan",
