@@ -505,7 +505,8 @@
  },
  "yuuransen": {
   "q": "Miyajima sightseeing boat",
-  "w": "遊覧船"
+  "w": "遊覧船",
+  "file": "File:箱根 芦ノ湖遊覧船.jpg"
  },
  "ferii": {
   "q": "Miyajima ferry",
@@ -517,14 +518,15 @@
  },
  "manchou": {
   "q": "Itsukushima torii high tide",
-  "w": "満潮"
+  "w": "満潮",
+  "file": "File:Itsukushima Shrine at high tide.jpg"
  },
  "manhooru": {
-  "q": "Japanese design manhole cover color",
+  "q": "Japanese manhole cover colorful design",
   "w": "マンホール"
  },
  "benchi": {
-  "q": "bench by the sea",
+  "q": "park bench Japan",
   "w": "ベンチ"
  },
  "ningenkansatsu": {
@@ -534,7 +536,8 @@
  },
  "anaba": {
   "q": "quiet temple path Japan",
-  "w": "穴場"
+  "w": "穴場",
+  "skip": true
  },
  "roji": {
   "q": "roji alley Japan",
