@@ -576,7 +576,8 @@
  },
  "reji": {
   "q": "Japanese convenience store register",
-  "w": "レジ"
+  "w": "レジ",
+  "skip": true
  },
  "rejibukuro": {
   "q": "plastic shopping bag",
@@ -592,19 +593,23 @@
  },
  "ohashi": {
   "q": "waribashi disposable chopsticks",
-  "w": "お箸"
+  "w": "お箸",
+  "skip": true
  },
  "hottosunakku": {
   "q": "konbini hot snack fried chicken",
-  "w": "ホットスナック"
+  "w": "ホットスナック",
+  "skip": true
  },
  "koohiimashin": {
   "q": "convenience store coffee machine Japan",
-  "w": "コーヒーマシン"
+  "w": "コーヒーマシン",
+  "skip": true
  },
  "iitoin": {
   "q": "convenience store eat-in Japan",
-  "w": "イートインスペース"
+  "w": "イートインスペース",
+  "skip": true
  },
  "koukyouryoukin": {
   "q": "utility bill",
@@ -613,11 +618,13 @@
  },
  "takuhaibin": {
   "q": "takkyubin parcel delivery Japan",
-  "w": "宅配便"
+  "w": "宅配便",
+  "skip": true
  },
  "kopiiki": {
   "q": "multi copy machine convenience store Japan",
-  "w": "コピー機"
+  "w": "コピー機",
+  "skip": true
  },
  "pointokaado": {
   "q": "point card",
@@ -634,7 +641,8 @@
  },
  "shoumikigen": {
   "q": "best before date label Japan",
-  "w": "賞味期限"
+  "w": "賞味期限",
+  "skip": true
  },
  "shinshouhin": {
   "q": "new product",
@@ -643,7 +651,8 @@
  },
  "gomibako": {
   "q": "trash bins convenience store Japan",
-  "w": "ゴミ箱"
+  "w": "ゴミ箱",
+  "skip": true
  },
  "tenin": {
   "q": "clerk",
@@ -655,7 +664,7 @@
   "w": "改札"
  },
  "kippu": {
-  "q": "Japanese train ticket",
+  "q": "乗車券 切符",
   "w": "切符"
  },
  "kenbaiki": {
@@ -672,20 +681,23 @@
   "w": "精算機"
  },
  "hoomu": {
-  "q": "train platform Japan",
+  "q": "railway station platform Japan train arriving",
   "w": "ホーム"
  },
  "jikokuhyou": {
   "q": "train timetable Japan station",
-  "w": "時刻表"
+  "w": "時刻表",
+  "skip": true
  },
  "kakuekiteisha": {
   "q": "local train Japan",
-  "w": "各駅停車"
+  "w": "各駅停車",
+  "skip": true
  },
  "kyuukou": {
   "q": "express train sign Japan",
-  "w": "急行"
+  "w": "急行",
+  "skip": true
  },
  "norikae": {
   "q": "transfer sign Japan station",
@@ -704,7 +716,8 @@
  },
  "maninndensha": {
   "q": "crowded train Tokyo",
-  "w": "満員電車"
+  "w": "満員電車",
+  "skip": true
  },
  "yuusenseki": {
   "q": "priority seat Japan train",
@@ -744,7 +757,7 @@
   "w": "駅弁"
  },
  "shinkansen": {
-  "q": "shinkansen",
+  "q": "N700 Shinkansen Tokyo Station",
   "w": "新幹線"
  }
 }
