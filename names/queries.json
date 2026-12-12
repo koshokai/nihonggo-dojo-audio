@@ -19,7 +19,8 @@
  },
  "saibashi": {
   "q": "saibashi",
-  "w": "菜箸"
+  "w": "菜箸",
+  "skip": true
  },
  "zaru": {
   "q": "colander strainer",
@@ -141,7 +142,8 @@
  },
  "toumorokoshi": {
   "q": "grilled corn soy sauce Japan",
-  "w": "焼きとうもろこし"
+  "w": "焼きとうもろこし",
+  "skip": true
  },
  "ringoame": {
   "q": "ringo ame candy apple",
@@ -326,7 +328,8 @@
  },
  "yukata": {
   "q": "yukata ryokan",
-  "w": "浴衣"
+  "w": "浴衣",
+  "skip": true
  },
  "obi": {
   "q": "obi yukata",
@@ -347,7 +350,8 @@
  },
  "zataku": {
   "q": "chabudai",
-  "w": "座卓"
+  "w": "座卓",
+  "skip": true
  },
  "tokonoma": {
   "q": "tokonoma",
