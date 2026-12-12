@@ -61,6 +61,12 @@ def search(q):
 
 changed = 0
 for id_, o in Q.items():
+    if o.get('skip'):   # 不配照片（例如是人物的词）：删掉已有的
+        if cred.pop(id_, None) or (OUT / f'{id_}.webp').exists():
+            (OUT / f'{id_}.webp').unlink(missing_ok=True)
+            CF.write_text(json.dumps(cred, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+            changed += 1
+        continue
     key = o.get('file') or o['q']
     if (OUT / f'{id_}.webp').exists() and cred.get(id_, {}).get('key') == key:
         continue
@@ -74,6 +80,9 @@ for id_, o in Q.items():
     pick = next((t for t in cands if t in ok and ok[t]['w'] >= ok[t]['h']), None) or next((t for t in cands if t in ok), None)
     if not pick:
         print('  没找到能用的照片')
+        if id_ in cred and cred[id_].get('key') != key:   # 换了搜索词却没找到：旧照片不对，删掉
+            del cred[id_]; (OUT / f'{id_}.webp').unlink(missing_ok=True)
+            CF.write_text(json.dumps(cred, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
         continue
     data = get(ok[pick]['thumb'])
     if not data:

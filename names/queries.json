@@ -1,6 +1,6 @@
 {
  "manaita": {
-  "q": "manaita cutting board",
+  "q": "cutting board vegetables knife",
   "w": "まな板"
  },
  "houchou": {
@@ -9,14 +9,16 @@
  },
  "otama": {
   "q": "ladle kitchen utensil",
-  "w": "おたま"
+  "w": "おたま",
+  "file": "File:Ladle steel 18j07.JPG"
  },
  "furaigaeshi": {
   "q": "kitchen spatula turner",
-  "w": "フライ返し"
+  "w": "フライ返し",
+  "file": "File:Fishslice1.jpg"
  },
  "saibashi": {
-  "q": "saibashi cooking chopsticks",
+  "q": "saibashi",
   "w": "菜箸"
  },
  "zaru": {
@@ -29,7 +31,8 @@
  },
  "awadateki": {
   "q": "whisk kitchen",
-  "w": "泡立て器"
+  "w": "泡立て器",
+  "file": "File:Whisk (IMG 0265).jpg"
  },
  "piiraa": {
   "q": "vegetable peeler",
@@ -49,11 +52,13 @@
  },
  "furaipan": {
   "q": "frying pan",
-  "w": "フライパン"
+  "w": "フライパン",
+  "file": "File:Frying pan with black handle.jpg"
  },
  "nabe": {
   "q": "nabe pot",
-  "w": "鍋"
+  "w": "鍋",
+  "file": "File:Nabe Kansai style.jpg"
  },
  "donabe": {
   "q": "donabe",
@@ -93,11 +98,13 @@
  },
  "sankakukoonaa": {
   "q": "sink corner strainer",
-  "w": "三角コーナー"
+  "w": "三角コーナー",
+  "skip": true
  },
  "kankisen": {
   "q": "range hood kitchen",
-  "w": "換気扇"
+  "w": "換気扇",
+  "file": "File:California Kitchen Range Hood.jpg"
  },
  "yatai": {
   "q": "yatai Fukuoka",
@@ -117,7 +124,8 @@
  },
  "yakisoba": {
   "q": "yakisoba",
-  "w": "焼きそば"
+  "w": "焼きそば",
+  "file": "File:Yakisoba Houhi.jpg"
  },
  "ikayaki": {
   "q": "ikayaki grilled squid",
@@ -132,7 +140,7 @@
   "w": "牛串"
  },
  "toumorokoshi": {
-  "q": "yaki tomorokoshi grilled corn",
+  "q": "grilled corn soy sauce Japan",
   "w": "焼きとうもろこし"
  },
  "ringoame": {
@@ -149,7 +157,8 @@
  },
  "babykasutera": {
   "q": "baby castella",
-  "w": "ベビーカステラ"
+  "w": "ベビーカステラ",
+  "file": "File:ベビーカステラ (7575122356).jpg"
  },
  "taiyaki": {
   "q": "taiyaki",
@@ -185,7 +194,8 @@
  },
  "namabiiru": {
   "q": "draft beer mug Japan",
-  "w": "生ビール"
+  "w": "生ビール",
+  "file": "File:Pilsner urquell mug.jpg"
  },
  "lemonsour": {
   "q": "lemon sour drink",
@@ -193,7 +203,8 @@
  },
  "lemonbeer": {
   "q": "lemon beer",
-  "w": "レモンビール"
+  "w": "レモンビール",
+  "file": "File:Kamenitza lemon beer.4.JPG"
  },
  "amazake": {
   "q": "amazake",
@@ -233,7 +244,8 @@
  },
  "suzu": {
   "q": "shrine bell rope",
-  "w": "鈴"
+  "w": "鈴",
+  "file": "File:Japanese shrine Bell01.jpg"
  },
  "haiden": {
   "q": "haiden shrine",
@@ -245,7 +257,8 @@
  },
  "shimenawa": {
   "q": "shimenawa",
-  "w": "しめ縄"
+  "w": "しめ縄",
+  "file": "File:Shimenawa - Meiji Shrine.jpg"
  },
  "omamori": {
   "q": "omamori",
@@ -268,12 +281,13 @@
   "w": "巫女"
  },
  "chouchin": {
-  "q": "chochin lantern",
+  "q": "Kaminarimon lantern",
   "w": "提灯"
  },
  "sanmon": {
   "q": "sanmon temple gate",
-  "w": "山門"
+  "w": "山門",
+  "file": "File:Sanmon gate, Nanzenji Temple, Kyoto, 20240820 1205 5050.jpg"
  },
  "niouzou": {
   "q": "nio statue",
@@ -285,7 +299,8 @@
  },
  "senkou": {
   "q": "senko incense burner temple",
-  "w": "線香"
+  "w": "線香",
+  "file": "File:Smoke Incense AB.jpg"
  },
  "keidai": {
   "q": "shrine precincts",
@@ -301,11 +316,13 @@
  },
  "nakai": {
   "q": "nakai ryokan",
-  "w": "仲居さん"
+  "w": "仲居さん",
+  "skip": true
  },
  "okami": {
   "q": "okami ryokan",
-  "w": "女将"
+  "w": "女将",
+  "skip": true
  },
  "yukata": {
   "q": "yukata ryokan",
@@ -325,10 +342,11 @@
  },
  "zabuton": {
   "q": "zabuton",
-  "w": "座布団"
+  "w": "座布団",
+  "file": "File:Zabuton.jpg"
  },
  "zataku": {
-  "q": "zataku low table",
+  "q": "chabudai",
   "w": "座卓"
  },
  "tokonoma": {
@@ -345,7 +363,8 @@
  },
  "fusuma": {
   "q": "fusuma",
-  "w": "襖"
+  "w": "襖",
+  "file": "File:Kotsu-ji fusuma 2023-05 (2).jpg"
  },
  "futon": {
   "q": "futon tatami room",
@@ -353,7 +372,8 @@
  },
  "rotenburo": {
   "q": "rotenburo",
-  "w": "露天風呂"
+  "w": "露天風呂",
+  "file": "File:Tsurunoyu onsen rotenburo2.JPG"
  },
  "daiyokujou": {
   "q": "daiyokujo bath",
@@ -361,7 +381,8 @@
  },
  "kashikiriburo": {
   "q": "kashikiri buro private bath",
-  "w": "貸切風呂"
+  "w": "貸切風呂",
+  "file": "File:渋温泉金具屋旅館の斎月の湯.jpg"
  },
  "noren": {
   "q": "noren onsen",
@@ -388,7 +409,7 @@
   "w": "日本庭園"
  },
  "tsukiyama": {
-  "q": "tsukiyama garden",
+  "q": "tsukiyama Japanese garden hill",
   "w": "築山"
  },
  "ike": {
@@ -425,7 +446,8 @@
  },
  "takegaki": {
   "q": "takegaki bamboo fence",
-  "w": "竹垣"
+  "w": "竹垣",
+  "file": "File:Bamboo Fence and Gate (8407445679).jpg"
  },
  "azumaya": {
   "q": "azumaya pavilion",
@@ -433,7 +455,8 @@
  },
  "chashitsu": {
   "q": "chashitsu tea house",
-  "w": "茶室"
+  "w": "茶室",
+  "file": "File:Urakuen Joan.jpg"
  },
  "tsukubai": {
   "q": "tsukubai",
