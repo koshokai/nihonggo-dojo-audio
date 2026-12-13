@@ -1,0 +1,5 @@
+# 录音结尾检查确认可以接受的录音（tools/check_audio_tail.py）：一行一个文件路径
+# 下面三条结尾已经降到底噪或很轻（-40 dB 以下才断），听感正常
+ja/words/8ceb184842e0b2ec.mp3
+mean-en/ad60c535ff88e85b.mp3
+mean-zh/925cf693697f60df.mp3
