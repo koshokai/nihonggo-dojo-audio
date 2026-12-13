@@ -195,12 +195,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-      - name: Install MeloTTS
+      - name: Install MeloTTS + Kokoro（MeloTTS 读不好的句子换 Kokoro）
         run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
-          pip install -q -e /tmp/MeloTTS
+          pip install -q -e /tmp/MeloTTS "kokoro>=0.9" "misaki[zh]" soundfile
           python -m unidic download
           python -c "import nltk; nltk.download('averaged_perceptron_tagger_eng', quiet=True); nltk.download('cmudict', quiet=True)"
       - name: Generate & upload
