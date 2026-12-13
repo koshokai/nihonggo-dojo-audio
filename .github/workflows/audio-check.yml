@@ -1,0 +1,76 @@
+# 录音结尾检查：找出「话没说完就被截断」的录音（最后 60 毫秒还很响）。
+# - 生成录音的工作流跑完以后自动运行，只查上次检查（标签 tail-checked）以后新增、改动的录音；
+# - 每周一全部检查一次；也可以手动运行（勾选 full 就全部检查）。
+# 发现问题时这个工作流显示失败（GitHub 会发邮件），Summary 里列出文件；标签不前进，修好以前每次都会报。
+# 听过确认可以接受的（或重新生成也改不好的），把文件路径（如 mean-zh/xxx.mp3、ja/words/xxx.mp3）写进本仓库的 tail-ok.txt，以后不再报。
+# 检查脚本在 nihonggo-dojo-dev 的 tools/check_audio_tail.py（网站上线前也用它检查网站里的录音）。
+name: Audio tail check
+
+on:
+  workflow_run:
+    workflows:
+      - Kokoro English audio
+      - Meaning audio (commute)
+      - MeloTTS Chinese audio - add new
+      - VOICEVOX Japanese audio - add new
+      - VOICEVOX Japanese audio
+      - Chinese listening voices (Kokoro)
+      - Chinese audio - balance (every syllable audible)
+      - Chinese short words (pick the clearest recording)
+    types: [completed]
+  schedule:
+    - cron: '17 19 * * 0'   # 每周一 04:17（日本时间）
+  workflow_dispatch:
+    inputs:
+      full:
+        description: 全部检查（约 30 分钟）
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: audio-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: pub
+          fetch-depth: 0
+          filter: blob:none   # 历史只要目录结构（比较改了哪些文件），录音文件只取最新版本
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: wip-en
+          path: src
+          sparse-checkout: tools/check_audio_tail.py
+          sparse-checkout-cone-mode: false
+      - name: Install ffmpeg
+        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+      - name: Check
+        working-directory: pub
+        shell: bash {0}
+        run: |
+          FULL="${{ github.event_name == 'schedule' || inputs.full }}"
+          SINCE=""
+          if [ "$FULL" != "true" ] && git rev-parse -q --verify refs/tags/tail-checked > /dev/null; then SINCE="--since tail-checked"; fi
+          python3 ../src/tools/check_audio_tail.py . $SINCE > ../bad.txt
+          rc=$?
+          {
+            echo "### 录音结尾检查（${SINCE:-全部}）"
+            if [ $rc = 0 ]; then echo "没有发现被截断的录音"; else
+              echo "结尾太响（可能被截断）：$(wc -l < ../bad.txt) 条。重新生成这些录音，或者听过确认没问题后把路径写进 tail-ok.txt"
+              echo '```'; head -200 ../bad.txt; echo '```'
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+          if [ $rc = 0 ]; then
+            git tag -f tail-checked HEAD && git push -f -q origin refs/tags/tail-checked
+          fi
+          exit $rc

@@ -9,7 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: ja-lessons（主线课程的会员课）/ ja-news（每日时事）/ ja-course / ja-listen / ja-biz / ja-read / ja-ex / anime-daily / zh / zh-voices / zh-check（中文听写检查，8 台）/ zh-voices-check（会员听力男声的听写检查）/ zh-balance（中文每个字都听得见：轻声太小声的修好，8 台）/ en（可以写几个，空格分开）
+        description: coverage（只检查会员录音缺不缺）/ ja-lessons（主线课程的会员课）/ ja-news（每日时事）/ ja-course / ja-listen / ja-biz / ja-read / ja-ex / anime-daily / zh / zh-voices / zh-check（中文听写检查，8 台）/ zh-voices-check（会员听力男声的听写检查）/ zh-balance（中文每个字都听得见：轻声太小声的修好，8 台）/ en（可以写几个，空格分开）
         required: true
         default: 'zh en'
       ref:
@@ -439,3 +439,40 @@ jobs:
         run: |
           test -n "$SUPABASE_SERVICE_ROLE_KEY" || { echo "没有设置 SUPABASE_SERVICE_ROLE_KEY"; exit 1; }
           python3 tools/gen_member_audio.py en 2>&1 | python3 -u -c "$REDACT"
+
+  # 只检查（mode 写 coverage）：每个会员录音索引应有几条、缺几条，缺的告诉你该跑哪个 mode。不生成、不改任何东西，日志里只有数字
+  coverage:
+    if: ${{ contains(format(' {0} ', inputs.mode), ' coverage ') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: ${{ inputs.ref }}
+          path: src
+          sparse-checkout: |
+            tools
+            lang
+            audio/index-zh.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          path: pub
+          sparse-checkout: |
+            ja/*.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q numpy
+      - name: Check
+        working-directory: src
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          JA_AUDIO_DIR: ${{ github.workspace }}/pub/ja
+        shell: bash -o pipefail {0}
+        run: |
+          test -n "$SUPABASE_SERVICE_ROLE_KEY" || { echo "没有设置 SUPABASE_SERVICE_ROLE_KEY"; exit 1; }
+          python3 tools/gen_member_audio.py coverage 2>&1 | python3 -u -c "$REDACT" | tee -a "$GITHUB_STEP_SUMMARY"
