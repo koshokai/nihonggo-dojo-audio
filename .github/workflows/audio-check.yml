@@ -1,4 +1,4 @@
-# 录音结尾检查：找出「话没说完就被截断」的录音（最后 60 毫秒还很响）。
+# 录音结尾检查：找出「话没说完就被截断」的录音（结尾还很响就突然没声音了；量法见检查脚本的 end_drop）。
 # - 生成录音的工作流跑完以后自动运行，只查上次检查（标签 tail-checked）以后新增、改动的录音；
 # - 每周一全部检查一次；也可以手动运行（勾选 full 就全部检查）。
 # 发现问题时这个工作流显示失败（GitHub 会发邮件），Summary 里列出文件；标签不前进，修好以前每次都会报。
@@ -53,7 +53,9 @@ jobs:
           sparse-checkout: tools/check_audio_tail.py
           sparse-checkout-cone-mode: false
       - name: Install ffmpeg
-        run: which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+        run: |
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
+          pip install -q numpy
       - name: Check
         working-directory: pub
         shell: bash {0}
