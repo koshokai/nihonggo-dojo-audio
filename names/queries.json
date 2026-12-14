@@ -759,5 +759,185 @@
  "shinkansen": {
   "q": "N700 Shinkansen Tokyo Station",
   "w": "新幹線"
+ },
+ "kadomatsu": {
+  "q": "kadomatsu",
+  "w": "門松"
+ },
+ "shimekazari": {
+  "q": "shimekazari",
+  "w": "しめ飾り",
+  "file": "Japanese new year decorations Tokyo area dec 31 2019.jpeg"
+ },
+ "kagamimochi": {
+  "q": "kagami mochi",
+  "w": "鏡餅"
+ },
+ "osechi": {
+  "q": "osechi ryori",
+  "w": "おせち料理"
+ },
+ "ozouni": {
+  "q": "ozoni",
+  "w": "お雑煮"
+ },
+ "toshikoshisoba": {
+  "q": "toshikoshi soba",
+  "w": "年越しそば",
+  "file": "年越しそば with fish, a local family tradition.jpg"
+ },
+ "joyanokane": {
+  "q": "joya no kane",
+  "w": "除夜の鐘",
+  "file": "Japan Chion-in Temple 19-20 New year (side).jpg"
+ },
+ "nengajou": {
+  "q": "nengajo",
+  "w": "年賀状"
+ },
+ "otoshidama": {
+  "q": "otoshidama",
+  "w": "お年玉",
+  "file": "Tradition design otoshidama - Tokyo Dec 21 2019.jpeg"
+ },
+ "pochibukuro": {
+  "q": "pochi-bukuro",
+  "w": "ぽち袋"
+ },
+ "fukubukuro": {
+  "q": "fukubukuro",
+  "w": "福袋"
+ },
+ "hatsuhinode": {
+  "q": "hatsuhinode",
+  "w": "初日の出"
+ },
+ "hamaya": {
+  "q": "hamaya arrow",
+  "w": "破魔矢"
+ },
+ "eto": {
+  "q": "Japanese zodiac figurines",
+  "w": "干支"
+ },
+ "kakizome": {
+  "q": "kakizome",
+  "w": "書き初め"
+ },
+ "hagoita": {
+  "q": "hagoita",
+  "w": "羽子板"
+ },
+ "takoage": {
+  "q": "kite flying Japan",
+  "w": "凧揚げ"
+ },
+ "shishimai": {
+  "q": "shishimai",
+  "w": "獅子舞"
+ },
+ "nanakusagayu": {
+  "q": "nanakusa gayu",
+  "w": "七草がゆ"
+ },
+ "oosouji": {
+  "q": "cleaning windows",
+  "w": "大掃除"
+ },
+ "mochitsuki": {
+  "q": "mochitsuki",
+  "w": "餅つき"
+ },
+ "daruma": {
+  "q": "daruma doll",
+  "w": "だるま"
+ },
+ "kotatsu": {
+  "q": "kotatsu",
+  "w": "こたつ"
+ },
+ "kairo": {
+  "q": "kairo heat pack",
+  "w": "カイロ"
+ },
+ "yutanpo": {
+  "q": "yutanpo",
+  "w": "湯たんぽ"
+ },
+ "sekiyusutoobu": {
+  "q": "kerosene heater Japan",
+  "w": "石油ストーブ"
+ },
+ "tebukuro": {
+  "q": "winter gloves",
+  "w": "手袋"
+ },
+ "mafuraa": {
+  "q": "knitted scarf",
+  "w": "マフラー"
+ },
+ "kashitsuki": {
+  "q": "humidifier",
+  "w": "加湿器"
+ },
+ "hanten": {
+  "q": "hanten jacket",
+  "w": "半纏"
+ },
+ "yukidaruma": {
+  "q": "yukidaruma",
+  "w": "雪だるま"
+ },
+ "yukigassen": {
+  "q": "snowball fight",
+  "w": "雪合戦"
+ },
+ "yukikaki": {
+  "q": "snow shoveling",
+  "w": "雪かき"
+ },
+ "tsurara": {
+  "q": "icicles roof",
+  "w": "つらら"
+ },
+ "shimobashira": {
+  "q": "needle ice",
+  "w": "霜柱"
+ },
+ "nabemono": {
+  "q": "nabemono hot pot",
+  "w": "鍋料理"
+ },
+ "mikan": {
+  "q": "mikan mandarin oranges",
+  "w": "みかん"
+ },
+ "ketsuro": {
+  "q": "condensation window",
+  "w": "結露"
+ },
+ "sutaddoresu": {
+  "q": "studless tire",
+  "w": "スタッドレスタイヤ"
+ },
+ "josetsusha": {
+  "q": "snowplow Japan",
+  "w": "除雪車"
+ },
+ "yukitsuri": {
+  "q": "yukitsuri Kenrokuen",
+  "w": "雪吊り"
+ },
+ "kamakura": {
+  "q": "kamakura snow hut",
+  "w": "かまくら"
+ },
+ "juhyou": {
+  "q": "Zao juhyo snow monsters",
+  "w": "樹氷"
+ },
+ "sukiijou": {
+  "q": "ski resort Japan",
+  "w": "スキー場"
  }
 }

@@ -6,6 +6,7 @@ import io
 import json
 import re
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -22,11 +23,35 @@ cred = json.loads(CF.read_text(encoding='utf-8')) if CF.exists() else {}
 OK_LIC = re.compile(r'^(CC0|CC BY(-SA)? [1-4]\.0|CC BY(-SA)? [1-4]\.0 \w+|Public domain|PD.*)$', re.I)
 
 
-def get(url, tries=6):
+_last, _gap = {}, {}
+
+
+def get(url, tries=12):
+    # Wikimedia 请求太快会返回 429：同一个主机的请求之间至少隔 3 秒，429 时按 Retry-After 等（没有就指数退避），
+    # 并把这个主机的间隔加长；不带 Accept 的请求更容易被当成机器人限流
+    host = urllib.parse.urlparse(url).netloc
+    base = 3.0
+    req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': '*/*'})
     for i in range(tries):
+        wait = _last.get(host, 0) + _gap.get(host, base) - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _last[host] = time.time()
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=60) as r:
-                return r.read()
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = r.read()
+            _gap[host] = max(base, _gap.get(host, base) * 0.95)
+            return data
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504):
+                print(f'  {e}')
+                return None
+            if e.code == 429:
+                _gap[host] = min(_gap.get(host, base) * 1.5, 20)
+            ra = e.headers.get('Retry-After', '')
+            w = (int(ra) if ra.isdigit() else min(5 * 2 ** i, 120)) + 1 + i
+            print(f'  {e.code} {host}，{w} 秒后再试', flush=True)
+            time.sleep(w)
         except Exception as e:
             print(f'  {e}，{5 * (i + 1)} 秒后再试')
             time.sleep(5 * (i + 1))
@@ -39,7 +64,7 @@ def api(params):
 
 
 def info(titles):
-    d = api({'action': 'query', 'titles': '|'.join(titles), 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime', 'iiurlwidth': 720})
+    d = api({'action': 'query', 'titles': '|'.join(titles), 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime', 'iiurlwidth': 960})   # 用标准尺寸 960（有缓存），下载后再缩成 720；非标准尺寸要现场生成，容易被 429
     out = {}
     for p in d.get('query', {}).get('pages', []):
         ii = (p.get('imageinfo') or [None])[0]
@@ -50,7 +75,9 @@ def info(titles):
         by = re.sub(r'<[^>]+>', '', m.get('Artist', {}).get('value', '')).strip() or 'Wikimedia Commons'
         if not OK_LIC.match(lic) or ii.get('width', 0) < 500:
             continue
-        out[p['title']] = {'thumb': ii['thumburl'], 'url': ii['descriptionurl'], 'lic': lic, 'by': by[:80], 'w': ii['width'], 'h': ii['height']}
+        # 缩略图地址现在是 thumb.wikimedia.org，换成 upload.wikimedia.org（同样的路径），去掉 ?utm_… 参数
+        thumb = re.sub(r'^https://thumb\.wikimedia\.org/', 'https://upload.wikimedia.org/', ii['thumburl'].split('?')[0])
+        out[p['title']] = {'thumb': thumb, 'url': ii['descriptionurl'], 'lic': lic, 'by': by[:80], 'w': ii['width'], 'h': ii['height']}
     return out
 
 
