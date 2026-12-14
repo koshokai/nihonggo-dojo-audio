@@ -1856,5 +1856,490 @@
  "anshoubangou": {
   "q": "ATM PIN keypad",
   "w": "暗証番号"
+ },
+ "jishin": {
+  "q": "earthquake damage Japan",
+  "w": "地震"
+ },
+ "shindo": {
+  "q": "Japan seismic intensity scale",
+  "w": "震度"
+ },
+ "hinanjo": {
+  "q": "evacuation shelter gymnasium Japan",
+  "w": "避難所"
+ },
+ "hijoumochidashibukuro": {
+  "q": "emergency evacuation bag Japan",
+  "w": "非常持ち出し袋"
+ },
+ "kinkyuujishinsokuhou": {
+  "q": "earthquake early warning smartphone Japan",
+  "w": "緊急地震速報"
+ },
+ "tsunami": {
+  "q": "tsunami evacuation sign Japan",
+  "w": "津波"
+ },
+ "yoshin": {
+  "q": "earthquake damaged house Japan",
+  "w": "余震",
+  "skip": true
+ },
+ "hinan": {
+  "q": "evacuation route sign Japan",
+  "w": "避難",
+  "skip": true
+ },
+ "hinanbasho": {
+  "q": "evacuation site sign Japan",
+  "w": "避難場所"
+ },
+ "hazaadomappu": {
+  "q": "hazard map Japan flood",
+  "w": "ハザードマップ"
+ },
+ "hijoushoku": {
+  "q": "emergency food canned bread Japan",
+  "w": "非常食"
+ },
+ "kaichuudentou": {
+  "q": "LED flashlight",
+  "w": "懐中電灯"
+ },
+ "bichiku": {
+  "q": "disaster stockpile water bottles Japan",
+  "w": "備蓄"
+ },
+ "teiden": {
+  "q": "power outage Japan",
+  "w": "停電"
+ },
+ "dansui": {
+  "q": "water outage notice Japan",
+  "w": "断水",
+  "skip": true
+ },
+ "kyuusuisha": {
+  "q": "water supply truck disaster Japan",
+  "w": "給水車"
+ },
+ "hinankunren": {
+  "q": "evacuation drill Japan school",
+  "w": "避難訓練"
+ },
+ "bousaimusen": {
+  "q": "disaster prevention loudspeaker Japan",
+  "w": "防災無線"
+ },
+ "kagunokotei": {
+  "q": "furniture tension pole earthquake Japan",
+  "w": "家具の固定"
+ },
+ "anpikakunin": {
+  "q": "disaster message board Japan",
+  "w": "安否確認",
+  "skip": true
+ },
+ "dengondaiyaru": {
+  "q": "disaster emergency message dial 171 Japan",
+  "w": "災害用伝言ダイヤル",
+  "skip": true
+ },
+ "taishin": {
+  "q": "seismic retrofit brace building Japan",
+  "w": "耐震"
+ },
+ "yuubinkyoku": {
+  "q": "Japan post office building",
+  "w": "郵便局"
+ },
+ "posuto": {
+  "q": "Japanese red postbox",
+  "w": "ポスト"
+ },
+ "kitte": {
+  "q": "Japanese postage stamps",
+  "w": "切手"
+ },
+ "hagaki": {
+  "q": "Japanese postcard",
+  "w": "はがき"
+ },
+ "fuutou": {
+  "q": "Japanese envelope",
+  "w": "封筒"
+ },
+ "fuzaihyou": {
+  "q": "Japanese delivery notice slip",
+  "w": "不在票"
+ },
+ "saihaitatsu": {
+  "q": "Japan parcel delivery",
+  "w": "再配達",
+  "skip": true
+ },
+ "kakitome": {
+  "q": "Japanese registered mail envelope",
+  "w": "書留"
+ },
+ "sokutatsu": {
+  "q": "sokutatsu express mail Japan",
+  "w": "速達"
+ },
+ "chakubarai": {
+  "q": "Japanese shipping label",
+  "w": "着払い",
+  "skip": true
+ },
+ "okurijou": {
+  "q": "Japanese shipping waybill",
+  "w": "送り状"
+ },
+ "yuubinbangou": {
+  "q": "Japanese postal code mark",
+  "w": "郵便番号"
+ },
+ "atena": {
+  "q": "handwritten address Japanese envelope",
+  "w": "宛名"
+ },
+ "sashidashinin": {
+  "q": "back of Japanese envelope",
+  "w": "差出人",
+  "skip": true
+ },
+ "okihai": {
+  "q": "parcel left at front door",
+  "w": "置き配"
+ },
+ "takuhaibokkusu": {
+  "q": "delivery box apartment Japan",
+  "w": "宅配ボックス"
+ },
+ "tensoutodoke": {
+  "q": "Japan post office counter",
+  "w": "転送届",
+  "skip": true
+ },
+ "konpou": {
+  "q": "packing cardboard box tape",
+  "w": "梱包"
+ },
+ "tsuisekibangou": {
+  "q": "parcel tracking number label",
+  "w": "追跡番号",
+  "skip": true
+ },
+ "kozutsumi": {
+  "q": "parcel package cardboard box",
+  "w": "小包"
+ },
+ "jikanshitei": {
+  "q": "delivery truck Japan street",
+  "w": "時間指定",
+  "skip": true
+ },
+ "kokusaiyuubin": {
+  "q": "international mail parcel customs label",
+  "w": "国際郵便"
+ },
+ "tenkiyohou": {
+  "q": "weather forecast television Japan",
+  "w": "天気予報"
+ },
+ "hare": {
+  "q": "sunny day blue sky Tokyo",
+  "w": "晴れ"
+ },
+ "kumori": {
+  "q": "overcast sky Japan city",
+  "w": "曇り"
+ },
+ "kousuikakuritsu": {
+  "q": "weather forecast precipitation probability Japan",
+  "w": "降水確率",
+  "skip": true
+ },
+ "kion": {
+  "q": "street thermometer display Japan",
+  "w": "気温"
+ },
+ "oritatamigasa": {
+  "q": "folding umbrella",
+  "w": "折りたたみ傘"
+ },
+ "saikoukion": {
+  "q": "heat wave thermometer street Japan",
+  "w": "最高気温",
+  "skip": true
+ },
+ "saiteikion": {
+  "q": "frost cold morning Japan",
+  "w": "最低気温",
+  "skip": true
+ },
+ "shitsudo": {
+  "q": "hygrometer humidity meter",
+  "w": "湿度"
+ },
+ "niwakaame": {
+  "q": "sudden rain shower street Japan",
+  "w": "にわか雨"
+ },
+ "yuudachi": {
+  "q": "summer thunderstorm rain Japan",
+  "w": "夕立"
+ },
+ "kaminari": {
+  "q": "lightning strike night sky",
+  "w": "雷"
+ },
+ "keihou": {
+  "q": "weather warning map Japan",
+  "w": "警報",
+  "skip": true
+ },
+ "chuuihou": {
+  "q": "weather advisory map Japan",
+  "w": "注意報",
+  "skip": true
+ },
+ "ooame": {
+  "q": "heavy rain flooded street Japan",
+  "w": "大雨"
+ },
+ "kyoufuu": {
+  "q": "strong wind umbrella broken",
+  "w": "強風"
+ },
+ "kiri": {
+  "q": "fog mountain road Japan",
+  "w": "霧"
+ },
+ "kanpa": {
+  "q": "heavy snow Japan town winter",
+  "w": "寒波"
+ },
+ "shigaisen": {
+  "q": "UV index sign",
+  "w": "紫外線"
+ },
+ "harema": {
+  "q": "sunlight breaking through clouds",
+  "w": "晴れ間"
+ },
+ "higasa": {
+  "q": "parasol Japan summer street",
+  "w": "日傘"
+ },
+ "biniirugasa": {
+  "q": "clear plastic umbrella Japan",
+  "w": "ビニール傘"
+ },
+ "zutsuu": {
+  "q": "woman with headache",
+  "w": "頭痛",
+  "skip": true
+ },
+ "netsu": {
+  "q": "clinical thermometer fever",
+  "w": "熱"
+ },
+ "seki": {
+  "q": "person coughing",
+  "w": "せき",
+  "skip": true
+ },
+ "hanamizu": {
+  "q": "blowing nose tissue",
+  "w": "鼻水",
+  "skip": true
+ },
+ "nodonoitami": {
+  "q": "sore throat",
+  "w": "のどの痛み",
+  "skip": true
+ },
+ "fukutsuu": {
+  "q": "abdominal pain",
+  "w": "腹痛",
+  "skip": true
+ },
+ "geri": {
+  "q": "diarrhea",
+  "w": "下痢",
+  "skip": true
+ },
+ "hakike": {
+  "q": "nausea",
+  "w": "吐き気",
+  "skip": true
+ },
+ "memai": {
+  "q": "dizziness vertigo",
+  "w": "めまい",
+  "skip": true
+ },
+ "samuke": {
+  "q": "person shivering under blanket",
+  "w": "寒気",
+  "skip": true
+ },
+ "kayumi": {
+  "q": "scratching itchy skin",
+  "w": "かゆみ",
+  "skip": true
+ },
+ "jinmashin": {
+  "q": "urticaria hives skin",
+  "w": "じんましん",
+  "skip": true
+ },
+ "kossetsu": {
+  "q": "bone fracture x-ray",
+  "w": "骨折"
+ },
+ "nenza": {
+  "q": "sprained ankle",
+  "w": "ねんざ"
+ },
+ "yakedo": {
+  "q": "burn injury hand",
+  "w": "やけど",
+  "skip": true
+ },
+ "mushiba": {
+  "q": "dental caries tooth",
+  "w": "虫歯"
+ },
+ "kafunshou": {
+  "q": "Japanese cedar pollen",
+  "w": "花粉症"
+ },
+ "katakori": {
+  "q": "shoulder massage",
+  "w": "肩こり",
+  "skip": true
+ },
+ "infuruenza": {
+  "q": "influenza vaccination",
+  "w": "インフルエンザ",
+  "skip": true
+ },
+ "kaze": {
+  "q": "common cold",
+  "w": "風邪",
+  "skip": true
+ },
+ "arerugii": {
+  "q": "food allergy label",
+  "w": "アレルギー"
+ },
+ "darui": {
+  "q": "tired person lying on sofa",
+  "w": "だるい",
+  "skip": true
+ },
+ "biyouin": {
+  "q": "hair salon interior Japan",
+  "w": "美容院"
+ },
+ "tokoya": {
+  "q": "barber pole Japan",
+  "w": "床屋"
+ },
+ "katto": {
+  "q": "haircut scissors salon",
+  "w": "カット"
+ },
+ "maegami": {
+  "q": "bangs fringe hairstyle",
+  "w": "前髪",
+  "skip": true
+ },
+ "shanpuu": {
+  "q": "hair salon shampoo sink",
+  "w": "シャンプー"
+ },
+ "yoyaku": {
+  "q": "hair salon reception desk",
+  "w": "予約",
+  "skip": true
+ },
+ "paama": {
+  "q": "permed wavy hair",
+  "w": "パーマ",
+  "skip": true
+ },
+ "karaa": {
+  "q": "hair color swatch chart",
+  "w": "カラー"
+ },
+ "shiragazome": {
+  "q": "gray hair dye",
+  "w": "白髪染め",
+  "skip": true
+ },
+ "buroo": {
+  "q": "blow dry hair salon",
+  "w": "ブロー"
+ },
+ "suku": {
+  "q": "thinning scissors",
+  "w": "すく"
+ },
+ "soroeru": {
+  "q": "hair trim ends",
+  "w": "そろえる",
+  "skip": true
+ },
+ "kariage": {
+  "q": "undercut hairstyle",
+  "w": "刈り上げ",
+  "skip": true
+ },
+ "barikan": {
+  "q": "electric hair clippers",
+  "w": "バリカン"
+ },
+ "shimei": {
+  "q": "hairdresser cutting hair",
+  "w": "指名",
+  "skip": true
+ },
+ "toriitomento": {
+  "q": "hair treatment salon",
+  "w": "トリートメント",
+  "skip": true
+ },
+ "sutairisuto": {
+  "q": "hairdresser salon",
+  "w": "スタイリスト",
+  "skip": true
+ },
+ "kamigata": {
+  "q": "Japanese hairstyle",
+  "w": "髪型",
+  "skip": true
+ },
+ "kesaki": {
+  "q": "split ends hair",
+  "w": "毛先",
+  "skip": true
+ },
+ "kusege": {
+  "q": "wavy curly hair",
+  "w": "くせ毛",
+  "skip": true
+ },
+ "shukumoukyousei": {
+  "q": "Japanese hair straightening",
+  "w": "縮毛矯正"
+ },
+ "heddosupa": {
+  "q": "head spa scalp massage",
+  "w": "ヘッドスパ",
+  "skip": true
  }
 }
