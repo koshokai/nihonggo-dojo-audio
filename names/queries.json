@@ -1397,5 +1397,463 @@
   "q": "school bell",
   "w": "チャイム",
   "skip": true
+ },
+ "fuurin": {
+  "q": "furin wind chime Japan",
+  "w": "風鈴"
+ },
+ "uchiwa": {
+  "q": "uchiwa Japanese fan",
+  "w": "うちわ"
+ },
+ "hanabitaikai": {
+  "q": "Japanese fireworks festival summer",
+  "w": "花火大会"
+ },
+ "bonodori": {
+  "q": "bon odori dance Japan",
+  "w": "盆踊り"
+ },
+ "kingyosukui": {
+  "q": "kingyo sukui goldfish scooping festival",
+  "w": "金魚すくい"
+ },
+ "senpuuki": {
+  "q": "electric fan Japan",
+  "w": "扇風機"
+ },
+ "katorisenkou": {
+  "q": "mosquito coil pig holder Japan",
+  "w": "蚊取り線香"
+ },
+ "uchimizu": {
+  "q": "uchimizu sprinkling water Japan",
+  "w": "打ち水"
+ },
+ "jinbei": {
+  "q": "jinbei Japanese summer clothing",
+  "w": "甚平"
+ },
+ "nagashisoumen": {
+  "q": "nagashi somen bamboo",
+  "w": "流しそうめん"
+ },
+ "hiyashichuuka": {
+  "q": "hiyashi chuka",
+  "w": "冷やし中華"
+ },
+ "rajiotaisou": {
+  "q": "radio taiso morning exercise Japan park",
+  "w": "ラジオ体操"
+ },
+ "hiyakedome": {
+  "q": "sunscreen bottle",
+  "w": "日焼け止め"
+ },
+ "necchuushou": {
+  "q": "heatstroke prevention sign Japan",
+  "w": "熱中症"
+ },
+ "tsuyu": {
+  "q": "rainy season Japan umbrella hydrangea",
+  "w": "梅雨"
+ },
+ "nyuudougumo": {
+  "q": "cumulonimbus cloud summer",
+  "w": "入道雲"
+ },
+ "semi": {
+  "q": "cicada Japan tree",
+  "w": "せみ"
+ },
+ "mugicha": {
+  "q": "mugicha barley tea glass",
+  "w": "麦茶"
+ },
+ "sudare": {
+  "q": "sudare bamboo blind",
+  "w": "すだれ"
+ },
+ "senkouhanabi": {
+  "q": "senko hanabi sparkler",
+  "w": "線香花火"
+ },
+ "tanabata": {
+  "q": "tanabata bamboo wishes",
+  "w": "七夕"
+ },
+ "obon": {
+  "q": "Obon festival lanterns Japan",
+  "w": "お盆"
+ },
+ "kouyou": {
+  "q": "autumn leaves Japan maple temple",
+  "w": "紅葉"
+ },
+ "momijigari": {
+  "q": "autumn leaf viewing Japan temple",
+  "w": "紅葉狩り"
+ },
+ "otsukimi": {
+  "q": "tsukimi moon viewing dango susuki",
+  "w": "お月見"
+ },
+ "susuki": {
+  "q": "Miscanthus sinensis field autumn",
+  "w": "すすき"
+ },
+ "kuri": {
+  "q": "Japanese chestnuts kuri",
+  "w": "栗"
+ },
+ "kaki": {
+  "q": "kaki persimmon fruit Japan",
+  "w": "柿"
+ },
+ "tsukimidango": {
+  "q": "tsukimi dango",
+  "w": "月見団子"
+ },
+ "sanma": {
+  "q": "grilled sanma saury",
+  "w": "さんま"
+ },
+ "matsutake": {
+  "q": "matsutake mushroom",
+  "w": "松茸"
+ },
+ "shinmai": {
+  "q": "shinmai new rice Japan",
+  "w": "新米"
+ },
+ "inekari": {
+  "q": "rice harvest Japan paddy",
+  "w": "稲刈り"
+ },
+ "akatonbo": {
+  "q": "red dragonfly Sympetrum Japan",
+  "w": "赤とんぼ"
+ },
+ "higanbana": {
+  "q": "Lycoris radiata red spider lily Japan",
+  "w": "彼岸花"
+ },
+ "ochiba": {
+  "q": "fallen leaves Japan street",
+  "w": "落ち葉"
+ },
+ "donguri": {
+  "q": "acorns on the ground",
+  "w": "どんぐり"
+ },
+ "ichou": {
+  "q": "ginkgo trees yellow autumn street Japan",
+  "w": "いちょう"
+ },
+ "suzumushi": {
+  "q": "suzumushi bell cricket Meloimorpha japonica",
+  "w": "鈴虫"
+ },
+ "taifuu": {
+  "q": "typhoon waves Japan coast",
+  "w": "台風"
+ },
+ "shichigosan": {
+  "q": "shichi-go-san kimono children shrine",
+  "w": "七五三"
+ },
+ "chitoseame": {
+  "q": "chitose ame candy",
+  "w": "千歳飴"
+ },
+ "bunkasai": {
+  "q": "Japanese school festival bunkasai",
+  "w": "文化祭"
+ },
+ "shokuyokunoaki": {
+  "q": "roasted sweet potato Japan",
+  "w": "食欲の秋"
+ },
+ "genkan": {
+  "q": "genkan Japanese entrance shoes",
+  "w": "玄関"
+ },
+ "oshiire": {
+  "q": "oshiire Japanese closet futon",
+  "w": "押し入れ"
+ },
+ "beranda": {
+  "q": "Japanese apartment balcony laundry",
+  "w": "ベランダ"
+ },
+ "washitsu": {
+  "q": "washitsu tatami room",
+  "w": "和室"
+ },
+ "madori": {
+  "q": "Japanese apartment floor plan 1LDK",
+  "w": "間取り"
+ },
+ "intaahon": {
+  "q": "Japanese apartment intercom monitor",
+  "w": "インターホン"
+ },
+ "youshitsu": {
+  "q": "Japanese apartment western style room",
+  "w": "洋室"
+ },
+ "furooringu": {
+  "q": "wooden flooring apartment Japan",
+  "w": "フローリング"
+ },
+ "amido": {
+  "q": "window screen Japanese sliding window",
+  "w": "網戸"
+ },
+ "amado": {
+  "q": "amado storm shutters Japanese house",
+  "w": "雨戸"
+ },
+ "monohoshizao": {
+  "q": "monohoshizao laundry pole balcony Japan",
+  "w": "物干し竿"
+ },
+ "senmenjo": {
+  "q": "Japanese washroom vanity washbasin",
+  "w": "洗面所"
+ },
+ "yubune": {
+  "q": "Japanese bathtub ofuro",
+  "w": "湯船"
+ },
+ "oidaki": {
+  "q": "Japanese bath control panel",
+  "w": "追い焚き"
+ },
+ "kyuutouki": {
+  "q": "tankless water heater Japan",
+  "w": "給湯器"
+ },
+ "bureekaa": {
+  "q": "circuit breaker panel Japan home",
+  "w": "ブレーカー"
+ },
+ "shikikin": {
+  "q": "Japanese real estate agency listings window",
+  "w": "敷金",
+  "skip": true
+ },
+ "reikin": {
+  "q": "Japanese yen banknotes envelope",
+  "w": "礼金",
+  "skip": true
+ },
+ "ooyasan": {
+  "q": "Japanese apartment building exterior",
+  "w": "大家さん",
+  "skip": true
+ },
+ "kanrigaisha": {
+  "q": "apartment building entrance Japan",
+  "w": "管理会社",
+  "skip": true
+ },
+ "aikagi": {
+  "q": "house keys",
+  "w": "合鍵"
+ },
+ "shitsugaiki": {
+  "q": "air conditioner outdoor unit balcony Japan",
+  "w": "室外機"
+ },
+ "gomidashi": {
+  "q": "garbage collection point Japan",
+  "w": "ゴミ出し"
+ },
+ "moerugomi": {
+  "q": "burnable garbage bags Japan",
+  "w": "燃えるゴミ"
+ },
+ "moenaigomi": {
+  "q": "non-burnable garbage Japan",
+  "w": "燃えないゴミ"
+ },
+ "shigengomi": {
+  "q": "recycling collection Japan",
+  "w": "資源ゴミ"
+ },
+ "sodaigomi": {
+  "q": "oversized garbage sticker Japan",
+  "w": "粗大ゴミ"
+ },
+ "gomisuteba": {
+  "q": "garbage station Japan",
+  "w": "ゴミ捨て場"
+ },
+ "bunbetsu": {
+  "q": "garbage sorting bins Japan",
+  "w": "分別"
+ },
+ "shuushuubi": {
+  "q": "garbage collection calendar Japan",
+  "w": "収集日"
+ },
+ "shiteigomibukuro": {
+  "q": "designated garbage bag Japan",
+  "w": "指定ゴミ袋"
+ },
+ "namagomi": {
+  "q": "kitchen food waste scraps",
+  "w": "生ゴミ"
+ },
+ "pettobotoru": {
+  "q": "PET bottle recycling Japan",
+  "w": "ペットボトル"
+ },
+ "kyappu": {
+  "q": "plastic bottle caps",
+  "w": "キャップ"
+ },
+ "raberu": {
+  "q": "plastic bottle label",
+  "w": "ラベル"
+ },
+ "akikan": {
+  "q": "empty cans recycling Japan",
+  "w": "空き缶"
+ },
+ "akibin": {
+  "q": "empty glass bottles recycling",
+  "w": "空き瓶"
+ },
+ "koshi": {
+  "q": "bundled newspapers recycling Japan",
+  "w": "古紙"
+ },
+ "danbooru": {
+  "q": "flattened cardboard boxes",
+  "w": "段ボール"
+ },
+ "kandenchi": {
+  "q": "dry cell batteries",
+  "w": "乾電池"
+ },
+ "supureekan": {
+  "q": "aerosol spray cans",
+  "w": "スプレー缶"
+ },
+ "karasuyokenetto": {
+  "q": "garbage net crows Japan",
+  "w": "カラスよけネット"
+ },
+ "kaishuu": {
+  "q": "supermarket recycling collection box Japan",
+  "w": "回収"
+ },
+ "fuhoutouki": {
+  "q": "illegal dumping sign Japan",
+  "w": "不法投棄"
+ },
+ "shiyakusho": {
+  "q": "city hall Japan",
+  "w": "市役所"
+ },
+ "madoguchi": {
+  "q": "city hall counter Japan",
+  "w": "窓口"
+ },
+ "seiriken": {
+  "q": "queue number ticket machine Japan",
+  "w": "整理券"
+ },
+ "juuminhyou": {
+  "q": "certificate of residence Japan",
+  "w": "住民票",
+  "skip": true
+ },
+ "zairyuukaado": {
+  "q": "Japan residence card",
+  "w": "在留カード",
+  "skip": true
+ },
+ "mainanbaakaado": {
+  "q": "My Number Card Japan",
+  "w": "マイナンバーカード",
+  "skip": true
+ },
+ "tennyuutodoke": {
+  "q": "resident registration city hall Japan",
+  "w": "転入届",
+  "skip": true
+ },
+ "tenshutsutodoke": {
+  "q": "resident registration form Japan",
+  "w": "転出届",
+  "skip": true
+ },
+ "inkan": {
+  "q": "inkan Japanese name seal",
+  "w": "印鑑"
+ },
+ "honninkakuninshorui": {
+  "q": "identity documents",
+  "w": "本人確認書類",
+  "skip": true
+ },
+ "shinseisho": {
+  "q": "application form Japan",
+  "w": "申請書",
+  "skip": true
+ },
+ "kinyuurei": {
+  "q": "filled in form example Japan",
+  "w": "記入例",
+  "skip": true
+ },
+ "tesuuryou": {
+  "q": "Japanese yen coins and banknotes",
+  "w": "手数料",
+  "skip": true
+ },
+ "shoumeishashin": {
+  "q": "ID photo booth Japan",
+  "w": "証明写真"
+ },
+ "kokuminkenkouhoken": {
+  "q": "National Health Insurance card Japan",
+  "w": "国民健康保険",
+  "skip": true
+ },
+ "kokuminnenkin": {
+  "q": "Japan National Pension",
+  "w": "国民年金",
+  "skip": true
+ },
+ "boshitechou": {
+  "q": "maternal and child health handbook Japan",
+  "w": "母子手帳"
+ },
+ "ginkoukouza": {
+  "q": "bank counter Japan",
+  "w": "銀行口座",
+  "skip": true
+ },
+ "tsuuchou": {
+  "q": "Japanese bank passbook",
+  "w": "通帳"
+ },
+ "furikomi": {
+  "q": "ATM bank transfer Japan",
+  "w": "振込",
+  "skip": true
+ },
+ "kouzafurikae": {
+  "q": "direct debit bank form",
+  "w": "口座振替",
+  "skip": true
+ },
+ "anshoubangou": {
+  "q": "ATM PIN keypad",
+  "w": "暗証番号"
  }
 }
