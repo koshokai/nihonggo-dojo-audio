@@ -939,5 +939,463 @@
  "sukiijou": {
   "q": "ski resort Japan",
   "w": "スキー場"
+ },
+ "sakura": {
+  "q": "Somei Yoshino cherry blossoms",
+  "w": "桜"
+ },
+ "hanami": {
+  "q": "hanami picnic under cherry blossoms Japan",
+  "w": "花見"
+ },
+ "mankai": {
+  "q": "cherry blossoms full bloom Japan",
+  "w": "満開"
+ },
+ "hanafubuki": {
+  "q": "falling cherry blossom petals",
+  "w": "花吹雪"
+ },
+ "yozakura": {
+  "q": "yozakura illuminated cherry blossoms night",
+  "w": "夜桜"
+ },
+ "rejaashiito": {
+  "q": "hanami picnic mat",
+  "w": "レジャーシート"
+ },
+ "bonbori": {
+  "q": "bonbori lanterns cherry blossoms",
+  "w": "ぼんぼり"
+ },
+ "bashotori": {
+  "q": "hanami blue tarps park",
+  "w": "場所取り"
+ },
+ "sanshokudango": {
+  "q": "hanami dango",
+  "w": "三色団子"
+ },
+ "sakuramochi": {
+  "q": "sakuramochi",
+  "w": "桜餅"
+ },
+ "nanohana": {
+  "q": "nanohana rapeseed field Japan",
+  "w": "菜の花"
+ },
+ "tsukushi": {
+  "q": "Equisetum arvense fertile shoots",
+  "w": "つくし"
+ },
+ "tanpopo": {
+  "q": "dandelion flower",
+  "w": "たんぽぽ"
+ },
+ "ume": {
+  "q": "ume plum blossom Japan",
+  "w": "梅"
+ },
+ "fuji": {
+  "q": "wisteria trellis Japan",
+  "w": "藤"
+ },
+ "tsutsuji": {
+  "q": "azalea hedge Japan",
+  "w": "つつじ"
+ },
+ "hinaningyou": {
+  "q": "hina dolls display",
+  "w": "ひな人形"
+ },
+ "koinobori": {
+  "q": "koinobori carp streamers",
+  "w": "こいのぼり"
+ },
+ "kashiwamochi": {
+  "q": "kashiwa mochi",
+  "w": "柏餅"
+ },
+ "sotsugyoushiki": {
+  "q": "university graduation ceremony hakama Japan",
+  "w": "卒業式"
+ },
+ "nyuugakushiki": {
+  "q": "school entrance ceremony Japan",
+  "w": "入学式"
+ },
+ "shinryoku": {
+  "q": "fresh green leaves spring forest Japan",
+  "w": "新緑"
+ },
+ "uketsuke": {
+  "q": "hospital reception desk Japan",
+  "w": "受付"
+ },
+ "hokenshou": {
+  "q": "Japanese health insurance card",
+  "w": "保険証",
+  "skip": true
+ },
+ "monshinhyou": {
+  "q": "medical questionnaire form clipboard",
+  "w": "問診票",
+  "skip": true
+ },
+ "shinsatsuken": {
+  "q": "hospital patient registration card Japan",
+  "w": "診察券",
+  "skip": true
+ },
+ "machiaishitsu": {
+  "q": "hospital waiting room Japan",
+  "w": "待合室"
+ },
+ "taionkei": {
+  "q": "digital thermometer",
+  "w": "体温計"
+ },
+ "shohousen": {
+  "q": "Japanese prescription",
+  "w": "処方箋",
+  "skip": true
+ },
+ "yakkyoku": {
+  "q": "Japanese pharmacy counter",
+  "w": "薬局"
+ },
+ "okusuritechou": {
+  "q": "okusuri techo medication notebook",
+  "w": "お薬手帳"
+ },
+ "yakuzaishi": {
+  "q": "pharmacist",
+  "w": "薬剤師",
+  "skip": true
+ },
+ "jouzai": {
+  "q": "pills tablets blister pack",
+  "w": "錠剤"
+ },
+ "konagusuri": {
+  "q": "powdered medicine sachet",
+  "w": "粉薬"
+ },
+ "megusuri": {
+  "q": "eye drops bottle",
+  "w": "目薬"
+ },
+ "shippu": {
+  "q": "medicated pain relief patch",
+  "w": "湿布"
+ },
+ "bansoukou": {
+  "q": "adhesive bandage",
+  "w": "絆創膏"
+ },
+ "masuku": {
+  "q": "surgical face mask",
+  "w": "マスク"
+ },
+ "chuusha": {
+  "q": "syringe injection",
+  "w": "注射"
+ },
+ "tenteki": {
+  "q": "intravenous drip bag stand",
+  "w": "点滴"
+ },
+ "naika": {
+  "q": "internal medicine clinic Japan",
+  "w": "内科",
+  "skip": true
+ },
+ "shounika": {
+  "q": "pediatric clinic Japan",
+  "w": "小児科",
+  "skip": true
+ },
+ "haisha": {
+  "q": "dental clinic chair",
+  "w": "歯医者"
+ },
+ "kyuukyuusha": {
+  "q": "Japanese ambulance",
+  "w": "救急車"
+ },
+ "suupaa": {
+  "q": "Japanese supermarket interior",
+  "w": "スーパー"
+ },
+ "kaimonokago": {
+  "q": "supermarket shopping basket Japan",
+  "w": "買い物かご"
+ },
+ "kaato": {
+  "q": "supermarket cart with baskets Japan",
+  "w": "カート"
+ },
+ "tokubai": {
+  "q": "supermarket sale sign Japan",
+  "w": "特売"
+ },
+ "hangakushiiru": {
+  "q": "half price sticker Japanese supermarket",
+  "w": "半額シール"
+ },
+ "serufureji": {
+  "q": "self checkout supermarket Japan",
+  "w": "セルフレジ"
+ },
+ "sengyo": {
+  "q": "fish counter Japanese supermarket",
+  "w": "鮮魚"
+ },
+ "seiniku": {
+  "q": "meat section Japanese supermarket",
+  "w": "精肉"
+ },
+ "seika": {
+  "q": "vegetable section Japanese supermarket",
+  "w": "青果"
+ },
+ "souzai": {
+  "q": "souzai prepared food Japanese supermarket",
+  "w": "惣菜"
+ },
+ "reitoushokuhin": {
+  "q": "frozen food aisle supermarket",
+  "w": "冷凍食品"
+ },
+ "shishoku": {
+  "q": "free food sample supermarket Japan",
+  "w": "試食"
+ },
+ "taimuseeru": {
+  "q": "time sale supermarket Japan",
+  "w": "タイムセール",
+  "skip": true
+ },
+ "chirashi": {
+  "q": "Japanese supermarket flyer",
+  "w": "チラシ"
+ },
+ "shouhikigen": {
+  "q": "use by date label Japanese food",
+  "w": "消費期限",
+  "skip": true
+ },
+ "hakariuri": {
+  "q": "bulk food bins weighing",
+  "w": "量り売り"
+ },
+ "maibaggu": {
+  "q": "reusable shopping bag",
+  "w": "マイバッグ"
+ },
+ "sakkaadai": {
+  "q": "bagging counter supermarket Japan",
+  "w": "サッカー台"
+ },
+ "nefuda": {
+  "q": "price tags supermarket Japan",
+  "w": "値札"
+ },
+ "shinadashi": {
+  "q": "stocking shelves supermarket",
+  "w": "品出し",
+  "skip": true
+ },
+ "reshiito": {
+  "q": "Japanese receipt",
+  "w": "レシート"
+ },
+ "fukurozume": {
+  "q": "packing groceries bag supermarket",
+  "w": "袋詰め"
+ },
+ "shokken": {
+  "q": "meal ticket vending machine Japan",
+  "w": "食券"
+ },
+ "ohiya": {
+  "q": "glass of ice water",
+  "w": "お冷"
+ },
+ "oshibori": {
+  "q": "oshibori",
+  "w": "おしぼり"
+ },
+ "menyuu": {
+  "q": "Japanese restaurant menu",
+  "w": "メニュー"
+ },
+ "teishoku": {
+  "q": "teishoku Japanese set meal",
+  "w": "定食"
+ },
+ "oomori": {
+  "q": "large bowl of rice Japan",
+  "w": "大盛り"
+ },
+ "otooshi": {
+  "q": "izakaya otoshi appetizer",
+  "w": "お通し"
+ },
+ "yobidashibotan": {
+  "q": "restaurant call button Japan",
+  "w": "呼び出しボタン"
+ },
+ "torizara": {
+  "q": "Japanese small plate",
+  "w": "取り皿"
+ },
+ "kaedama": {
+  "q": "kaedama ramen",
+  "w": "替え玉"
+ },
+ "tabehoudai": {
+  "q": "all you can eat yakiniku",
+  "w": "食べ放題"
+ },
+ "nomihoudai": {
+  "q": "nomihodai",
+  "w": "飲み放題"
+ },
+ "higawari": {
+  "q": "Japanese lunch menu board",
+  "w": "日替わり"
+ },
+ "tanpin": {
+  "q": "hamburger",
+  "w": "単品",
+  "skip": true
+ },
+ "okaikei": {
+  "q": "restaurant receipt Japan",
+  "w": "お会計",
+  "skip": true
+ },
+ "warikan": {
+  "q": "izakaya group dinner",
+  "w": "割り勘",
+  "skip": true
+ },
+ "mochikaeri": {
+  "q": "takeout food Japan",
+  "w": "持ち帰り"
+ },
+ "aiseki": {
+  "q": "shared table Japanese restaurant",
+  "w": "相席",
+  "skip": true
+ },
+ "kauntaaseki": {
+  "q": "Japanese restaurant counter seats",
+  "w": "カウンター席"
+ },
+ "zashiki": {
+  "q": "zashiki tatami restaurant",
+  "w": "座敷"
+ },
+ "okosamaranchi": {
+  "q": "okosama lunch",
+  "w": "お子様ランチ"
+ },
+ "hashioki": {
+  "q": "hashioki chopstick rest",
+  "w": "箸置き"
+ },
+ "kokuban": {
+  "q": "Japanese classroom blackboard",
+  "w": "黒板"
+ },
+ "kyoushitsu": {
+  "q": "Japanese school classroom",
+  "w": "教室"
+ },
+ "koutei": {
+  "q": "Japanese elementary school schoolyard",
+  "w": "校庭"
+ },
+ "taiikukan": {
+  "q": "Japanese school gymnasium",
+  "w": "体育館"
+ },
+ "kyuushoku": {
+  "q": "kyushoku Japanese school lunch",
+  "w": "給食"
+ },
+ "uwabaki": {
+  "q": "uwabaki indoor school shoes",
+  "w": "上履き"
+ },
+ "getabako": {
+  "q": "Japanese school shoe lockers",
+  "w": "下駄箱"
+ },
+ "randoseru": {
+  "q": "randoseru",
+  "w": "ランドセル"
+ },
+ "jikanwari": {
+  "q": "Japanese school timetable",
+  "w": "時間割"
+ },
+ "renrakuchou": {
+  "q": "Japanese school notebook",
+  "w": "連絡帳",
+  "skip": true
+ },
+ "tsuuchihyou": {
+  "q": "Japanese school report card",
+  "w": "通知表",
+  "skip": true
+ },
+ "seifuku": {
+  "q": "Japanese school uniform",
+  "w": "制服"
+ },
+ "gakuran": {
+  "q": "gakuran",
+  "w": "学ラン"
+ },
+ "seeraafuku": {
+  "q": "Japanese sailor school uniform",
+  "w": "セーラー服"
+ },
+ "bukatsu": {
+  "q": "Japanese high school club practice",
+  "w": "部活"
+ },
+ "undoukai": {
+  "q": "undokai Japanese school sports day",
+  "w": "運動会"
+ },
+ "ensoku": {
+  "q": "Japanese school excursion children",
+  "w": "遠足"
+ },
+ "nicchoku": {
+  "q": "Japanese classroom students",
+  "w": "日直",
+  "skip": true
+ },
+ "soujitouban": {
+  "q": "Japanese students cleaning classroom",
+  "w": "掃除当番"
+ },
+ "shokuinshitsu": {
+  "q": "Japanese school staff room",
+  "w": "職員室"
+ },
+ "hokenshitsu": {
+  "q": "Japanese school nurse office",
+  "w": "保健室"
+ },
+ "chaimu": {
+  "q": "school bell",
+  "w": "チャイム",
+  "skip": true
  }
 }
