@@ -30,7 +30,7 @@ jobs:
       - name: Images
         run: |
           python3 -c "import PIL" 2>/dev/null || pip install -q pillow
-          python3 tools/names_img.py
+          NAMES_IMG_MINUTES=30 python3 tools/names_img.py
       - name: Commit
         run: |
           set -e

@@ -4,6 +4,7 @@
 names-img.yml 调用：python3 tools/names_img.py"""
 import io
 import json
+import os
 import re
 import time
 import urllib.error
@@ -24,6 +25,9 @@ OK_LIC = re.compile(r'^(CC0|CC BY(-SA)? [1-4]\.0|CC BY(-SA)? [1-4]\.0 \w+|Public
 
 
 _last, _gap = {}, {}
+# Actions 里限定时间（NAMES_IMG_MINUTES），到点停下来，让后面的步骤把已经下载的提交掉（被限流时一次下不完，下次接着下）
+BUDGET = bool(os.environ.get('NAMES_IMG_MINUTES'))
+STOP = time.time() + float(os.environ.get('NAMES_IMG_MINUTES') or 0) * 60
 
 
 def get(url, tries=12):
@@ -33,6 +37,8 @@ def get(url, tries=12):
     base = 3.0
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept': '*/*'})
     for i in range(tries):
+        if BUDGET and time.time() > STOP:
+            return None
         wait = _last.get(host, 0) + _gap.get(host, base) - time.time()
         if wait > 0:
             time.sleep(wait)
@@ -88,6 +94,9 @@ def search(q):
 
 changed = 0
 for id_, o in Q.items():
+    if BUDGET and time.time() > STOP:
+        print('到时间了，先停下（剩下的下次再下）')
+        break
     if o.get('skip'):   # 不配照片（例如是人物的词）：删掉已有的
         if cred.pop(id_, None) or (OUT / f'{id_}.webp').exists():
             (OUT / f'{id_}.webp').unlink(missing_ok=True)
