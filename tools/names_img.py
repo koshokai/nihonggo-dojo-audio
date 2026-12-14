@@ -14,7 +14,7 @@ from pathlib import Path
 
 from PIL import Image
 
-UA = 'NamesImageFetcher/1.0 (educational language app)'
+UA = 'NihongoDojo/1.0 (https://koshokai.github.io/nihonggo-dojo/; photo credits shown on site)'   # 和文章照片 fetch_photos.py 一样：带网站地址的标识不容易被 Wikimedia 限流
 ROOT = Path(__file__).resolve().parent.parent
 Q = json.loads((ROOT / 'names' / 'queries.json').read_text(encoding='utf-8'))
 OUT = ROOT / 'names' / 'img'
