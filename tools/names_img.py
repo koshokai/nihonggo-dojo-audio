@@ -21,6 +21,9 @@ OUT = ROOT / 'names' / 'img'
 OUT.mkdir(parents=True, exist_ok=True)
 CF = OUT / 'credits.json'
 cred = json.loads(CF.read_text(encoding='utf-8')) if CF.exists() else {}
+# 看过之后觉得不对、删掉的照片（File: 标题）：以后不再选它们
+RJ = ROOT / 'names' / 'reject.json'
+REJECT = set(json.loads(RJ.read_text(encoding='utf-8'))) if RJ.exists() else set()
 OK_LIC = re.compile(r'^(CC0|CC BY(-SA)? [1-4]\.0|CC BY(-SA)? [1-4]\.0 \w+|Public domain|PD.*)$', re.I)
 
 
@@ -113,7 +116,7 @@ for id_, o in Q.items():
         cands = search(o['q']) or search(o['w'])
         # 别的词已经用了的照片不再选（例如两个过年的词搜到同一张）
         taken = {v.get('file') for k, v in cred.items() if k != id_}
-        cands = [t for t in cands if t not in taken]
+        cands = [t for t in cands if t not in taken and t not in REJECT]
     ok = info(cands[:12]) if cands else {}
     # 搜索结果的顺序里第一张能用的（横图优先）
     pick = next((t for t in cands if t in ok and ok[t]['w'] >= ok[t]['h']), None) or next((t for t in cands if t in ok), None)

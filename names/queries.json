@@ -834,7 +834,7 @@
   "w": "凧揚げ"
  },
  "shishimai": {
-  "q": "shishimai",
+  "q": "Shishimai Japanese lion dance",
   "w": "獅子舞"
  },
  "nanakusagayu": {
@@ -843,7 +843,8 @@
  },
  "oosouji": {
   "q": "cleaning windows",
-  "w": "大掃除"
+  "w": "大掃除",
+  "skip": true
  },
  "mochitsuki": {
   "q": "mochitsuki",
@@ -858,7 +859,7 @@
   "w": "こたつ"
  },
  "kairo": {
-  "q": "kairo heat pack",
+  "q": "Disposable hand warmer",
   "w": "カイロ"
  },
  "yutanpo": {
@@ -878,7 +879,7 @@
   "w": "マフラー"
  },
  "kashitsuki": {
-  "q": "humidifier",
+  "q": "Humidifier",
   "w": "加湿器"
  },
  "hanten": {
@@ -954,7 +955,7 @@
   "w": "満開"
  },
  "hanafubuki": {
-  "q": "falling cherry blossom petals",
+  "q": "Falling cherry blossom petals",
   "w": "花吹雪"
  },
  "yozakura": {
@@ -962,7 +963,7 @@
   "w": "夜桜"
  },
  "rejaashiito": {
-  "q": "hanami picnic mat",
+  "q": "Blue tarp hanami",
   "w": "レジャーシート"
  },
  "bonbori": {
@@ -994,7 +995,7 @@
   "w": "たんぽぽ"
  },
  "ume": {
-  "q": "ume plum blossom Japan",
+  "q": "Prunus mume blossoms",
   "w": "梅"
  },
  "fuji": {
@@ -1002,7 +1003,7 @@
   "w": "藤"
  },
  "tsutsuji": {
-  "q": "azalea hedge Japan",
+  "q": "Rhododendron azalea flowers Japan",
   "w": "つつじ"
  },
  "hinaningyou": {
@@ -1019,7 +1020,8 @@
  },
  "sotsugyoushiki": {
   "q": "university graduation ceremony hakama Japan",
-  "w": "卒業式"
+  "w": "卒業式",
+  "skip": true
  },
  "nyuugakushiki": {
   "q": "school entrance ceremony Japan",
@@ -1031,7 +1033,8 @@
  },
  "uketsuke": {
   "q": "hospital reception desk Japan",
-  "w": "受付"
+  "w": "受付",
+  "skip": true
  },
  "hokenshou": {
   "q": "Japanese health insurance card",
@@ -1049,7 +1052,7 @@
   "skip": true
  },
  "machiaishitsu": {
-  "q": "hospital waiting room Japan",
+  "q": "Hospital waiting room Japan",
   "w": "待合室"
  },
  "taionkei": {
@@ -1091,7 +1094,7 @@
   "w": "湿布"
  },
  "bansoukou": {
-  "q": "adhesive bandage",
+  "q": "Adhesive bandage",
   "w": "絆創膏"
  },
  "masuku": {
@@ -1121,7 +1124,7 @@
   "w": "歯医者"
  },
  "kyuukyuusha": {
-  "q": "Japanese ambulance",
+  "q": "Ambulance Tokyo Fire Department",
   "w": "救急車"
  },
  "suupaa": {
@@ -1133,12 +1136,13 @@
   "w": "買い物かご"
  },
  "kaato": {
-  "q": "supermarket cart with baskets Japan",
+  "q": "Shopping cart supermarket",
   "w": "カート"
  },
  "tokubai": {
   "q": "supermarket sale sign Japan",
-  "w": "特売"
+  "w": "特売",
+  "skip": true
  },
  "hangakushiiru": {
   "q": "half price sticker Japanese supermarket",
@@ -1213,7 +1217,8 @@
  },
  "fukurozume": {
   "q": "packing groceries bag supermarket",
-  "w": "袋詰め"
+  "w": "袋詰め",
+  "skip": true
  },
  "shokken": {
   "q": "meal ticket vending machine Japan",
@@ -1240,7 +1245,7 @@
   "w": "大盛り"
  },
  "otooshi": {
-  "q": "izakaya otoshi appetizer",
+  "q": "Otoshi izakaya",
   "w": "お通し"
  },
  "yobidashibotan": {
@@ -1265,7 +1270,8 @@
  },
  "higawari": {
   "q": "Japanese lunch menu board",
-  "w": "日替わり"
+  "w": "日替わり",
+  "skip": true
  },
  "tanpin": {
   "q": "hamburger",
@@ -1283,7 +1289,7 @@
   "skip": true
  },
  "mochikaeri": {
-  "q": "takeout food Japan",
+  "q": "Takeout food container",
   "w": "持ち帰り"
  },
  "aiseki": {
@@ -1317,10 +1323,11 @@
  },
  "koutei": {
   "q": "Japanese elementary school schoolyard",
-  "w": "校庭"
+  "w": "校庭",
+  "skip": true
  },
  "taiikukan": {
-  "q": "Japanese school gymnasium",
+  "q": "School gymnasium Japan",
   "w": "体育館"
  },
  "kyuushoku": {
@@ -1359,15 +1366,18 @@
  },
  "gakuran": {
   "q": "gakuran",
-  "w": "学ラン"
+  "w": "学ラン",
+  "skip": true
  },
  "seeraafuku": {
   "q": "Japanese sailor school uniform",
-  "w": "セーラー服"
+  "w": "セーラー服",
+  "skip": true
  },
  "bukatsu": {
   "q": "Japanese high school club practice",
-  "w": "部活"
+  "w": "部活",
+  "skip": true
  },
  "undoukai": {
   "q": "undokai Japanese school sports day",
@@ -1375,7 +1385,8 @@
  },
  "ensoku": {
   "q": "Japanese school excursion children",
-  "w": "遠足"
+  "w": "遠足",
+  "skip": true
  },
  "nicchoku": {
   "q": "Japanese classroom students",
@@ -1412,7 +1423,7 @@
   "w": "花火大会"
  },
  "bonodori": {
-  "q": "bon odori dance Japan",
+  "q": "Bon Odori yagura",
   "w": "盆踊り"
  },
  "kingyosukui": {
@@ -1420,7 +1431,7 @@
   "w": "金魚すくい"
  },
  "senpuuki": {
-  "q": "electric fan Japan",
+  "q": "Electric fan",
   "w": "扇風機"
  },
  "katorisenkou": {
@@ -1429,7 +1440,8 @@
  },
  "uchimizu": {
   "q": "uchimizu sprinkling water Japan",
-  "w": "打ち水"
+  "w": "打ち水",
+  "skip": true
  },
  "jinbei": {
   "q": "jinbei Japanese summer clothing",
@@ -1448,7 +1460,7 @@
   "w": "ラジオ体操"
  },
  "hiyakedome": {
-  "q": "sunscreen bottle",
+  "q": "Sunscreen bottle",
   "w": "日焼け止め"
  },
  "necchuushou": {
@@ -1472,7 +1484,7 @@
   "w": "麦茶"
  },
  "sudare": {
-  "q": "sudare bamboo blind",
+  "q": "Sudare bamboo blind",
   "w": "すだれ"
  },
  "senkouhanabi": {
@@ -1496,11 +1508,11 @@
   "w": "紅葉狩り"
  },
  "otsukimi": {
-  "q": "tsukimi moon viewing dango susuki",
+  "q": "Tsukimi dango susuki",
   "w": "お月見"
  },
  "susuki": {
-  "q": "Miscanthus sinensis field autumn",
+  "q": "Miscanthus sinensis",
   "w": "すすき"
  },
  "kuri": {
@@ -1512,7 +1524,7 @@
   "w": "柿"
  },
  "tsukimidango": {
-  "q": "tsukimi dango",
+  "q": "Tsukimi dango",
   "w": "月見団子"
  },
  "sanma": {
@@ -1561,7 +1573,8 @@
  },
  "shichigosan": {
   "q": "shichi-go-san kimono children shrine",
-  "w": "七五三"
+  "w": "七五三",
+  "skip": true
  },
  "chitoseame": {
   "q": "chitose ame candy",
@@ -1580,7 +1593,7 @@
   "w": "玄関"
  },
  "oshiire": {
-  "q": "oshiire Japanese closet futon",
+  "q": "Oshiire futon",
   "w": "押し入れ"
  },
  "beranda": {
@@ -1704,11 +1717,11 @@
   "w": "指定ゴミ袋"
  },
  "namagomi": {
-  "q": "kitchen food waste scraps",
+  "q": "Kitchen waste food scraps",
   "w": "生ゴミ"
  },
  "pettobotoru": {
-  "q": "PET bottle recycling Japan",
+  "q": "PET bottles recycling Japan",
   "w": "ペットボトル"
  },
  "kyappu": {
@@ -1717,10 +1730,11 @@
  },
  "raberu": {
   "q": "plastic bottle label",
-  "w": "ラベル"
+  "w": "ラベル",
+  "skip": true
  },
  "akikan": {
-  "q": "empty cans recycling Japan",
+  "q": "Empty aluminium cans",
   "w": "空き缶"
  },
  "akibin": {
@@ -1749,14 +1763,15 @@
  },
  "kaishuu": {
   "q": "supermarket recycling collection box Japan",
-  "w": "回収"
+  "w": "回収",
+  "skip": true
  },
  "fuhoutouki": {
   "q": "illegal dumping sign Japan",
   "w": "不法投棄"
  },
  "shiyakusho": {
-  "q": "city hall Japan",
+  "q": "City hall Japan building",
   "w": "市役所"
  },
  "madoguchi": {
@@ -1793,7 +1808,7 @@
   "skip": true
  },
  "inkan": {
-  "q": "inkan Japanese name seal",
+  "q": "Hanko seal Japan",
   "w": "印鑑"
  },
  "honninkakuninshorui": {
@@ -1818,7 +1833,8 @@
  },
  "shoumeishashin": {
   "q": "ID photo booth Japan",
-  "w": "証明写真"
+  "w": "証明写真",
+  "skip": true
  },
  "kokuminkenkouhoken": {
   "q": "National Health Insurance card Japan",
@@ -1831,7 +1847,7 @@
   "skip": true
  },
  "boshitechou": {
-  "q": "maternal and child health handbook Japan",
+  "q": "Boshi techo",
   "w": "母子手帳"
  },
  "ginkoukouza": {
@@ -1855,18 +1871,20 @@
  },
  "anshoubangou": {
   "q": "ATM PIN keypad",
-  "w": "暗証番号"
+  "w": "暗証番号",
+  "skip": true
  },
  "jishin": {
   "q": "earthquake damage Japan",
-  "w": "地震"
+  "w": "地震",
+  "skip": true
  },
  "shindo": {
   "q": "Japan seismic intensity scale",
   "w": "震度"
  },
  "hinanjo": {
-  "q": "evacuation shelter gymnasium Japan",
+  "q": "Tsunami evacuation building Japan",
   "w": "避難所"
  },
  "hijoumochidashibukuro": {
@@ -1896,7 +1914,7 @@
   "w": "避難場所"
  },
  "hazaadomappu": {
-  "q": "hazard map Japan flood",
+  "q": "Hazard map Japan",
   "w": "ハザードマップ"
  },
  "hijoushoku": {
@@ -1926,7 +1944,8 @@
  },
  "hinankunren": {
   "q": "evacuation drill Japan school",
-  "w": "避難訓練"
+  "w": "避難訓練",
+  "skip": true
  },
  "bousaimusen": {
   "q": "disaster prevention loudspeaker Japan",
@@ -1948,7 +1967,8 @@
  },
  "taishin": {
   "q": "seismic retrofit brace building Japan",
-  "w": "耐震"
+  "w": "耐震",
+  "skip": true
  },
  "yuubinkyoku": {
   "q": "Japan post office building",
@@ -1972,7 +1992,8 @@
  },
  "fuzaihyou": {
   "q": "Japanese delivery notice slip",
-  "w": "不在票"
+  "w": "不在票",
+  "skip": true
  },
  "saihaitatsu": {
   "q": "Japan parcel delivery",
@@ -1981,7 +2002,8 @@
  },
  "kakitome": {
   "q": "Japanese registered mail envelope",
-  "w": "書留"
+  "w": "書留",
+  "skip": true
  },
  "sokutatsu": {
   "q": "sokutatsu express mail Japan",
@@ -1998,7 +2020,8 @@
  },
  "yuubinbangou": {
   "q": "Japanese postal code mark",
-  "w": "郵便番号"
+  "w": "郵便番号",
+  "skip": true
  },
  "atena": {
   "q": "handwritten address Japanese envelope",
@@ -2046,15 +2069,18 @@
  },
  "tenkiyohou": {
   "q": "weather forecast television Japan",
-  "w": "天気予報"
+  "w": "天気予報",
+  "skip": true
  },
  "hare": {
   "q": "sunny day blue sky Tokyo",
-  "w": "晴れ"
+  "w": "晴れ",
+  "skip": true
  },
  "kumori": {
   "q": "overcast sky Japan city",
-  "w": "曇り"
+  "w": "曇り",
+  "skip": true
  },
  "kousuikakuritsu": {
   "q": "weather forecast precipitation probability Japan",
@@ -2085,7 +2111,8 @@
  },
  "niwakaame": {
   "q": "sudden rain shower street Japan",
-  "w": "にわか雨"
+  "w": "にわか雨",
+  "skip": true
  },
  "yuudachi": {
   "q": "summer thunderstorm rain Japan",
@@ -2114,7 +2141,7 @@
   "w": "強風"
  },
  "kiri": {
-  "q": "fog mountain road Japan",
+  "q": "Fog landscape",
   "w": "霧"
  },
  "kanpa": {
@@ -2123,7 +2150,8 @@
  },
  "shigaisen": {
   "q": "UV index sign",
-  "w": "紫外線"
+  "w": "紫外線",
+  "skip": true
  },
  "harema": {
   "q": "sunlight breaking through clouds",
