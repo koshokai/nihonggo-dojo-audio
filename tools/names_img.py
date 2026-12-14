@@ -111,6 +111,9 @@ for id_, o in Q.items():
         cands = [o['file'] if o['file'].startswith('File:') else 'File:' + o['file']]
     else:
         cands = search(o['q']) or search(o['w'])
+        # 别的词已经用了的照片不再选（例如两个过年的词搜到同一张）
+        taken = {v.get('file') for k, v in cred.items() if k != id_}
+        cands = [t for t in cands if t not in taken]
     ok = info(cands[:12]) if cands else {}
     # 搜索结果的顺序里第一张能用的（横图优先）
     pick = next((t for t in cands if t in ok and ok[t]['w'] >= ok[t]['h']), None) or next((t for t in cands if t in ok), None)
