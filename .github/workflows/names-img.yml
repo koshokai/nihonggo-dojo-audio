@@ -22,6 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main   # 排队的 run 要从最新的 main 开始（不然会重下前一个 run 已经提交的图，推送时冲突）
           filter: blob:none
           sparse-checkout: |
             /names/
