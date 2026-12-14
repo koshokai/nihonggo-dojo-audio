@@ -79,5 +79,23 @@ jobs:
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           echo "new files: $(git diff --cached --name-only | grep -c '\.mp3$' || true)"
           git commit -qm "audio: Japanese ${{ inputs.mode }} - new items (VOICEVOX:春日部つむぎ)"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0; sleep $((i * 10)); done
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            # 别的提交同时改了索引（rebase 冲突）：放弃这次 rebase，以远端为准，把这次新加的录音和 key 合并进去重新提交
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            ( cd ../out && find . -name '*.mp3' -print ) | while read f; do mkdir -p "ja/$(dirname "$f")"; cp "../out/$f" "ja/$f"; done
+            python3 - <<'EOF'
+          import glob, json, os
+          for f in glob.glob('../out/index-*.json'):
+              p = 'ja/' + os.path.basename(f)
+              cur = json.load(open(p, encoding='utf-8')) if os.path.exists(p) else {}
+              for k, v in json.load(open(f, encoding='utf-8')).items():
+                  cur.setdefault(k, v)
+              open(p, 'w', encoding='utf-8').write(json.dumps(cur, ensure_ascii=False, separators=(',', ':')))
+          EOF
+            git add --sparse ja
+            git diff --cached --quiet || git commit -qm "audio: Japanese ${{ inputs.mode }} - new items (VOICEVOX:春日部つむぎ)"
+            sleep $((i * 10))
+          done
           exit 1
