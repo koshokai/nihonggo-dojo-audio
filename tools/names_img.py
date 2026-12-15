@@ -107,7 +107,7 @@ for id_, o in Q.items():
             changed += 1
         continue
     key = o.get('file') or o['q']
-    if (OUT / f'{id_}.webp').exists() and cred.get(id_, {}).get('key') == key:
+    if (OUT / f'{id_}.webp').exists() and cred.get(id_, {}).get('key') == key and cred[id_].get('file') not in REJECT:
         continue
     print(id_, key)
     if o.get('file'):
