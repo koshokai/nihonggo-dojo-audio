@@ -803,7 +803,8 @@
  },
  "pochibukuro": {
   "q": "Pochi bukuro",
-  "w": "ぽち袋"
+  "w": "ぽち袋",
+  "skip": true
  },
  "fukubukuro": {
   "q": "fukubukuro",
@@ -1559,11 +1560,13 @@
  },
  "matsutake": {
   "q": "Tricholoma matsutake",
-  "w": "松茸"
+  "w": "松茸",
+  "skip": true
  },
  "shinmai": {
   "q": "Shinmai new rice",
-  "w": "新米"
+  "w": "新米",
+  "skip": true
  },
  "inekari": {
   "q": "rice harvest Japan paddy",
@@ -1639,7 +1642,8 @@
  },
  "intaahon": {
   "q": "Intercom door phone",
-  "w": "インターホン"
+  "w": "インターホン",
+  "skip": true
  },
  "youshitsu": {
   "q": "Japanese apartment western style room",
