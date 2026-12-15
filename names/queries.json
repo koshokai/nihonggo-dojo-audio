@@ -802,7 +802,7 @@
   "file": "Tradition design otoshidama - Tokyo Dec 21 2019.jpeg"
  },
  "pochibukuro": {
-  "q": "Pochibukuro",
+  "q": "Pochi bukuro",
   "w": "ぽち袋"
  },
  "fukubukuro": {
@@ -860,7 +860,8 @@
  },
  "kairo": {
   "q": "Disposable hand warmer",
-  "w": "カイロ"
+  "w": "カイロ",
+  "skip": true
  },
  "yutanpo": {
   "q": "yutanpo",
@@ -880,7 +881,8 @@
  },
  "kashitsuki": {
   "q": "Humidifier",
-  "w": "加湿器"
+  "w": "加湿器",
+  "skip": true
  },
  "hanten": {
   "q": "hanten jacket",
@@ -957,7 +959,8 @@
  },
  "hanafubuki": {
   "q": "Falling cherry blossom petals",
-  "w": "花吹雪"
+  "w": "花吹雪",
+  "skip": true
  },
  "yozakura": {
   "q": "yozakura illuminated cherry blossoms night",
@@ -981,7 +984,7 @@
   "w": "三色団子"
  },
  "sakuramochi": {
-  "q": "sakuramochi",
+  "q": "Sakuramochi",
   "w": "桜餅"
  },
  "nanohana": {
@@ -1100,7 +1103,8 @@
  },
  "bansoukou": {
   "q": "Adhesive bandage",
-  "w": "絆創膏"
+  "w": "絆創膏",
+  "skip": true
  },
  "masuku": {
   "q": "Surgical face masks box",
@@ -1130,7 +1134,8 @@
  },
  "kyuukyuusha": {
   "q": "Ambulance Tokyo Fire Department",
-  "w": "救急車"
+  "w": "救急車",
+  "skip": true
  },
  "suupaa": {
   "q": "Japanese supermarket interior",
@@ -1138,7 +1143,8 @@
  },
  "kaimonokago": {
   "q": "Shopping basket supermarket",
-  "w": "買い物かご"
+  "w": "買い物かご",
+  "skip": true
  },
  "kaato": {
   "q": "Shopping cart supermarket",
@@ -1188,7 +1194,8 @@
  },
  "chirashi": {
   "q": "Supermarket flyer Japan",
-  "w": "チラシ"
+  "w": "チラシ",
+  "skip": true
  },
  "shouhikigen": {
   "q": "use by date label Japanese food",
@@ -1269,7 +1276,8 @@
  },
  "tabehoudai": {
   "q": "Buffet food",
-  "w": "食べ放題"
+  "w": "食べ放題",
+  "skip": true
  },
  "nomihoudai": {
   "q": "nomihodai",
@@ -1335,7 +1343,8 @@
  },
  "taiikukan": {
   "q": "School gymnasium Japan",
-  "w": "体育館"
+  "w": "体育館",
+  "skip": true
  },
  "kyuushoku": {
   "q": "Kyushoku school lunch tray",
@@ -1444,7 +1453,8 @@
  },
  "senpuuki": {
   "q": "Electric fan",
-  "w": "扇風機"
+  "w": "扇風機",
+  "skip": true
  },
  "katorisenkou": {
   "q": "mosquito coil pig holder Japan",
@@ -1474,7 +1484,8 @@
  },
  "hiyakedome": {
   "q": "Sunscreen bottle",
-  "w": "日焼け止め"
+  "w": "日焼け止め",
+  "skip": true
  },
  "necchuushou": {
   "q": "heatstroke prevention sign Japan",
@@ -1522,7 +1533,8 @@
  },
  "otsukimi": {
   "q": "Tsukimi dango susuki",
-  "w": "お月見"
+  "w": "お月見",
+  "skip": true
  },
  "susuki": {
   "q": "Miscanthus sinensis",
@@ -1538,14 +1550,15 @@
  },
  "tsukimidango": {
   "q": "Tsukimi dango",
-  "w": "月見団子"
+  "w": "月見団子",
+  "skip": true
  },
  "sanma": {
   "q": "grilled sanma saury",
   "w": "さんま"
  },
  "matsutake": {
-  "q": "matsutake mushroom",
+  "q": "Tricholoma matsutake",
   "w": "松茸"
  },
  "shinmai": {
@@ -1608,7 +1621,8 @@
  },
  "oshiire": {
   "q": "Oshiire futon",
-  "w": "押し入れ"
+  "w": "押し入れ",
+  "skip": true
  },
  "beranda": {
   "q": "Apartment balcony Japan",
@@ -1620,10 +1634,11 @@
  },
  "madori": {
   "q": "Japanese apartment floor plan",
-  "w": "間取り"
+  "w": "間取り",
+  "skip": true
  },
  "intaahon": {
-  "q": "Japanese apartment intercom monitor",
+  "q": "Intercom door phone",
   "w": "インターホン"
  },
  "youshitsu": {
@@ -1665,7 +1680,8 @@
  },
  "bureekaa": {
   "q": "Circuit breaker panel",
-  "w": "ブレーカー"
+  "w": "ブレーカー",
+  "skip": true
  },
  "shikikin": {
   "q": "Japanese real estate agency listings window",
@@ -1689,7 +1705,8 @@
  },
  "aikagi": {
   "q": "House keys",
-  "w": "合鍵"
+  "w": "合鍵",
+  "skip": true
  },
  "shitsugaiki": {
   "q": "air conditioner outdoor unit balcony Japan",
@@ -1713,14 +1730,15 @@
  },
  "sodaigomi": {
   "q": "oversized garbage sticker Japan",
-  "w": "粗大ゴミ"
+  "w": "粗大ゴミ",
+  "skip": true
  },
  "gomisuteba": {
   "q": "Garbage collection point Japan",
   "w": "ゴミ捨て場"
  },
  "bunbetsu": {
-  "q": "Garbage sorting bins Japan",
+  "q": "Recycling bins Japan station",
   "w": "分別"
  },
  "shuushuubi": {
@@ -1733,7 +1751,8 @@
  },
  "namagomi": {
   "q": "Kitchen waste food scraps",
-  "w": "生ゴミ"
+  "w": "生ゴミ",
+  "skip": true
  },
  "pettobotoru": {
   "q": "PET bottles recycling Japan",
@@ -1901,7 +1920,8 @@
  },
  "hinanjo": {
   "q": "Tsunami evacuation building Japan",
-  "w": "避難所"
+  "w": "避難所",
+  "skip": true
  },
  "hijoumochidashibukuro": {
   "q": "Emergency kit bag",
@@ -2135,7 +2155,7 @@
   "skip": true
  },
  "yuudachi": {
-  "q": "summer thunderstorm rain Japan",
+  "q": "Summer rain shower Japan",
   "w": "夕立"
  },
  "kaminari": {
@@ -2187,7 +2207,8 @@
  },
  "biniirugasa": {
   "q": "Clear plastic umbrella",
-  "w": "ビニール傘"
+  "w": "ビニール傘",
+  "skip": true
  },
  "zutsuu": {
   "q": "woman with headache",
