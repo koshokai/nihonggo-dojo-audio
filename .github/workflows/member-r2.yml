@@ -1,0 +1,38 @@
+# 会员录音从 Supabase 私有存储搬到 Cloudflare R2（脚本：主仓库 tools/r2_copy.py）。手动运行：
+#   verify = 只核对两边；copy = 复制（4 台机器同时，已复制的跳过）；purge = 核对全部一致以后删掉 Supabase 里的副本。日志只有数字。
+name: Member audio to R2
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: verify / copy / purge
+        default: verify
+        required: true
+permissions:
+  contents: read
+jobs:
+  r2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ${{ fromJSON(inputs.mode == 'copy' && '[0,1,2,3]' || '[0]') }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: wip-en
+          path: src
+          sparse-checkout: tools
+      - name: Run
+        env:
+          SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          SHARD: ${{ matrix.shard }}/${{ inputs.mode == 'copy' && 4 || 1 }}
+          MODE: ${{ inputs.mode }}
+        run: cd src/tools && python3 r2_copy.py "$MODE"
