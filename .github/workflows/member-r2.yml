@@ -30,7 +30,8 @@ jobs:
         if: inputs.mode == 'fndiag'
         env:
           KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
-        run: curl -s -X POST https://tpwljbzjixdggqjsgltf.supabase.co/functions/v1/member-url -H "x-diag: $KEY" -H "apikey: $KEY" -H 'Content-Type: application/json' -d '{}'; echo
+        run: |
+          curl -s -X POST https://tpwljbzjixdggqjsgltf.supabase.co/functions/v1/member-url -H "x-diag: $KEY" -H "apikey: $KEY" -H 'Content-Type: application/json' -d '{}'; echo
       - name: Sign test
         if: inputs.mode == 'signtest'
         env:
