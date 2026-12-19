@@ -1,11 +1,11 @@
 # 会员录音从 Supabase 私有存储搬到 Cloudflare R2（脚本：主仓库 tools/r2_copy.py）。手动运行：
-#   verify = 只核对两边；copy = 复制（4 台机器同时，已复制的跳过）；purge = 核对全部一致以后删掉 Supabase 里的副本。日志只有数字。
+#   verify = 只核对两边；signtest = 用 member-url 同样的方法签地址、真的下载几个；copy = 复制（4 台机器同时，已复制的跳过）；purge = 核对全部一致以后删掉 Supabase 里的副本。日志只有数字。
 name: Member audio to R2
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: verify / copy / purge
+        description: verify / copy / purge / signtest
         default: verify
         required: true
 permissions:
@@ -26,7 +26,15 @@ jobs:
           ref: wip-en
           path: src
           sparse-checkout: tools
+      - name: Sign test
+        if: inputs.mode == 'signtest'
+        env:
+          R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+          R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+        run: cd src/tools && npm i -s --no-save aws4fetch@1.0.20 >/dev/null && node r2_sign_test.mjs
       - name: Run
+        if: inputs.mode != 'signtest'
         env:
           SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
