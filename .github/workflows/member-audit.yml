@@ -1,0 +1,35 @@
+# 会员录音存储（Supabase 私有存储 member-audio）里没有索引用到的旧录音：统计 / 删除（脚本：主仓库 tools/audit_member_audio.py）。
+# 手动运行：mode=check 只统计；mode=delete 删除可以删的（ja/conj、ja/dict、没有在用文件的文件夹、3 天内的文件不动）。日志只有文件夹名和数字。
+name: Member audio audit
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: check 或 delete
+        default: check
+        required: true
+permissions:
+  contents: read
+concurrency:
+  group: member-audio
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: wip-en
+          path: src
+          sparse-checkout: tools
+      - name: Audit
+        env:
+          SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          MODE: ${{ inputs.mode }}
+        run: |
+          test -n "$SUPABASE_SERVICE_ROLE_KEY" || { echo "没有设置 SUPABASE_SERVICE_ROLE_KEY"; exit 1; }
+          cd src/tools && python3 audit_member_audio.py $([ "$MODE" = delete ] && echo --delete)
