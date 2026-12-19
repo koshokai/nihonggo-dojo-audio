@@ -32,7 +32,8 @@ jobs:
           R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
           R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
           R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
-        run: cd src/tools && npm i -s --no-save aws4fetch@1.0.20 >/dev/null && node r2_sign_test.mjs
+          CHROME: /usr/bin/google-chrome
+        run: cd src/tools && npm i -s --no-save aws4fetch@1.0.20 playwright-core@1.49.1 >/dev/null && node r2_sign_test.mjs
       - name: Run
         if: inputs.mode != 'signtest'
         env:
