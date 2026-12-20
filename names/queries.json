@@ -2437,7 +2437,8 @@
  },
  "shbutoncover": {
   "q": "duvet cover bedding",
-  "w": "布団カバー"
+  "w": "布団カバー",
+  "skip": true
  },
  "shmakura": {
   "q": "pillow bed",
@@ -2454,11 +2455,13 @@
  },
  "shboxsheets": {
   "q": "fitted sheet mattress",
-  "w": "ボックスシーツ"
+  "w": "ボックスシーツ",
+  "skip": true
  },
  "shshikipad": {
   "q": "mattress pad bedding",
-  "w": "敷きパッド"
+  "w": "敷きパッド",
+  "skip": true
  },
  "shmoufu": {
   "q": "blanket fleece",
@@ -2491,7 +2494,8 @@
  },
  "shsemidouble": {
   "q": "bed sizes mattress",
-  "w": "セミダブル"
+  "w": "セミダブル",
+  "skip": true
  },
  "shkansouki": {
   "q": "布団乾燥機",
@@ -2499,7 +2503,8 @@
  },
  "shbutontataki": {
   "q": "布団たたき",
-  "w": "布団たたき"
+  "w": "布団たたき",
+  "skip": true
  },
  "shbutonbasami": {
   "q": "布団ばさみ",
@@ -2511,7 +2516,8 @@
  },
  "shnegoza": {
   "q": "ござ い草",
-  "w": "寝ござ"
+  "w": "寝ござ",
+  "skip": true
  },
  "shhondana": {
   "q": "bookshelf Japan room",
@@ -2519,7 +2525,8 @@
  },
  "shfukku": {
   "q": "wall hook coat",
-  "w": "フック"
+  "w": "フック",
+  "skip": true
  },
  "shhangaa": {
   "q": "clothes hanger",
@@ -2535,11 +2542,13 @@
  },
  "shcolorbox": {
   "q": "カラーボックス",
-  "w": "カラーボックス"
+  "w": "カラーボックス",
+  "skip": true
  },
  "shshoesrack": {
   "q": "shoe rack",
-  "w": "シューズラック"
+  "w": "シューズラック",
+  "skip": true
  },
  "shcloset": {
   "q": "closet clothes wardrobe",
@@ -2559,11 +2568,13 @@
  },
  "shishoucase": {
   "q": "衣装ケース",
-  "w": "衣装ケース"
+  "w": "衣装ケース",
+  "skip": true
  },
  "shhangerrack": {
   "q": "garment rack clothes rail",
-  "w": "ハンガーラック"
+  "w": "ハンガーラック",
+  "skip": true
  },
  "shshokkidana": {
   "q": "食器棚",
@@ -2583,7 +2594,8 @@
  },
  "shsugatami": {
   "q": "full-length mirror",
-  "w": "姿見"
+  "w": "姿見",
+  "skip": true
  },
  "shkasatate": {
   "q": "umbrella stand Japan",
@@ -2599,7 +2611,8 @@
  },
  "shkyuuban": {
   "q": "suction cup hook",
-  "w": "吸盤"
+  "w": "吸盤",
+  "skip": true
  },
  "nisentakusenzai": {
   "q": "laundry detergent bottle",
@@ -2631,7 +2644,8 @@
  },
  "nikitchenpaper": {
   "q": "paper towel roll kitchen",
-  "w": "キッチンペーパー"
+  "w": "キッチンペーパー",
+  "skip": true
  },
  "niwettotisshu": {
   "q": "wet wipes pack",
@@ -2643,7 +2657,8 @@
  },
  "nihozonbukuro": {
   "q": "zipper storage bag food",
-  "w": "保存袋"
+  "w": "保存袋",
+  "skip": true
  },
  "nihaburashi": {
   "q": "toothbrush",
@@ -2683,7 +2698,8 @@
  },
  "nijoshitsuzai": {
   "q": "除湿剤",
-  "w": "除湿剤"
+  "w": "除湿剤",
+  "skip": true
  },
  "nishoushuuzai": {
   "q": "air freshener deodorizer",
@@ -2727,11 +2743,13 @@
  },
  "sojuunanzai": {
   "q": "fabric softener bottle",
-  "w": "柔軟剤"
+  "w": "柔軟剤",
+  "skip": true
  },
  "sohyouhaku": {
   "q": "bleach bottle laundry",
-  "w": "漂白剤"
+  "w": "漂白剤",
+  "skip": true
  },
  "sonetto": {
   "q": "laundry net mesh bag",
@@ -2755,7 +2773,8 @@
  },
  "soheyaboshi": {
   "q": "laundry drying indoors room Japan",
-  "w": "部屋干し"
+  "w": "部屋干し",
+  "skip": true
  },
  "sokoinran": {
   "q": "coin laundry Japan",
@@ -2775,11 +2794,13 @@
  },
  "sojuusou": {
   "q": "baking soda powder cleaning",
-  "w": "重曹"
+  "w": "重曹",
+  "skip": true
  },
  "bushaapen": {
   "q": "mechanical pencil Japan",
-  "w": "シャープペンシル"
+  "w": "シャープペンシル",
+  "skip": true
  },
  "bukaeshin": {
   "q": "ballpoint pen refill",
@@ -2815,7 +2836,8 @@
  },
  "bukuriafairu": {
   "q": "clear file plastic folder Japan",
-  "w": "クリアファイル"
+  "w": "クリアファイル",
+  "skip": true
  },
  "buhasami": {
   "q": "scissors stationery",
@@ -2835,11 +2857,13 @@
  },
  "bunori": {
   "q": "glue stick stationery",
-  "w": "のり"
+  "w": "のり",
+  "skip": true
  },
  "bujougi": {
   "q": "ruler stationery",
-  "w": "定規"
+  "w": "定規",
+  "skip": true
  },
  "bunooto": {
   "q": "notebook Japan school",
@@ -2851,7 +2875,8 @@
  },
  "bushitajiki": {
   "q": "shitajiki pencil board",
-  "w": "下敷き"
+  "w": "下敷き",
+  "skip": true
  },
  "bufudebako": {
   "q": "pencil case Japan",
@@ -2951,7 +2976,8 @@
  },
  "pckopiiyoushi": {
   "q": "copy paper A4 ream",
-  "w": "コピー用紙"
+  "w": "コピー用紙",
+  "skip": true
  },
  "sumobabatte": {
   "q": "power bank mobile battery",
