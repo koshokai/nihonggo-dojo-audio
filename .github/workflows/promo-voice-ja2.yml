@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json, promo/lines-day-ja.json, promo/lines-zhja-ja.json, promo/lines-enja-ja.json, promo/lines-plan-ja.json, promo/lines-plan-zhja-ja.json, promo/lines-avatar-ja.json, promo/lines-cute-cat.json, promo/lines-cute-panda.json, promo/lines-slides-ja.json, promo/lines-slides2-ja.json, promo/lines-film-ja.json, promo/lines-gb-cat.json, promo/lines-gb-panda.json, promo/lines-use-ja.json, promo/lines-drama1-rin.json, promo/lines-drama1-clerk.json, promo/lines-drama1-nb.json, promo/lines-drama2-rin.json, promo/lines-drama2-nb.json]
+    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json, promo/lines-day-ja.json, promo/lines-zhja-ja.json, promo/lines-enja-ja.json, promo/lines-plan-ja.json, promo/lines-plan-zhja-ja.json, promo/lines-avatar-ja.json, promo/lines-cute-cat.json, promo/lines-cute-panda.json, promo/lines-slides-ja.json, promo/lines-slides2-ja.json, promo/lines-film-ja.json, promo/lines-gb-cat.json, promo/lines-gb-panda.json, promo/lines-use-ja.json, promo/lines-drama1-rin.json, promo/lines-drama1-clerk.json, promo/lines-drama1-nb.json, promo/lines-drama2-rin.json, promo/lines-drama2-nb.json, promo/lines-tour-ja.json]
 permissions:
   contents: write
 jobs:
@@ -43,6 +43,7 @@ jobs:
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama2-rin.json; then mkdir -p promo/voice-drama2 && PAUSE=0.5 python3 promo/voice.py promo/lines-drama2-rin.json promo/voice-drama2 8; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama2-nb.json; then mkdir -p promo/voice-drama2 && PAUSE=0.5 python3 promo/voice.py promo/lines-drama2-nb.json promo/voice-drama2 14; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-use-ja.json; then mkdir -p promo/voice-use-ja && python3 promo/voice.py promo/lines-use-ja.json promo/voice-use-ja 29; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-tour-ja.json; then mkdir -p promo/voice-tour-ja && python3 promo/voice.py promo/lines-tour-ja.json promo/voice-tour-ja 29; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
