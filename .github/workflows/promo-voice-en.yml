@@ -22,7 +22,7 @@ jobs:
         run: |
           sudo apt-get update -q && sudo apt-get install -yq espeak-ng
           pip install -q "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9" soundfile numpy
+          pip install -q "kokoro==0.9.4" "transformers==4.46.3" soundfile "numpy<2.3"
       - name: Generate
         run: |
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-en.json; then python3 promo/voice_en.py; fi
