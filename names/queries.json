@@ -2422,5 +2422,1237 @@
   "q": "head spa scalp massage",
   "w": "ヘッドスパ",
   "skip": true
+ },
+ "shmattress": {
+  "q": "mattress bed",
+  "w": "マットレス"
+ },
+ "shshikibuton": {
+  "q": "shikibuton Japanese futon mattress",
+  "w": "敷き布団"
+ },
+ "shkakebuton": {
+  "q": "kakebuton Japanese duvet comforter",
+  "w": "掛け布団"
+ },
+ "shbutoncover": {
+  "q": "duvet cover bedding",
+  "w": "布団カバー"
+ },
+ "shmakura": {
+  "q": "pillow bed",
+  "w": "枕"
+ },
+ "shmakuracover": {
+  "q": "pillowcase",
+  "w": "枕カバー"
+ },
+ "shsheets": {
+  "q": "bed sheet white",
+  "w": "シーツ"
+ },
+ "shboxsheets": {
+  "q": "fitted sheet mattress",
+  "w": "ボックスシーツ"
+ },
+ "shshikipad": {
+  "q": "mattress pad bedding",
+  "w": "敷きパッド"
+ },
+ "shmoufu": {
+  "q": "blanket fleece",
+  "w": "毛布"
+ },
+ "shtowelket": {
+  "q": "towel blanket タオルケット",
+  "w": "タオルケット"
+ },
+ "shdenkimoufu": {
+  "q": "electric blanket",
+  "w": "電気毛布"
+ },
+ "shumoubuton": {
+  "q": "down comforter 羽毛布団",
+  "w": "羽毛布団"
+ },
+ "shbedframe": {
+  "q": "bed frame wooden",
+  "w": "ベッドフレーム"
+ },
+ "shsunoko": {
+  "q": "すのこ",
+  "w": "すのこ"
+ },
+ "shdakimakura": {
+  "q": "body pillow dakimakura",
+  "w": "抱き枕"
+ },
+ "shsemidouble": {
+  "q": "bed sizes mattress",
+  "w": "セミダブル"
+ },
+ "shkansouki": {
+  "q": "布団乾燥機",
+  "w": "布団乾燥機"
+ },
+ "shbutontataki": {
+  "q": "布団たたき",
+  "w": "布団たたき"
+ },
+ "shbutonbasami": {
+  "q": "布団ばさみ",
+  "w": "布団ばさみ"
+ },
+ "shasshuku": {
+  "q": "vacuum storage bag 圧縮袋",
+  "w": "圧縮袋"
+ },
+ "shnegoza": {
+  "q": "ござ い草",
+  "w": "寝ござ"
+ },
+ "shhondana": {
+  "q": "bookshelf Japan room",
+  "w": "本棚"
+ },
+ "shfukku": {
+  "q": "wall hook coat",
+  "w": "フック"
+ },
+ "shhangaa": {
+  "q": "clothes hanger",
+  "w": "ハンガー"
+ },
+ "shtsupparibou": {
+  "q": "突っ張り棒",
+  "w": "突っ張り棒"
+ },
+ "shshuunoubox": {
+  "q": "storage box plastic container",
+  "w": "収納ボックス"
+ },
+ "shcolorbox": {
+  "q": "カラーボックス",
+  "w": "カラーボックス"
+ },
+ "shshoesrack": {
+  "q": "shoe rack",
+  "w": "シューズラック"
+ },
+ "shcloset": {
+  "q": "closet clothes wardrobe",
+  "w": "クローゼット"
+ },
+ "shhikidashi": {
+  "q": "drawer desk open",
+  "w": "引き出し"
+ },
+ "shsteelrack": {
+  "q": "steel wire shelving rack",
+  "w": "スチールラック"
+ },
+ "shtansu": {
+  "q": "箪笥 tansu chest",
+  "w": "たんす"
+ },
+ "shishoucase": {
+  "q": "衣装ケース",
+  "w": "衣装ケース"
+ },
+ "shhangerrack": {
+  "q": "garment rack clothes rail",
+  "w": "ハンガーラック"
+ },
+ "shshokkidana": {
+  "q": "食器棚",
+  "w": "食器棚"
+ },
+ "shterebidai": {
+  "q": "TV stand living room",
+  "w": "テレビ台"
+ },
+ "shlowtable": {
+  "q": "low table Japanese room",
+  "w": "ローテーブル"
+ },
+ "shzaisu": {
+  "q": "座椅子 zaisu",
+  "w": "座椅子"
+ },
+ "shsugatami": {
+  "q": "full-length mirror",
+  "w": "姿見"
+ },
+ "shkasatate": {
+  "q": "umbrella stand Japan",
+  "w": "傘立て"
+ },
+ "shpinchhanger": {
+  "q": "ピンチハンガー 洗濯",
+  "w": "ピンチハンガー"
+ },
+ "shsentakukago": {
+  "q": "laundry basket",
+  "w": "洗濯かご"
+ },
+ "shkyuuban": {
+  "q": "suction cup hook",
+  "w": "吸盤"
+ },
+ "nisentakusenzai": {
+  "q": "laundry detergent bottle",
+  "w": "洗濯洗剤"
+ },
+ "ninyuuyokuzai": {
+  "q": "Japanese bath salts bathtub",
+  "w": "入浴剤"
+ },
+ "nimushiyoke": {
+  "q": "insect repellent spray bottle",
+  "w": "虫除けスプレー"
+ },
+ "nishokkisenzai": {
+  "q": "dishwashing liquid",
+  "w": "食器用洗剤"
+ },
+ "nisuponji": {
+  "q": "kitchen sponge",
+  "w": "スポンジ"
+ },
+ "nitisshu": {
+  "q": "tissue box",
+  "w": "ティッシュ"
+ },
+ "nitoiretto": {
+  "q": "toilet paper rolls",
+  "w": "トイレットペーパー"
+ },
+ "nikitchenpaper": {
+  "q": "paper towel roll kitchen",
+  "w": "キッチンペーパー"
+ },
+ "niwettotisshu": {
+  "q": "wet wipes pack",
+  "w": "ウェットティッシュ"
+ },
+ "nimenbou": {
+  "q": "cotton swabs",
+  "w": "綿棒"
+ },
+ "nihozonbukuro": {
+  "q": "zipper storage bag food",
+  "w": "保存袋"
+ },
+ "nihaburashi": {
+  "q": "toothbrush",
+  "w": "歯ブラシ"
+ },
+ "nihamigakiko": {
+  "q": "toothpaste tube",
+  "w": "歯磨き粉"
+ },
+ "nibodysoap": {
+  "q": "body wash bottle",
+  "w": "ボディソープ"
+ },
+ "nihandsoap": {
+  "q": "hand soap dispenser",
+  "w": "ハンドソープ"
+ },
+ "nitsumekae": {
+  "q": "詰め替え 洗剤",
+  "w": "詰め替え"
+ },
+ "nisenganryou": {
+  "q": "facial cleanser tube",
+  "w": "洗顔料"
+ },
+ "nitsumekiri": {
+  "q": "nail clippers",
+  "w": "爪切り"
+ },
+ "nikamisori": {
+  "q": "safety razor",
+  "w": "かみそり"
+ },
+ "niseiriyouhin": {
+  "q": "sanitary napkin",
+  "w": "生理用品"
+ },
+ "nijoshitsuzai": {
+  "q": "除湿剤",
+  "w": "除湿剤"
+ },
+ "nishoushuuzai": {
+  "q": "air freshener deodorizer",
+  "w": "消臭剤"
+ },
+ "sosoujiki": {
+  "q": "vacuum cleaner Japan home",
+  "w": "掃除機"
+ },
+ "sozoukin": {
+  "q": "zokin cleaning cloth Japan",
+  "w": "雑巾"
+ },
+ "somoppu": {
+  "q": "mop cleaning floor",
+  "w": "モップ"
+ },
+ "sowaipaa": {
+  "q": "floor wiper sheet mop Japan",
+  "w": "フローリングワイパー"
+ },
+ "sohouki": {
+  "q": "Japanese broom houki",
+  "w": "ほうき"
+ },
+ "sochiritori": {
+  "q": "dustpan broom",
+  "w": "ちりとり"
+ },
+ "sobaketsu": {
+  "q": "bucket water cleaning",
+  "w": "バケツ"
+ },
+ "sosentakuki": {
+  "q": "washing machine Japan apartment",
+  "w": "洗濯機"
+ },
+ "sosentakumono": {
+  "q": "laundry hanging balcony Japan",
+  "w": "洗濯物"
+ },
+ "sojuunanzai": {
+  "q": "fabric softener bottle",
+  "w": "柔軟剤"
+ },
+ "sohyouhaku": {
+  "q": "bleach bottle laundry",
+  "w": "漂白剤"
+ },
+ "sonetto": {
+  "q": "laundry net mesh bag",
+  "w": "洗濯ネット"
+ },
+ "sobasami": {
+  "q": "clothespin laundry",
+  "w": "洗濯ばさみ"
+ },
+ "sosutando": {
+  "q": "clothes drying rack indoor",
+  "w": "物干しスタンド"
+ },
+ "sogomutebukuro": {
+  "q": "rubber gloves cleaning",
+  "w": "ゴム手袋"
+ },
+ "sokorokoro": {
+  "q": "lint roller adhesive cleaner",
+  "w": "コロコロ"
+ },
+ "soheyaboshi": {
+  "q": "laundry drying indoors room Japan",
+  "w": "部屋干し"
+ },
+ "sokoinran": {
+  "q": "coin laundry Japan",
+  "w": "コインランドリー"
+ },
+ "sokansouki": {
+  "q": "clothes dryer laundromat",
+  "w": "乾燥機"
+ },
+ "soairon": {
+  "q": "clothes iron ironing",
+  "w": "アイロン"
+ },
+ "sokabitori": {
+  "q": "mold remover spray bathroom",
+  "w": "カビ取り剤"
+ },
+ "sojuusou": {
+  "q": "baking soda powder cleaning",
+  "w": "重曹"
+ },
+ "bushaapen": {
+  "q": "mechanical pencil Japan",
+  "w": "シャープペンシル"
+ },
+ "bukaeshin": {
+  "q": "ballpoint pen refill",
+  "w": "替え芯"
+ },
+ "bukeshigomu": {
+  "q": "eraser Japan stationery",
+  "w": "消しゴム"
+ },
+ "buboorupen": {
+  "q": "ballpoint pen",
+  "w": "ボールペン"
+ },
+ "bukeikoupen": {
+  "q": "highlighter pen",
+  "w": "蛍光ペン"
+ },
+ "buyuseipen": {
+  "q": "permanent marker pen",
+  "w": "油性ペン"
+ },
+ "bushuusei": {
+  "q": "correction tape",
+  "w": "修正テープ"
+ },
+ "buhocchikisu": {
+  "q": "stapler office",
+  "w": "ホッチキス"
+ },
+ "bufusen": {
+  "q": "sticky notes post-it",
+  "w": "付箋"
+ },
+ "bukuriafairu": {
+  "q": "clear file plastic folder Japan",
+  "w": "クリアファイル"
+ },
+ "buhasami": {
+  "q": "scissors stationery",
+  "w": "はさみ"
+ },
+ "bukattaa": {
+  "q": "utility knife snap-off blade cutter",
+  "w": "カッター"
+ },
+ "buserotepu": {
+  "q": "cellophane tape dispenser",
+  "w": "セロハンテープ"
+ },
+ "bugamutepu": {
+  "q": "packing tape cardboard box",
+  "w": "ガムテープ"
+ },
+ "bunori": {
+  "q": "glue stick stationery",
+  "w": "のり"
+ },
+ "bujougi": {
+  "q": "ruler stationery",
+  "w": "定規"
+ },
+ "bunooto": {
+  "q": "notebook Japan school",
+  "w": "ノート"
+ },
+ "buruuzuriifu": {
+  "q": "loose leaf paper binder",
+  "w": "ルーズリーフ"
+ },
+ "bushitajiki": {
+  "q": "shitajiki pencil board",
+  "w": "下敷き"
+ },
+ "bufudebako": {
+  "q": "pencil case Japan",
+  "w": "筆箱"
+ },
+ "bukurippu": {
+  "q": "paper clip",
+  "w": "クリップ"
+ },
+ "butechou": {
+  "q": "techo planner diary Japan",
+  "w": "手帳"
+ },
+ "pcnooto": {
+  "q": "laptop computer",
+  "w": "ノートパソコン"
+ },
+ "pcdesuku": {
+  "q": "desktop computer tower",
+  "w": "デスクトップパソコン"
+ },
+ "pckiiboodo": {
+  "q": "Japanese keyboard layout JIS",
+  "w": "キーボード"
+ },
+ "pcmausu": {
+  "q": "computer mouse",
+  "w": "マウス"
+ },
+ "pcmonitaa": {
+  "q": "computer monitor display",
+  "w": "モニター"
+ },
+ "pcusbmemori": {
+  "q": "USB flash drive",
+  "w": "USBメモリ"
+ },
+ "pcjuudenki": {
+  "q": "phone charger adapter",
+  "w": "充電器"
+ },
+ "pckeeburu": {
+  "q": "USB cable type-c",
+  "w": "ケーブル"
+ },
+ "pciyahon": {
+  "q": "earphones earbuds",
+  "w": "イヤホン"
+ },
+ "pcheddohon": {
+  "q": "headphones",
+  "w": "ヘッドホン"
+ },
+ "pcwebcam": {
+  "q": "webcam",
+  "w": "ウェブカメラ"
+ },
+ "pcpurintaa": {
+  "q": "inkjet printer home",
+  "w": "プリンター"
+ },
+ "pcinku": {
+  "q": "ink cartridge printer",
+  "w": "インクカートリッジ"
+ },
+ "pcsotozuke": {
+  "q": "external hard disk drive",
+  "w": "外付けハードディスク"
+ },
+ "pctaburetto": {
+  "q": "tablet computer",
+  "w": "タブレット"
+ },
+ "pctappu": {
+  "q": "power strip Japan outlet",
+  "w": "電源タップ"
+ },
+ "pcpaddo": {
+  "q": "mouse pad",
+  "w": "マウスパッド"
+ },
+ "pcsdcard": {
+  "q": "SD card memory",
+  "w": "SDカード"
+ },
+ "pcusbhabu": {
+  "q": "USB hub",
+  "w": "USBハブ"
+ },
+ "pcadaputaa": {
+  "q": "HDMI USB-C adapter",
+  "w": "変換アダプター"
+ },
+ "pcsupiikaa": {
+  "q": "computer speakers",
+  "w": "スピーカー"
+ },
+ "pckopiiyoushi": {
+  "q": "copy paper A4 ream",
+  "w": "コピー用紙"
+ },
+ "sumobabatte": {
+  "q": "power bank mobile battery",
+  "w": "モバイルバッテリー"
+ },
+ "sumahokeesu": {
+  "q": "smartphone case",
+  "w": "スマホケース"
+ },
+ "suhogofirumu": {
+  "q": "smartphone screen protector film",
+  "w": "保護フィルム"
+ },
+ "susutando": {
+  "q": "smartphone stand desk",
+  "w": "スマホスタンド"
+ },
+ "sujuuden": {
+  "q": "smartphone low battery screen",
+  "w": "充電"
+ },
+ "suruutaa": {
+  "q": "wireless router",
+  "w": "ルーター"
+ },
+ "suwaifai": {
+  "q": "Free Wi-Fi sign Japan",
+  "w": "Wi-Fi"
+ },
+ "sugiga": {
+  "q": "smartphone data usage",
+  "w": "ギガ"
+ },
+ "sutsuushinseigen": {
+  "q": "slow internet loading smartphone",
+  "w": "通信制限"
+ },
+ "sukinaimoodo": {
+  "q": "airplane mode icon",
+  "w": "機内モード"
+ },
+ "sumanaamoodo": {
+  "q": "mobile phone silent mode sign train Japan",
+  "w": "マナーモード"
+ },
+ "sulockgamen": {
+  "q": "smartphone lock screen",
+  "w": "ロック画面"
+ },
+ "suchakushin": {
+  "q": "incoming call smartphone screen",
+  "w": "着信"
+ },
+ "sudenpa": {
+  "q": "mobile phone signal bars",
+  "w": "電波"
+ },
+ "sukengai": {
+  "q": "no service smartphone",
+  "w": "圏外"
+ },
+ "suryoukinpuran": {
+  "q": "mobile phone shop Japan",
+  "w": "料金プラン"
+ },
+ "sushimukaado": {
+  "q": "SIM card",
+  "w": "SIMカード"
+ },
+ "sukakuyasushimu": {
+  "q": "SIM cards package Japan",
+  "w": "格安SIM"
+ },
+ "sukyuuaarukoodo": {
+  "q": "QR code",
+  "w": "QRコード"
+ },
+ "sutezaringu": {
+  "q": "smartphone tethering laptop",
+  "w": "テザリング"
+ },
+ "suapuri": {
+  "q": "smartphone apps home screen",
+  "w": "アプリ"
+ },
+ "sukishuhenkou": {
+  "q": "smartphone store display Japan",
+  "w": "機種変更"
+ },
+ "pchozon": {
+  "q": "computer save icon floppy disk",
+  "w": "保存"
+ },
+ "pcuwagakihozon": {
+  "q": "save file dialog overwrite",
+  "w": "上書き保存"
+ },
+ "pcsaikidou": {
+  "q": "computer restart screen",
+  "w": "再起動"
+ },
+ "pckyouseishuuryou": {
+  "q": "task manager end task",
+  "w": "強制終了"
+ },
+ "pcfuriizu": {
+  "q": "computer frozen screen error",
+  "w": "フリーズ"
+ },
+ "pcforuda": {
+  "q": "folder icon computer",
+  "w": "フォルダ"
+ },
+ "pctenpufairu": {
+  "q": "email attachment paperclip icon",
+  "w": "添付ファイル"
+ },
+ "pcmojibake": {
+  "q": "mojibake",
+  "w": "文字化け"
+ },
+ "pckopipe": {
+  "q": "copy paste keyboard shortcut",
+  "w": "コピペ"
+ },
+ "pcdaunroodo": {
+  "q": "download icon",
+  "w": "ダウンロード"
+ },
+ "pcinsutooru": {
+  "q": "software installation progress bar",
+  "w": "インストール"
+ },
+ "pcaninsutooru": {
+  "q": "uninstall program window",
+  "w": "アンインストール"
+ },
+ "pckoushin": {
+  "q": "software update screen",
+  "w": "更新"
+ },
+ "pcroguin": {
+  "q": "login screen",
+  "w": "ログイン"
+ },
+ "pcpasuwaado": {
+  "q": "password input field",
+  "w": "パスワード"
+ },
+ "pcsukusho": {
+  "q": "screenshot desktop computer",
+  "w": "スクリーンショット"
+ },
+ "pcsakujo": {
+  "q": "delete key keyboard",
+  "w": "削除"
+ },
+ "pcnyuuryoku": {
+  "q": "typing on keyboard",
+  "w": "入力"
+ },
+ "pchenkan": {
+  "q": "Japanese input method kanji conversion",
+  "w": "変換"
+ },
+ "pchankaku": {
+  "q": "Japanese keyboard hankaku zenkaku key",
+  "w": "半角"
+ },
+ "pcinsatsu": {
+  "q": "office printer printing",
+  "w": "印刷"
+ },
+ "pcmigikurikku": {
+  "q": "computer mouse right click",
+  "w": "右クリック"
+ },
+ "gyjimu": {
+  "q": "fitness gym interior Japan",
+  "w": "ジム"
+ },
+ "gyranningumashin": {
+  "q": "treadmill gym",
+  "w": "ランニングマシン"
+ },
+ "gyeaobaiku": {
+  "q": "stationary exercise bike gym",
+  "w": "エアロバイク"
+ },
+ "gydanberu": {
+  "q": "dumbbells rack",
+  "w": "ダンベル"
+ },
+ "gybaaberu": {
+  "q": "barbell weight plates",
+  "w": "バーベル"
+ },
+ "gybenchipuresu": {
+  "q": "bench press",
+  "w": "ベンチプレス"
+ },
+ "gysukuwatto": {
+  "q": "squat exercise",
+  "w": "スクワット"
+ },
+ "gyudetatefuse": {
+  "q": "push-up exercise",
+  "w": "腕立て伏せ"
+ },
+ "gyfukkin": {
+  "q": "sit-up exercise",
+  "w": "腹筋"
+ },
+ "gykensui": {
+  "q": "pull-up bar exercise",
+  "w": "懸垂"
+ },
+ "gykintore": {
+  "q": "weight training gym",
+  "w": "筋トレ"
+ },
+ "gykinnikutsuu": {
+  "q": "muscle soreness leg massage",
+  "w": "筋肉痛"
+ },
+ "gysutoretchi": {
+  "q": "stretching exercise mat",
+  "w": "ストレッチ"
+ },
+ "gyyuusanso": {
+  "q": "jogging aerobic exercise",
+  "w": "有酸素運動"
+ },
+ "gykouishitsu": {
+  "q": "locker room changing room gym",
+  "w": "更衣室"
+ },
+ "gyrokkaa": {
+  "q": "gym lockers",
+  "w": "ロッカー"
+ },
+ "gyshitsunaishuuzu": {
+  "q": "indoor sports shoes",
+  "w": "室内シューズ"
+ },
+ "gynyuukai": {
+  "q": "membership application form",
+  "w": "入会"
+ },
+ "gytaikai": {
+  "q": "gym reception desk",
+  "w": "退会"
+ },
+ "gygekkaihi": {
+  "q": "fitness club price list Japan",
+  "w": "月会費"
+ },
+ "gypaasonaru": {
+  "q": "personal trainer gym training",
+  "w": "パーソナルトレーナー"
+ },
+ "gypurotein": {
+  "q": "protein powder shaker",
+  "w": "プロテイン"
+ },
+ "spyakyuu": {
+  "q": "baseball game Japan stadium",
+  "w": "野球"
+ },
+ "spsakkaa": {
+  "q": "soccer match Japan J.League",
+  "w": "サッカー"
+ },
+ "sptakkyuu": {
+  "q": "table tennis Japan",
+  "w": "卓球"
+ },
+ "spbadominton": {
+  "q": "badminton shuttlecock racket",
+  "w": "バドミントン"
+ },
+ "spsuiei": {
+  "q": "swimming pool lane swimmer",
+  "w": "水泳"
+ },
+ "spbasuke": {
+  "q": "basketball game Japan",
+  "w": "バスケ"
+ },
+ "spekiden": {
+  "q": "ekiden relay race tasuki",
+  "w": "駅伝"
+ },
+ "spmarason": {
+  "q": "marathon runners Tokyo",
+  "w": "マラソン"
+ },
+ "spriree": {
+  "q": "relay race baton pass",
+  "w": "リレー"
+ },
+ "spshiai": {
+  "q": "sports match Japan stadium",
+  "w": "試合"
+ },
+ "spenchousen": {
+  "q": "baseball scoreboard extra innings",
+  "w": "延長戦"
+ },
+ "sphikiwake": {
+  "q": "soccer scoreboard draw",
+  "w": "引き分け"
+ },
+ "spgyakuten": {
+  "q": "baseball home run celebration",
+  "w": "逆転"
+ },
+ "spshinpan": {
+  "q": "referee whistle soccer",
+  "w": "審判"
+ },
+ "spouen": {
+  "q": "ouendan cheering Japan baseball",
+  "w": "応援"
+ },
+ "spyuushou": {
+  "q": "championship trophy ceremony Japan",
+  "w": "優勝"
+ },
+ "spyosen": {
+  "q": "track athletics heat start",
+  "w": "予選"
+ },
+ "spkesshou": {
+  "q": "final match stadium crowd",
+  "w": "決勝"
+ },
+ "spsenshu": {
+  "q": "athlete Japan national team",
+  "w": "選手"
+ },
+ "spkantoku": {
+  "q": "baseball manager dugout Japan",
+  "w": "監督"
+ },
+ "spkoushien": {
+  "q": "Koshien Stadium high school baseball",
+  "w": "甲子園"
+ },
+ "sphalftime": {
+  "q": "halftime soccer stadium Japan",
+  "w": "ハーフタイム"
+ },
+ "ourunshuu": {
+  "q": "running shoes",
+  "w": "ランニングシューズ"
+ },
+ "oujogingu": {
+  "q": "jogging Imperial Palace Tokyo runners",
+  "w": "ジョギング"
+ },
+ "oujunbiundou": {
+  "q": "warm-up stretching exercise group",
+  "w": "準備運動"
+ },
+ "outozangutsu": {
+  "q": "hiking boots mountain",
+  "w": "登山靴"
+ },
+ "ousutokku": {
+  "q": "trekking poles hiking",
+  "w": "ストック"
+ },
+ "ouryukku": {
+  "q": "backpack hiking rucksack",
+  "w": "リュック"
+ },
+ "ousuitou": {
+  "q": "stainless water bottle flask Japan",
+  "w": "水筒"
+ },
+ "oureinwea": {
+  "q": "rain jacket hiking rainwear",
+  "w": "レインウェア"
+ },
+ "ouheddoraito": {
+  "q": "headlamp hiking night",
+  "w": "ヘッドライト"
+ },
+ "oukumasuzu": {
+  "q": "bear bell hiking Japan",
+  "w": "熊鈴"
+ },
+ "oukoudoushoku": {
+  "q": "trail mix hiking snack",
+  "w": "行動食"
+ },
+ "outozanguchi": {
+  "q": "登山口 trailhead Japan sign",
+  "w": "登山口"
+ },
+ "ousanchou": {
+  "q": "山頂 summit marker Japan mountain",
+  "w": "山頂"
+ },
+ "ouyamagoya": {
+  "q": "mountain hut Japan Alps",
+  "w": "山小屋"
+ },
+ "ougezan": {
+  "q": "hikers descending mountain trail Japan",
+  "w": "下山"
+ },
+ "oukyanpujou": {
+  "q": "campsite Japan tents lake",
+  "w": "キャンプ場"
+ },
+ "outento": {
+  "q": "camping tent",
+  "w": "テント"
+ },
+ "ounebukuro": {
+  "q": "sleeping bag camping",
+  "w": "寝袋"
+ },
+ "outakibi": {
+  "q": "campfire camping night",
+  "w": "焚き火"
+ },
+ "ourantan": {
+  "q": "camping lantern",
+  "w": "ランタン"
+ },
+ "oubaabekyuu": {
+  "q": "barbecue grill outdoor Japan",
+  "w": "バーベキュー"
+ },
+ "oukuuraabokkusu": {
+  "q": "cooler box camping",
+  "w": "クーラーボックス"
+ },
+ "snkidoku": {
+  "q": "LINE app chat screen smartphone",
+  "w": "既読"
+ },
+ "snkidokusuruu": {
+  "q": "smartphone messaging chat",
+  "w": "既読スルー"
+ },
+ "snmidoku": {
+  "q": "smartphone notification badge unread",
+  "w": "未読"
+ },
+ "snsutanpu": {
+  "q": "LINE stickers characters",
+  "w": "スタンプ"
+ },
+ "snemoji": {
+  "q": "emoji smartphone keyboard",
+  "w": "絵文字"
+ },
+ "snguruupu": {
+  "q": "group chat smartphone messaging",
+  "w": "グループ"
+ },
+ "sntomodachitsuika": {
+  "q": "QR code smartphone scan",
+  "w": "友だち追加"
+ },
+ "sntsuuchi": {
+  "q": "smartphone notifications lock screen",
+  "w": "通知"
+ },
+ "sndm": {
+  "q": "direct message smartphone social media",
+  "w": "DM"
+ },
+ "snakaunto": {
+  "q": "social media account login screen",
+  "w": "アカウント"
+ },
+ "snaikon": {
+  "q": "profile picture icon social media",
+  "w": "アイコン"
+ },
+ "sntoukou": {
+  "q": "social media post smartphone photo",
+  "w": "投稿"
+ },
+ "sniine": {
+  "q": "like button thumbs up social media",
+  "w": "いいね"
+ },
+ "snforoo": {
+  "q": "follow button social media profile",
+  "w": "フォロー"
+ },
+ "snriposuto": {
+  "q": "repost share button social media",
+  "w": "リポスト"
+ },
+ "snhasshutagu": {
+  "q": "hashtag symbol sign",
+  "w": "ハッシュタグ"
+ },
+ "snsukusho": {
+  "q": "smartphone screenshot screen",
+  "w": "スクショ"
+ },
+ "snburokku": {
+  "q": "block user smartphone social media",
+  "w": "ブロック"
+ },
+ "snmyuuto": {
+  "q": "mute icon speaker off",
+  "w": "ミュート"
+ },
+ "snbazuru": {
+  "q": "viral social media smartphone crowd",
+  "w": "バズる"
+ },
+ "snenjou": {
+  "q": "angry comments social media smartphone",
+  "w": "炎上"
+ },
+ "snkagiaka": {
+  "q": "padlock icon private account",
+  "w": "鍵垢"
+ },
+ "nokanpai": {
+  "q": "kanpai toast beer glasses Japan",
+  "w": "乾杯"
+ },
+ "nonomikai": {
+  "q": "nomikai izakaya party Japan",
+  "w": "飲み会"
+ },
+ "noizakaya": {
+  "q": "izakaya interior Japan",
+  "w": "居酒屋"
+ },
+ "nokanji": {
+  "q": "Japanese office party organizer",
+  "w": "幹事"
+ },
+ "nokaihi": {
+  "q": "Japanese yen banknotes envelope",
+  "w": "会費"
+ },
+ "nonijikai": {
+  "q": "karaoke room Japan",
+  "w": "二次会"
+ },
+ "norasutoooda": {
+  "q": "izakaya waiter taking order",
+  "w": "ラストオーダー"
+ },
+ "noohiraki": {
+  "q": "Japanese party ending group",
+  "w": "お開き"
+ },
+ "nokangeikai": {
+  "q": "welcome party Japan office",
+  "w": "歓迎会"
+ },
+ "nosoubetsukai": {
+  "q": "farewell party bouquet Japan",
+  "w": "送別会"
+ },
+ "nobounenkai": {
+  "q": "bonenkai year-end party Japan",
+  "w": "忘年会"
+ },
+ "noshinnenkai": {
+  "q": "shinnenkai New Year party Japan",
+  "w": "新年会"
+ },
+ "nouchiage": {
+  "q": "uchiage party celebration Japan",
+  "w": "打ち上げ"
+ },
+ "nojoshikai": {
+  "q": "women friends dining restaurant Japan",
+  "w": "女子会"
+ },
+ "notakunomi": {
+  "q": "canned beer snacks table home Japan",
+  "w": "宅飲み"
+ },
+ "noogori": {
+  "q": "paying bill restaurant Japan",
+  "w": "おごり"
+ },
+ "nooshaku": {
+  "q": "pouring sake tokkuri",
+  "w": "お酌"
+ },
+ "nootsumami": {
+  "q": "otsumami edamame beer",
+  "w": "おつまみ"
+ },
+ "noshime": {
+  "q": "ramen bowl night Japan",
+  "w": "シメ"
+ },
+ "nohaibooru": {
+  "q": "highball whisky soda glass Japan",
+  "w": "ハイボール"
+ },
+ "nononaru": {
+  "q": "non-alcoholic beer can Japan",
+  "w": "ノンアルコール"
+ },
+ "nofutsukayoi": {
+  "q": "ukon no chikara turmeric drink",
+  "w": "二日酔い"
+ },
+ "tsosananajimi": {
+  "q": "children playing together Japan",
+  "w": "幼なじみ"
+ },
+ "tsshinyuu": {
+  "q": "two friends talking Japan",
+  "w": "親友"
+ },
+ "tssenpai": {
+  "q": "Japanese students club activity",
+  "w": "先輩"
+ },
+ "tskouhai": {
+  "q": "Japanese office workers colleagues",
+  "w": "後輩"
+ },
+ "tsdouki": {
+  "q": "new employees ceremony Japan",
+  "w": "同期"
+ },
+ "tsshiriai": {
+  "q": "people greeting bowing Japan",
+  "w": "知り合い"
+ },
+ "tsmamatomo": {
+  "q": "mothers children park Japan",
+  "w": "ママ友"
+ },
+ "tsgoukon": {
+  "q": "young people dinner party restaurant Japan",
+  "w": "合コン"
+ },
+ "tsmatchingu": {
+  "q": "smartphone app hand",
+  "w": "マッチングアプリ"
+ },
+ "tshitomebore": {
+  "q": "heart shape red",
+  "w": "一目惚れ"
+ },
+ "tskataomoi": {
+  "q": "girl looking out window",
+  "w": "片思い"
+ },
+ "tsryouomoi": {
+  "q": "two hearts",
+  "w": "両思い"
+ },
+ "tskokuhaku": {
+  "q": "love letter envelope",
+  "w": "告白"
+ },
+ "tskareshi": {
+  "q": "young couple walking Japan",
+  "w": "彼氏"
+ },
+ "tskanojo": {
+  "q": "couple holding hands",
+  "w": "彼女"
+ },
+ "tshatsudeeto": {
+  "q": "aquarium tank visitors Japan",
+  "w": "初デート"
+ },
+ "tskinenbi": {
+  "q": "anniversary cake candles",
+  "w": "記念日"
+ },
+ "tsenkyori": {
+  "q": "Shinkansen platform farewell",
+  "w": "遠距離恋愛"
+ },
+ "tsnakanaori": {
+  "q": "handshake friends",
+  "w": "仲直り"
+ },
+ "tsshitsuren": {
+  "q": "broken heart",
+  "w": "失恋"
+ },
+ "tsmotokare": {
+  "q": "man walking away street",
+  "w": "元カレ"
+ },
+ "tsmotokano": {
+  "q": "woman walking away street",
+  "w": "元カノ"
  }
 }
