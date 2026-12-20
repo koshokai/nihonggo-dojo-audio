@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-update-zh.json, promo/lines-pain-zh.json, promo/lines-zhja-zh.json, promo/lines-zhen-zh.json, promo/lines-plan-zh.json, promo/lines-rec-zh.json, promo/lines-art-zh.json, promo/lines-use-zh.json]
+    paths: [promo/lines-update-zh.json, promo/lines-pain-zh.json, promo/lines-zhja-zh.json, promo/lines-zhen-zh.json, promo/lines-plan-zh.json, promo/lines-rec-zh.json, promo/lines-art-zh.json, promo/lines-use-zh.json, promo/lines-story-zh.json]
 permissions:
   contents: write
 jobs:
@@ -46,6 +46,7 @@ jobs:
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-rec-zh.json; then python3 promo/voice_zh.py promo/lines-rec-zh.json promo/voice-rec-zh; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-art-zh.json; then python3 promo/voice_zh.py promo/lines-art-zh.json promo/voice-art-zh; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-use-zh.json; then python3 promo/voice_zh.py promo/lines-use-zh.json promo/voice-use-zh; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-story-zh.json; then python3 promo/voice_zh.py promo/lines-story-zh.json promo/voice-story-zh; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
