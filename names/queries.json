@@ -2445,7 +2445,8 @@
  },
  "shmakuracover": {
   "q": "pillowcase",
-  "w": "枕カバー"
+  "w": "枕カバー",
+  "skip": true
  },
  "shsheets": {
   "q": "bed sheet white",
@@ -2485,7 +2486,8 @@
  },
  "shdakimakura": {
   "q": "body pillow dakimakura",
-  "w": "抱き枕"
+  "w": "抱き枕",
+  "skip": true
  },
  "shsemidouble": {
   "q": "bed sizes mattress",
@@ -2969,7 +2971,8 @@
  },
  "sujuuden": {
   "q": "smartphone low battery screen",
-  "w": "充電"
+  "w": "充電",
+  "skip": true
  },
  "suruutaa": {
   "q": "wireless router",
@@ -2981,19 +2984,23 @@
  },
  "sugiga": {
   "q": "smartphone data usage",
-  "w": "ギガ"
+  "w": "ギガ",
+  "skip": true
  },
  "sutsuushinseigen": {
   "q": "slow internet loading smartphone",
-  "w": "通信制限"
+  "w": "通信制限",
+  "skip": true
  },
  "sukinaimoodo": {
   "q": "airplane mode icon",
-  "w": "機内モード"
+  "w": "機内モード",
+  "skip": true
  },
  "sumanaamoodo": {
   "q": "mobile phone silent mode sign train Japan",
-  "w": "マナーモード"
+  "w": "マナーモード",
+  "skip": true
  },
  "sulockgamen": {
   "q": "smartphone lock screen",
@@ -3001,19 +3008,23 @@
  },
  "suchakushin": {
   "q": "incoming call smartphone screen",
-  "w": "着信"
+  "w": "着信",
+  "skip": true
  },
  "sudenpa": {
   "q": "mobile phone signal bars",
-  "w": "電波"
+  "w": "電波",
+  "skip": true
  },
  "sukengai": {
   "q": "no service smartphone",
-  "w": "圏外"
+  "w": "圏外",
+  "skip": true
  },
  "suryoukinpuran": {
   "q": "mobile phone shop Japan",
-  "w": "料金プラン"
+  "w": "料金プラン",
+  "skip": true
  },
  "sushimukaado": {
   "q": "SIM card",
@@ -3021,115 +3032,143 @@
  },
  "sukakuyasushimu": {
   "q": "SIM cards package Japan",
-  "w": "格安SIM"
+  "w": "格安SIM",
+  "skip": true
  },
  "sukyuuaarukoodo": {
   "q": "QR code",
-  "w": "QRコード"
+  "w": "QRコード",
+  "skip": true
  },
  "sutezaringu": {
   "q": "smartphone tethering laptop",
-  "w": "テザリング"
+  "w": "テザリング",
+  "skip": true
  },
  "suapuri": {
   "q": "smartphone apps home screen",
-  "w": "アプリ"
+  "w": "アプリ",
+  "skip": true
  },
  "sukishuhenkou": {
   "q": "smartphone store display Japan",
-  "w": "機種変更"
+  "w": "機種変更",
+  "skip": true
  },
  "pchozon": {
   "q": "computer save icon floppy disk",
-  "w": "保存"
+  "w": "保存",
+  "skip": true
  },
  "pcuwagakihozon": {
   "q": "save file dialog overwrite",
-  "w": "上書き保存"
+  "w": "上書き保存",
+  "skip": true
  },
  "pcsaikidou": {
   "q": "computer restart screen",
-  "w": "再起動"
+  "w": "再起動",
+  "skip": true
  },
  "pckyouseishuuryou": {
   "q": "task manager end task",
-  "w": "強制終了"
+  "w": "強制終了",
+  "skip": true
  },
  "pcfuriizu": {
   "q": "computer frozen screen error",
-  "w": "フリーズ"
+  "w": "フリーズ",
+  "skip": true
  },
  "pcforuda": {
   "q": "folder icon computer",
-  "w": "フォルダ"
+  "w": "フォルダ",
+  "skip": true
  },
  "pctenpufairu": {
   "q": "email attachment paperclip icon",
-  "w": "添付ファイル"
+  "w": "添付ファイル",
+  "skip": true
  },
  "pcmojibake": {
   "q": "mojibake",
-  "w": "文字化け"
+  "w": "文字化け",
+  "skip": true
  },
  "pckopipe": {
   "q": "copy paste keyboard shortcut",
-  "w": "コピペ"
+  "w": "コピペ",
+  "skip": true
  },
  "pcdaunroodo": {
   "q": "download icon",
-  "w": "ダウンロード"
+  "w": "ダウンロード",
+  "skip": true
  },
  "pcinsutooru": {
   "q": "software installation progress bar",
-  "w": "インストール"
+  "w": "インストール",
+  "skip": true
  },
  "pcaninsutooru": {
   "q": "uninstall program window",
-  "w": "アンインストール"
+  "w": "アンインストール",
+  "skip": true
  },
  "pckoushin": {
   "q": "software update screen",
-  "w": "更新"
+  "w": "更新",
+  "skip": true
  },
  "pcroguin": {
   "q": "login screen",
-  "w": "ログイン"
+  "w": "ログイン",
+  "skip": true
  },
  "pcpasuwaado": {
   "q": "password input field",
-  "w": "パスワード"
+  "w": "パスワード",
+  "skip": true
  },
  "pcsukusho": {
   "q": "screenshot desktop computer",
-  "w": "スクリーンショット"
+  "w": "スクリーンショット",
+  "skip": true
  },
  "pcsakujo": {
   "q": "delete key keyboard",
-  "w": "削除"
+  "w": "削除",
+  "skip": true
  },
  "pcnyuuryoku": {
   "q": "typing on keyboard",
-  "w": "入力"
+  "w": "入力",
+  "skip": true
  },
  "pchenkan": {
   "q": "Japanese input method kanji conversion",
-  "w": "変換"
+  "w": "変換",
+  "skip": true
  },
  "pchankaku": {
   "q": "Japanese keyboard hankaku zenkaku key",
-  "w": "半角"
+  "w": "半角",
+  "skip": true
  },
  "pcinsatsu": {
   "q": "office printer printing",
-  "w": "印刷"
+  "w": "印刷",
+  "skip": true
  },
  "pcmigikurikku": {
   "q": "computer mouse right click",
-  "w": "右クリック"
+  "w": "右クリック",
+  "skip": true
  },
  "gyjimu": {
   "q": "fitness gym interior Japan",
-  "w": "ジム"
+  "w": "ジム",
+  "skip": true
  },
  "gyranningumashin": {
   "q": "treadmill gym",
@@ -3169,11 +3208,13 @@
  },
  "gykintore": {
   "q": "weight training gym",
-  "w": "筋トレ"
+  "w": "筋トレ",
+  "skip": true
  },
  "gykinnikutsuu": {
   "q": "muscle soreness leg massage",
-  "w": "筋肉痛"
+  "w": "筋肉痛",
+  "skip": true
  },
  "gysutoretchi": {
   "q": "stretching exercise mat",
@@ -3181,7 +3222,8 @@
  },
  "gyyuusanso": {
   "q": "jogging aerobic exercise",
-  "w": "有酸素運動"
+  "w": "有酸素運動",
+  "skip": true
  },
  "gykouishitsu": {
   "q": "locker room changing room gym",
@@ -3197,19 +3239,23 @@
  },
  "gynyuukai": {
   "q": "membership application form",
-  "w": "入会"
+  "w": "入会",
+  "skip": true
  },
  "gytaikai": {
   "q": "gym reception desk",
-  "w": "退会"
+  "w": "退会",
+  "skip": true
  },
  "gygekkaihi": {
   "q": "fitness club price list Japan",
-  "w": "月会費"
+  "w": "月会費",
+  "skip": true
  },
  "gypaasonaru": {
   "q": "personal trainer gym training",
-  "w": "パーソナルトレーナー"
+  "w": "パーソナルトレーナー",
+  "skip": true
  },
  "gypurotein": {
   "q": "protein powder shaker",
@@ -3241,7 +3287,8 @@
  },
  "spekiden": {
   "q": "ekiden relay race tasuki",
-  "w": "駅伝"
+  "w": "駅伝",
+  "skip": true
  },
  "spmarason": {
   "q": "marathon runners Tokyo",
@@ -3249,51 +3296,63 @@
  },
  "spriree": {
   "q": "relay race baton pass",
-  "w": "リレー"
+  "w": "リレー",
+  "skip": true
  },
  "spshiai": {
   "q": "sports match Japan stadium",
-  "w": "試合"
+  "w": "試合",
+  "skip": true
  },
  "spenchousen": {
   "q": "baseball scoreboard extra innings",
-  "w": "延長戦"
+  "w": "延長戦",
+  "skip": true
  },
  "sphikiwake": {
   "q": "soccer scoreboard draw",
-  "w": "引き分け"
+  "w": "引き分け",
+  "skip": true
  },
  "spgyakuten": {
   "q": "baseball home run celebration",
-  "w": "逆転"
+  "w": "逆転",
+  "skip": true
  },
  "spshinpan": {
   "q": "referee whistle soccer",
-  "w": "審判"
+  "w": "審判",
+  "skip": true
  },
  "spouen": {
   "q": "ouendan cheering Japan baseball",
-  "w": "応援"
+  "w": "応援",
+  "skip": true
  },
  "spyuushou": {
   "q": "championship trophy ceremony Japan",
-  "w": "優勝"
+  "w": "優勝",
+  "skip": true
  },
  "spyosen": {
   "q": "track athletics heat start",
-  "w": "予選"
+  "w": "予選",
+  "skip": true
  },
  "spkesshou": {
   "q": "final match stadium crowd",
-  "w": "決勝"
+  "w": "決勝",
+  "skip": true
  },
  "spsenshu": {
   "q": "athlete Japan national team",
-  "w": "選手"
+  "w": "選手",
+  "skip": true
  },
  "spkantoku": {
   "q": "baseball manager dugout Japan",
-  "w": "監督"
+  "w": "監督",
+  "skip": true
  },
  "spkoushien": {
   "q": "Koshien Stadium high school baseball",
@@ -3301,7 +3360,8 @@
  },
  "sphalftime": {
   "q": "halftime soccer stadium Japan",
-  "w": "ハーフタイム"
+  "w": "ハーフタイム",
+  "skip": true
  },
  "ourunshuu": {
   "q": "running shoes",
@@ -3309,11 +3369,13 @@
  },
  "oujogingu": {
   "q": "jogging Imperial Palace Tokyo runners",
-  "w": "ジョギング"
+  "w": "ジョギング",
+  "skip": true
  },
  "oujunbiundou": {
   "q": "warm-up stretching exercise group",
-  "w": "準備運動"
+  "w": "準備運動",
+  "skip": true
  },
  "outozangutsu": {
   "q": "hiking boots mountain",
@@ -3345,7 +3407,8 @@
  },
  "oukoudoushoku": {
   "q": "trail mix hiking snack",
-  "w": "行動食"
+  "w": "行動食",
+  "skip": true
  },
  "outozanguchi": {
   "q": "登山口 trailhead Japan sign",
@@ -3361,7 +3424,8 @@
  },
  "ougezan": {
   "q": "hikers descending mountain trail Japan",
-  "w": "下山"
+  "w": "下山",
+  "skip": true
  },
  "oukyanpujou": {
   "q": "campsite Japan tents lake",
@@ -3393,91 +3457,113 @@
  },
  "snkidoku": {
   "q": "LINE app chat screen smartphone",
-  "w": "既読"
+  "w": "既読",
+  "skip": true
  },
  "snkidokusuruu": {
   "q": "smartphone messaging chat",
-  "w": "既読スルー"
+  "w": "既読スルー",
+  "skip": true
  },
  "snmidoku": {
   "q": "smartphone notification badge unread",
-  "w": "未読"
+  "w": "未読",
+  "skip": true
  },
  "snsutanpu": {
   "q": "LINE stickers characters",
-  "w": "スタンプ"
+  "w": "スタンプ",
+  "skip": true
  },
  "snemoji": {
   "q": "emoji smartphone keyboard",
-  "w": "絵文字"
+  "w": "絵文字",
+  "skip": true
  },
  "snguruupu": {
   "q": "group chat smartphone messaging",
-  "w": "グループ"
+  "w": "グループ",
+  "skip": true
  },
  "sntomodachitsuika": {
   "q": "QR code smartphone scan",
-  "w": "友だち追加"
+  "w": "友だち追加",
+  "skip": true
  },
  "sntsuuchi": {
   "q": "smartphone notifications lock screen",
-  "w": "通知"
+  "w": "通知",
+  "skip": true
  },
  "sndm": {
   "q": "direct message smartphone social media",
-  "w": "DM"
+  "w": "DM",
+  "skip": true
  },
  "snakaunto": {
   "q": "social media account login screen",
-  "w": "アカウント"
+  "w": "アカウント",
+  "skip": true
  },
  "snaikon": {
   "q": "profile picture icon social media",
-  "w": "アイコン"
+  "w": "アイコン",
+  "skip": true
  },
  "sntoukou": {
   "q": "social media post smartphone photo",
-  "w": "投稿"
+  "w": "投稿",
+  "skip": true
  },
  "sniine": {
   "q": "like button thumbs up social media",
-  "w": "いいね"
+  "w": "いいね",
+  "skip": true
  },
  "snforoo": {
   "q": "follow button social media profile",
-  "w": "フォロー"
+  "w": "フォロー",
+  "skip": true
  },
  "snriposuto": {
   "q": "repost share button social media",
-  "w": "リポスト"
+  "w": "リポスト",
+  "skip": true
  },
  "snhasshutagu": {
   "q": "hashtag symbol sign",
-  "w": "ハッシュタグ"
+  "w": "ハッシュタグ",
+  "skip": true
  },
  "snsukusho": {
   "q": "smartphone screenshot screen",
-  "w": "スクショ"
+  "w": "スクショ",
+  "skip": true
  },
  "snburokku": {
   "q": "block user smartphone social media",
-  "w": "ブロック"
+  "w": "ブロック",
+  "skip": true
  },
  "snmyuuto": {
   "q": "mute icon speaker off",
-  "w": "ミュート"
+  "w": "ミュート",
+  "skip": true
  },
  "snbazuru": {
   "q": "viral social media smartphone crowd",
-  "w": "バズる"
+  "w": "バズる",
+  "skip": true
  },
  "snenjou": {
   "q": "angry comments social media smartphone",
-  "w": "炎上"
+  "w": "炎上",
+  "skip": true
  },
  "snkagiaka": {
   "q": "padlock icon private account",
-  "w": "鍵垢"
+  "w": "鍵垢",
+  "skip": true
  },
  "nokanpai": {
   "q": "kanpai toast beer glasses Japan",
@@ -3493,59 +3579,73 @@
  },
  "nokanji": {
   "q": "Japanese office party organizer",
-  "w": "幹事"
+  "w": "幹事",
+  "skip": true
  },
  "nokaihi": {
   "q": "Japanese yen banknotes envelope",
-  "w": "会費"
+  "w": "会費",
+  "skip": true
  },
  "nonijikai": {
   "q": "karaoke room Japan",
-  "w": "二次会"
+  "w": "二次会",
+  "skip": true
  },
  "norasutoooda": {
   "q": "izakaya waiter taking order",
-  "w": "ラストオーダー"
+  "w": "ラストオーダー",
+  "skip": true
  },
  "noohiraki": {
   "q": "Japanese party ending group",
-  "w": "お開き"
+  "w": "お開き",
+  "skip": true
  },
  "nokangeikai": {
   "q": "welcome party Japan office",
-  "w": "歓迎会"
+  "w": "歓迎会",
+  "skip": true
  },
  "nosoubetsukai": {
   "q": "farewell party bouquet Japan",
-  "w": "送別会"
+  "w": "送別会",
+  "skip": true
  },
  "nobounenkai": {
   "q": "bonenkai year-end party Japan",
-  "w": "忘年会"
+  "w": "忘年会",
+  "skip": true
  },
  "noshinnenkai": {
   "q": "shinnenkai New Year party Japan",
-  "w": "新年会"
+  "w": "新年会",
+  "skip": true
  },
  "nouchiage": {
   "q": "uchiage party celebration Japan",
-  "w": "打ち上げ"
+  "w": "打ち上げ",
+  "skip": true
  },
  "nojoshikai": {
   "q": "women friends dining restaurant Japan",
-  "w": "女子会"
+  "w": "女子会",
+  "skip": true
  },
  "notakunomi": {
   "q": "canned beer snacks table home Japan",
-  "w": "宅飲み"
+  "w": "宅飲み",
+  "skip": true
  },
  "noogori": {
   "q": "paying bill restaurant Japan",
-  "w": "おごり"
+  "w": "おごり",
+  "skip": true
  },
  "nooshaku": {
   "q": "pouring sake tokkuri",
-  "w": "お酌"
+  "w": "お酌",
+  "skip": true
  },
  "nootsumami": {
   "q": "otsumami edamame beer",
@@ -3553,7 +3653,8 @@
  },
  "noshime": {
   "q": "ramen bowl night Japan",
-  "w": "シメ"
+  "w": "シメ",
+  "skip": true
  },
  "nohaibooru": {
   "q": "highball whisky soda glass Japan",
@@ -3565,94 +3666,117 @@
  },
  "nofutsukayoi": {
   "q": "ukon no chikara turmeric drink",
-  "w": "二日酔い"
+  "w": "二日酔い",
+  "skip": true
  },
  "tsosananajimi": {
   "q": "children playing together Japan",
-  "w": "幼なじみ"
+  "w": "幼なじみ",
+  "skip": true
  },
  "tsshinyuu": {
   "q": "two friends talking Japan",
-  "w": "親友"
+  "w": "親友",
+  "skip": true
  },
  "tssenpai": {
   "q": "Japanese students club activity",
-  "w": "先輩"
+  "w": "先輩",
+  "skip": true
  },
  "tskouhai": {
   "q": "Japanese office workers colleagues",
-  "w": "後輩"
+  "w": "後輩",
+  "skip": true
  },
  "tsdouki": {
   "q": "new employees ceremony Japan",
-  "w": "同期"
+  "w": "同期",
+  "skip": true
  },
  "tsshiriai": {
   "q": "people greeting bowing Japan",
-  "w": "知り合い"
+  "w": "知り合い",
+  "skip": true
  },
  "tsmamatomo": {
   "q": "mothers children park Japan",
-  "w": "ママ友"
+  "w": "ママ友",
+  "skip": true
  },
  "tsgoukon": {
   "q": "young people dinner party restaurant Japan",
-  "w": "合コン"
+  "w": "合コン",
+  "skip": true
  },
  "tsmatchingu": {
   "q": "smartphone app hand",
-  "w": "マッチングアプリ"
+  "w": "マッチングアプリ",
+  "skip": true
  },
  "tshitomebore": {
   "q": "heart shape red",
-  "w": "一目惚れ"
+  "w": "一目惚れ",
+  "skip": true
  },
  "tskataomoi": {
   "q": "girl looking out window",
-  "w": "片思い"
+  "w": "片思い",
+  "skip": true
  },
  "tsryouomoi": {
   "q": "two hearts",
-  "w": "両思い"
+  "w": "両思い",
+  "skip": true
  },
  "tskokuhaku": {
   "q": "love letter envelope",
-  "w": "告白"
+  "w": "告白",
+  "skip": true
  },
  "tskareshi": {
   "q": "young couple walking Japan",
-  "w": "彼氏"
+  "w": "彼氏",
+  "skip": true
  },
  "tskanojo": {
   "q": "couple holding hands",
-  "w": "彼女"
+  "w": "彼女",
+  "skip": true
  },
  "tshatsudeeto": {
   "q": "aquarium tank visitors Japan",
-  "w": "初デート"
+  "w": "初デート",
+  "skip": true
  },
  "tskinenbi": {
   "q": "anniversary cake candles",
-  "w": "記念日"
+  "w": "記念日",
+  "skip": true
  },
  "tsenkyori": {
   "q": "Shinkansen platform farewell",
-  "w": "遠距離恋愛"
+  "w": "遠距離恋愛",
+  "skip": true
  },
  "tsnakanaori": {
   "q": "handshake friends",
-  "w": "仲直り"
+  "w": "仲直り",
+  "skip": true
  },
  "tsshitsuren": {
   "q": "broken heart",
-  "w": "失恋"
+  "w": "失恋",
+  "skip": true
  },
  "tsmotokare": {
   "q": "man walking away street",
-  "w": "元カレ"
+  "w": "元カレ",
+  "skip": true
  },
  "tsmotokano": {
   "q": "woman walking away street",
-  "w": "元カノ"
+  "w": "元カノ",
+  "skip": true
  }
 }
