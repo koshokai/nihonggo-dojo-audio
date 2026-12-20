@@ -4500,25 +4500,17 @@
  },
  "shmakura": {
   "key": "pillow bed",
-  "file": "File:Miranda en la Carraca by Arturo Michelena.jpg",
-  "by": "Arturo Michelena",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Miranda_en_la_Carraca_by_Arturo_Michelena.jpg",
+  "file": "File:44 Made bed with richly decorated pillows and ornate bedspread.jpg",
+  "by": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:44_Made_bed_with_richly_decorated_pillows_and_ornate_bedspread.jpg",
   "alt": [
-   "File:HK SW Hollywood Road Police HQ Art Demo 12-2009 bed and pillows in white.JPG",
-   "File:Elektriker bei der Arbeit 0809.jpg",
-   "File:Mrs Mary Venetia James, née Cavendish-Bentinck, by Samuel Luke Fildes.jpg",
-   "File:NDL1312957 勘略夢の枕.jpg",
-   "File:ネゴザ ゴロネ枕 籐枕 イ草枕 (4870717453).jpg"
+   "File:Pillow made of paper, plaster and wire.jpg",
+   "File:Door open; empty bed with pillow and side pillow 03.jpg",
+   "File:Bed & pillows made with orchid cutting.jpg",
+   "File:Door open; empty bed with pillow and side pillow 01.jpg",
+   "File:Door open; empty bed with pillow and side pillow 02.jpg"
   ]
- },
- "shmakuracover": {
-  "key": "pillowcase",
-  "file": "File:Dakimakura, 2view s-2424069217.webp",
-  "by": "冷床系",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Dakimakura,_2view_s-2424069217.webp",
-  "alt": []
  },
  "shdenkimoufu": {
   "key": "electric blanket",
@@ -4560,20 +4552,6 @@
    "File:NDL1307181 はいゆうすゐこでん 小李広の栄 坂東彦三郎.jpg",
    "File:NDL1307182 はいゆうすゐこでん 豹子頭の林 沢村訥升.jpg",
    "File:NDL1307186 はいゆうすゐこでん 花和尚の達 市川左団次.jpg"
-  ]
- },
- "shdakimakura": {
-  "key": "body pillow dakimakura",
-  "file": "File:Mirai daki in car.jpg",
-  "by": "Danny Choo",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Mirai_daki_in_car.jpg",
-  "alt": [
-   "File:Dakimakura 20141210 20.08.51 (15433129404).jpg",
-   "File:Dakimakura.png",
-   "File:Cosplayer of Umaru Doma, Himouto! Umaru-chan at FF26 20150829e.jpg",
-   "File:Cosplayer of Umaru Doma, Himouto! Umaru-chan at PF23 20151025.jpg",
-   "File:Dakimakura 02.png"
   ]
  },
  "shkansouki": {
@@ -4623,27 +4601,30 @@
  },
  "shshuunoubox": {
   "key": "storage box plastic container",
-  "file": "File:Pic intro01.png",
-  "by": "Renbo.tran",
+  "file": "File:Orange plastic storage container on top of a stack.jpg",
+  "by": "Ser Amantio di Nicolao",
   "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Pic_intro01.png",
+  "url": "https://commons.wikimedia.org/wiki/File:Orange_plastic_storage_container_on_top_of_a_stack.jpg",
   "alt": [
-   "File:TX-2000 seat.JPG",
-   "File:Trunk Room - Kanazawa.jpg"
+   "File:1960s Norwegian Panco Plast Fredrikstad plastic kitchen storage container number 192 for dry goods view 1.jpg",
+   "File:1960s Norwegian Panco Plast Fredrikstad plastic kitchen storage container number 192 for dry goods view 3.jpg",
+   "File:1960s Norwegian Panco Plast Fredrikstad plastic kitchen storage container number 192 for dry goods view 2.jpg",
+   "File:Gratnells Extra Deep Storage Tray.jpg",
+   "File:Gratnells School Storage Jumbo Tray in Purple.jpg"
   ]
  },
  "shshoesrack": {
   "key": "shoe rack",
-  "file": "File:Shoes in a spanish shoe store.jpg",
-  "by": "Tomascastelazo",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Shoes_in_a_spanish_shoe_store.jpg",
+  "file": "File:Rental Shoe rack (6793993769).jpg",
+  "by": "Matthew Hurst from Brooklyn, NY, USA",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Rental_Shoe_rack_(6793993769).jpg",
   "alt": [
    "File:Tobang with shoe rack.jpg",
-   "File:Rental Shoe rack (6793993769).jpg",
    "File:Shoe rack outside temple (2985780638).jpg",
    "File:Rack - Shoe (PSF).png",
-   "File:Shoe Rack - Taj Mahal Complex - Agra 2014-05-14 3939.JPG"
+   "File:Shoe Rack - Taj Mahal Complex - Agra 2014-05-14 3939.JPG",
+   "File:Shoe racks 2 2019-05-16.jpg"
   ]
  },
  "shcloset": {
@@ -4662,16 +4643,16 @@
  },
  "shhikidashi": {
   "key": "drawer desk open",
-  "file": "File:Desk drawer in the dereliction - geograph.org.uk - 6106666.jpg",
-  "by": "James T M Towill",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Desk_drawer_in_the_dereliction_-_geograph.org.uk_-_6106666.jpg",
+  "file": "File:Greene and Greene - desk - drawers detail - HTN.jpg",
+  "by": "Eric Polk",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Greene_and_Greene_-_desk_-_drawers_detail_-_HTN.jpg",
   "alt": [
-   "File:Greene and Greene - desk - drawers detail - HTN.jpg",
    "File:EFTA00001348 - Wooden desk with a computer phone keyboard mat and open drawer containing CDs and papers set in a richly decorated room.jpg",
    "File:EFTA00002900-Pool-House - Black desk drawer open revealing a white keyboard two mice a remote and a power strip with cables.jpg",
    "File:EFTA00002901-Pool-House - Black office desk with an open drawer revealing its empty interior sits on a light wood floor beside a rolling chair and a white cloth.jpg",
-   "File:Desk (bonheur du jour) MET DP104631.jpg"
+   "File:Desk (bonheur du jour) MET DP104631.jpg",
+   "File:Desk (bonheur du jour) MET DP106779.jpg"
   ]
  },
  "shhangerrack": {
@@ -4712,12 +4693,11 @@
  },
  "shpinchhanger": {
   "key": "ピンチハンガー 洗濯",
-  "file": "File:ピンチとバネと本体をゴムハンマーを使ってプラスティックハンガーを組み立て、後に箱詰めする作業.jpg",
-  "by": "Atsushi Boulder",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%94%E3%83%B3%E3%83%81%E3%81%A8%E3%83%90%E3%83%8D%E3%81%A8%E6%9C%AC%E4%BD%93%E3%82%92%E3%82%B4%E3%83%A0%E3%83%8F%E3%83%B3%E3%83%9E%E3%83%BC%E3%82%92%E4%BD%BF%E3%81%A3%E3%81%A6%E3%83%97%E3%83%A9%E3%82%B9%E3%83%86%E3%82%A3%E3%83%83%E3%82%AF%E3%83%8F%E3%83%B3%E3%82%AC%E3%83%BC%E3%82%92%E7%B5%84%E3%81%BF%E7%AB%8B%E3%81%A6%E3%80%81%E5%BE%8C%E3%81%AB%E7%AE%B1%E8%A9%B0%E3%82%81%E3%81%99%E3%82%8B%E4%BD%9C%E6%A5%AD.jpg",
+  "file": "File:Pinch hanger hanging on the laundry balcony, Japan - Dec 26, 2010.jpg",
+  "by": "Atsushi Tadokoro",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pinch_hanger_hanging_on_the_laundry_balcony,_Japan_-_Dec_26,_2010.jpg",
   "alt": [
-   "File:Pinch hanger hanging on the laundry balcony, Japan - Dec 26, 2010.jpg",
    "File:New! Corner hanger (14879609784).jpg",
    "File:Marunishiring - Nishida.jpg"
   ]
@@ -4746,15 +4726,15 @@
  },
  "nisuponji": {
   "key": "kitchen sponge",
-  "file": "File:Sèvres - Grand atelier - calibrage 105.jpg",
-  "by": "Coyau",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:S%C3%A8vres_-_Grand_atelier_-_calibrage_105.jpg",
+  "file": "File:事務用のスポンジ.jpg",
+  "by": "Ahgwp7m",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E4%BA%8B%E5%8B%99%E7%94%A8%E3%81%AE%E3%82%B9%E3%83%9D%E3%83%B3%E3%82%B8.jpg",
   "alt": [
    "File:Sponge Macro.jpg",
-   "File:20100404 205709 BacteriaFromKitchenSponge.jpg",
-   "File:事務用のスポンジ.jpg",
-   "File:200916-N-XI307-1096 - Shoot For Release.jpg",
+   "File:Bob esponga en la Fiesta patronal Acatlán 2023.jpg",
+   "File:海绵宝宝；二次创作.jpg",
+   "File:Bob l'éponge 000087825786M.jpg",
    "File:Sèvres - Grand atelier - calibrage 115.jpg"
   ]
  },
@@ -4802,13 +4782,16 @@
  },
  "nihandsoap": {
   "key": "hand soap dispenser",
-  "file": "File:Takanawa-Gateway-City---2025-06-18 117.jpg",
-  "by": "RuinDig/Yuki Uchida",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Takanawa-Gateway-City---2025-06-18_117.jpg",
+  "file": "File:Use of a touchless hand washing tap and solid bar soap dispenser.jpg",
+  "by": "Wabyona Bingi",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Use_of_a_touchless_hand_washing_tap_and_solid_bar_soap_dispenser.jpg",
   "alt": [
-   "File:Takanawa-Gateway-City---2025-06-18 118.jpg",
-   "File:Takanawa-Gateway-City---2025-06-18 119.jpg"
+   "File:A touchless handwashing tap and solid bar soap dispenser kit.jpg",
+   "File:A touchless solid bar soap dispenser.jpg",
+   "File:Wall-mounted manual liquid soap dispenser with chrome finish.jpg",
+   "File:Hygenex brand soap dispenser.jpg",
+   "File:A touchless hand washing tap.jpg"
   ]
  },
  "nisenganryou": {
@@ -4824,16 +4807,16 @@
  },
  "nikamisori": {
   "key": "safety razor",
-  "file": "File:Beyrouth - barbelés.jpg",
-  "by": "Eusebius",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Beyrouth_-_barbel%C3%A9s.jpg",
+  "file": "File:Parker-76R Safety Razor.jpg",
+  "by": "Simon A. Eugster",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Parker-76R_Safety_Razor.jpg",
   "alt": [
-   "File:Natodraht 1 (fcm).jpg",
-   "File:Musée d'histoire de Nantes - 465 - Rasoir de marin.jpg",
-   "File:Dülmen, Kirchspiel, ehem. Sondermunitionslager Visbeck, Zaun und Beleuchtung -- 2024 -- 6346-52.jpg",
-   "File:BarbedTape1.JPG",
-   "File:RazorWire1.JPG"
+   "File:Chrome-Safety-Razor.jpg",
+   "File:Knockout Safety Razor - 1.jpg",
+   "File:Vintage Gillette Ball End Tech Safety Razor, 3 Pieces, Date Code B-2 (1956) (19527840402).jpg",
+   "File:Vintage Miniature Travalong Mens Travel Safety Razor By The Pak Company Of Cleveland Ohio, Advertised As The World's Most Compact Safety Razor, Circa 1945 (26809420248).jpg",
+   "File:Vintage Valet Auto Strop Safety Razor, A Rather Complicated Safety Razor (23403940856).jpg"
   ]
  },
  "niseiriyouhin": {
@@ -4868,16 +4851,16 @@
  },
  "somoppu": {
   "key": "mop cleaning floor",
-  "file": "File:Reingjøringsutstyr Vasketralle koster mopper rengjøringsmiddel Skurekrem Bonemaskin Tralle Feiebrett Bøttekott på barneskole i Voss Floor cleaning equipment primary School Vestland Norway 2019-11-140056.jpg",
-  "by": "Wolfmann",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Reingj%C3%B8ringsutstyr_Vasketralle_koster_mopper_rengj%C3%B8ringsmiddel_Skurekrem_Bonemaskin_Tralle_Feiebrett_B%C3%B8ttekott_p%C3%A5_barneskole_i_Voss_Floor_cleaning_equipment_primary_School_Vestland_Norway_2019-11-140056.jpg",
+  "file": "File:Mops cleaning equpement.jpg",
+  "by": "Shannon Clark from San Francisco, USA",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mops_cleaning_equpement.jpg",
   "alt": [
-   "File:Cleaning supplies section in japanese hardware store.jpg",
-   "File:Mohkam Mopping.jpg",
-   "File:Grace Shrock-Hurst mops floor Our Community Place in Harrisonburg VA May 2008.jpg",
-   "File:Two men washing the floor.jpg",
-   "File:Woman cleaning bay 28 at the Nils Ericson bus terminal, Gothenburg.jpg"
+   "File:After Wikimania 2018, Cape Town (P1060093).jpg",
+   "File:The Tools.jpg",
+   "File:Mop and bucket, 7-Eleven.jpg",
+   "File:T W stewart 1893mop.jpg",
+   "File:Uncommon Ground - Saugatuck MI - Flickr - ^Ann Gordon.jpg"
   ]
  },
  "sochiritori": {
@@ -4896,16 +4879,16 @@
  },
  "sobaketsu": {
   "key": "bucket water cleaning",
-  "file": "File:Man posting an advertisement for La publicité en France par Emile Mermet.jpg",
-  "by": "Unknown authorUnknown author",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Man_posting_an_advertisement_for_La_publicit%C3%A9_en_France_par_Emile_Mermet.jpg",
+  "file": "File:Dirty water from cleaning poured into the bucket.jpg",
+  "by": "Fumikas Sagisavas",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dirty_water_from_cleaning_poured_into_the_bucket.jpg",
   "alt": [
-   "File:Bergelut dengan asap nan beracun.jpg",
-   "File:Études prises dans le bas peuple ou les Cris de Paris - L’Afficheur.jpg",
-   "File:Cankar Smrekar.jpg",
-   "File:Baketsusa.jpg",
-   "File:Half sunk bucket.jpg"
+   "File:Esther Michael from Songambele Village in Katavi, cleaning her buckets and fetching water at the community water point establesde through the SRWSS program h.jpg",
+   "File:Esther Michael from Songambele Village in Katavi, cleaning her buckets and fetching water at the community water point establesde through the SRWSS program h.jpg (1).jpg",
+   "File:The water seems to be clean..jpg",
+   "File:Phacombe JCED access to water to cyclone survivors.webp",
+   "File:Clean water in the village of Banraeaba, in Tarawa, Kiribati 2007. Photo- Lorrie Graham (10686789673).jpg"
   ]
  },
  "sosentakuki": {
@@ -5175,16 +5158,16 @@
  },
  "pctappu": {
   "key": "power strip Japan outlet",
-  "file": "File:Old charging style.jpg",
-  "by": "Jiaying Shi",
+  "file": "File:Pikendusjuhe.jpg",
+  "by": "Wikirobert007",
   "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Old_charging_style.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Pikendusjuhe.jpg",
   "alt": [
-   "File:Pikendusjuhe.jpg",
+   "File:Power plugs with a socket splitter at the Wikimedia Hackathon 2018.jpg",
    "File:Merzbow's stuff - Sansui, Unagidani, Osaka, 2007-10-08.jpg",
    "File:Skrivemaraton, Forbindelser, nature norte.jpg",
-   "File:Dornbirn-MC 4 double connectors-01ASD.jpg",
-   "File:Power plugs with a socket splitter at the Wikimedia Hackathon 2018.jpg"
+   "File:Mehrfachsteckdose, Nairobi Kenia.jpg",
+   "File:CEG SEGBEYA - Salle informatique - 4.jpg"
   ]
  },
  "pcsdcard": {
@@ -5281,56 +5264,6 @@
    "File:Samsung Galaxy S21 Front.jpg"
   ]
  },
- "suchakushin": {
-  "key": "incoming call smartphone screen",
-  "file": "File:Telefone in Schmiedeberg 1923.jpg",
-  "by": "Unknown authorUnknown author",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Telefone_in_Schmiedeberg_1923.jpg",
-  "alt": [
-   "File:着信メモリー「迷惑設定しますか？」 (51790607855).jpg",
-   "File:TouchWiz 2012 phone call.png",
-   "File:Khovrino District, Moscow, Russia - panoramio (2).jpg",
-   "File:Alvilda Andersen gør sig klar til overenskomstforhandlinger i april 1925.png",
-   "File:CEI2016 - Comissão Especial do Impeachment 2016 (28761803345).jpg"
-  ]
- },
- "sudenpa": {
-  "key": "mobile phone signal bars",
-  "file": "File:Man hole worker and flag signal man - Tokyo Japan - Nov 2014.jpg",
-  "by": "nesnad",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Man_hole_worker_and_flag_signal_man_-_Tokyo_Japan_-_Nov_2014.jpg",
-  "alt": []
- },
- "sukengai": {
-  "key": "no service smartphone",
-  "file": "File:Geofront Temple^ 首都圏外郭放水路 - panoramio.jpg",
-  "by": "AMANO Jun-ichi",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Geofront_Temple%5E_%E9%A6%96%E9%83%BD%E5%9C%8F%E5%A4%96%E9%83%AD%E6%94%BE%E6%B0%B4%E8%B7%AF_-_panoramio.jpg",
-  "alt": [
-   "File:首都圏外郭放水路(調圧水槽と立坑).jpg",
-   "File:標準カッター・新品(首都圏外郭放水路・龍Q館展示).jpg",
-   "File:BLACKOUT (Heidi POP Today series) by Honys Torres, 2026.jpg",
-   "File:最外周カッター・使用済み(首都圏外郭放水路・龍Q館展示).jpg",
-   "File:G-Cans (3745969987).jpg"
-  ]
- },
- "suryoukinpuran": {
-  "key": "mobile phone shop Japan",
-  "file": "File:Au Mobile Shop Shinjuku, Tokyo.jpg",
-  "by": "Marus",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Au_Mobile_Shop_Shinjuku,_Tokyo.jpg",
-  "alt": [
-   "File:Vodafone Mobile SHOP ikebukuro japan.jpg",
-   "File:Mobile phone charger in 2008 Japan.jpg",
-   "File:Phone shop in Ikebukuro.jpg",
-   "File:Japanese shopping cart with phone holder.jpg",
-   "File:Rakuten Mobile Kyobashi store at night.jpg"
-  ]
- },
  "sushimukaado": {
   "key": "SIM card",
   "file": "File:Formats de cartes SIM.jpg",
@@ -5343,139 +5276,6 @@
    "File:Telecom Namibia - SIM Card Package - 4G.jpg",
    "File:COSCOMsimcardandlist.jpg",
    "File:Chippie nano SIM card, Winschoten (2023) 02.jpg"
-  ]
- },
- "sukyuuaarukoodo": {
-  "key": "QR code",
-  "file": "File:Qr Code Free.png",
-  "by": "Superplural",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Qr_Code_Free.png",
-  "alt": [
-   "File:QR Code pointé.jpg",
-   "File:QR Code Linking to QR Code Apps.png",
-   "File:QR code symbols-Version 2.png",
-   "File:QR code symbols-Version 1.png",
-   "File:QR code symbols-Version 3.png"
-  ]
- },
- "pcsaikidou": {
-  "key": "computer restart screen",
-  "file": "File:Crashed computer.jpg",
-  "by": "Reuben Strayer from montreal, canada",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Crashed_computer.jpg",
-  "alt": [
-   "File:ThinkPad T430 1vyrain BIOS - Config Menu - Network (network lan usb keyboard input display power).webp",
-   "File:ThinkPad T430 1vyrain BIOS - Main - System Information - UEFI BIOS Version G1ETC2WW 2.82 i7-3940XM 16GB (cpu memory ram network lan security boot).webp",
-   "File:ThinkPad T430 1vyrain BIOS - Advanced Menu - ACPI Configuration (acpi power cpu memory ram chipset northbridge).webp",
-   "File:ThinkPad T430 1vyrain BIOS - Advanced Menu - Intel Smart Connect Technology (chipset northbridge southbridge memory ram sata storage).webp",
-   "File:ThinkPad T430 1vyrain BIOS - Security Menu - Password (security virtualization cpu computrace boot startup memory).webp"
-  ]
- },
- "pcforuda": {
-  "key": "folder icon computer",
-  "file": "File:System folder icon bkgd=7B7C7D.png",
-  "by": "Apple Inc.",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:System_folder_icon_bkgd%3D7B7C7D.png",
-  "alt": [
-   "File:Library folder icon bkgd=7B7C7D.png",
-   "File:Apps folder icon bkgd=7B7C7D.png",
-   "File:GEOS-Symbol SYSTEM.png"
-  ]
- },
- "pcdaunroodo": {
-  "key": "download icon",
-  "file": "File:CSV download button.png",
-  "by": "34thgovt",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:CSV_download_button.png",
-  "alt": [
-   "File:Alcea rosea 2022 G1.jpg"
-  ]
- },
- "pckoushin": {
-  "key": "software update screen",
-  "file": "File:Mollweide Paleographic Map of Earth, 21 Ka (Late Pleistocene Age).png",
-  "by": "Scotese, Christopher R.; Wright, Nicky M.",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Mollweide_Paleographic_Map_of_Earth,_21_Ka_(Late_Pleistocene_Age).png",
-  "alt": [
-   "File:Upper jaw of cave bear.jpg",
-   "File:EarlyPleistoceneAnimals.png",
-   "File:Tusk of Pleistocene.jpg",
-   "File:Dryas Stadials.png",
-   "File:River Irwell, Lowry Hotel and Trinity Footbridge - geograph.org.uk - 2372941.jpg"
-  ]
- },
- "pcpasuwaado": {
-  "key": "password input field",
-  "file": "File:Bling input.jpg",
-  "by": "Exey Panteleev",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Bling_input.jpg",
-  "alt": [
-   "File:Bling-bling - Input.jpg",
-   "File:Loginedit h 1.png",
-   "File:Loginedit h 2.png",
-   "File:Loginedit h 3.png"
-  ]
- },
- "pcnyuuryoku": {
-  "key": "typing on keyboard",
-  "file": "File:Backlit keyboard.jpg",
-  "by": "Colin",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg",
-  "alt": [
-   "File:1786 Beyer Glasschord with key hammers striking glass bars.jpg",
-   "File:Children's learner typing on the laptop keyboard closeup.jpg",
-   "File:Typing On Apple Desktop Keyboard - 51328178723.jpg",
-   "File:Norwegian keyboard by Dell.jpg",
-   "File:Hands of a woman typing on the Macbook keyboard and write on note book.jpg"
-  ]
- },
- "pchankaku": {
-  "key": "Japanese keyboard hankaku zenkaku key",
-  "file": "File:Blue Marble Eastern Hemisphere.jpg",
-  "by": "NASA images by Reto Stöckli, based on data from NASA and NOAA",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Blue_Marble_Eastern_Hemisphere.jpg",
-  "alt": [
-   "File:Black Hole Outflows From Centaurus A.jpg",
-   "File:Soyuz TMA-16 approaching ISS.jpg",
-   "File:UCB Halfwidth and Fullwidth Forms.png",
-   "File:R-1830 engine on C-47 at factory 1942.jpg",
-   "File:Soyuz TMA-16 relocates from Zvezda Service Module to Poisk module.jpg"
-  ]
- },
- "pcinsatsu": {
-  "key": "office printer printing",
-  "file": "File:!Беларускі дом друку (2020 г.).jpg",
-  "by": "W",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:!%D0%91%D0%B5%D0%BB%D0%B0%D1%80%D1%83%D1%81%D0%BA%D1%96_%D0%B4%D0%BE%D0%BC_%D0%B4%D1%80%D1%83%D0%BA%D1%83_(2020_%D0%B3.).jpg",
-  "alt": [
-   "File:Ancienne imprimerie du journal Le Peuple - 05.jpg",
-   "File:Chodowiecki Basedow Tafel 21 c Z.jpg",
-   "File:The Burning of the USS Missouri in Gibraltar.jpg",
-   "File:Close up of Block Printing at Halasur village, Karnataka.jpg",
-   "File:ミネ五十子印刷 本社外観.jpg"
-  ]
- },
- "gyjimu": {
-  "key": "fitness gym interior Japan",
-  "file": "File:Simcity2000 advance cartridge by zeartul.jpg",
-  "by": "Wikimedia Commons",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Simcity2000_advance_cartridge_by_zeartul.jpg",
-  "alt": [
-   "File:Simcity2000logo.jpg",
-   "File:SimCity 2000 being played on an iMac G3.jpg",
-   "File:シムシティDS 選挙カー (407575902).jpg",
-   "File:スーパータイガージム大宮→シューティングジム大宮→PUREBREAD大宮.jpg",
-   "File:ジム前.jpg"
   ]
  },
  "gyranningumashin": {
@@ -5548,33 +5348,6 @@
    "File:US Navy 080619-N-3666S-011 Sailors compete in the pull-up phase of the Search and Rescue competition during Surface Line Week 2008.jpg"
   ]
  },
- "gykintore": {
-  "key": "weight training gym",
-  "file": "File:Chest Fly Machine 1.jpg",
-  "by": "SAgbley",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Chest_Fly_Machine_1.jpg",
-  "alt": [
-   "File:Attractive man lifting dumbbell weight for exercise in fitness gym.jpg",
-   "File:Dülmen, Spinnerei Bendix, Lagerhaus -- 2012 -- 3796.jpg",
-   "File:Gym instruments.jpg",
-   "File:Salle de musculation de l'École polytechnique.jpg",
-   "File:EFTA00000625 - Well-equipped home gym featuring exercise bikes elliptical machines and weight training equipment.jpg"
-  ]
- },
- "gykinnikutsuu": {
-  "key": "muscle soreness leg massage",
-  "file": "File:華の湯提灯P2171885.jpg",
-  "by": "南無観自在",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E8%8F%AF%E3%81%AE%E6%B9%AF%E6%8F%90%E7%81%AFP2171885.jpg",
-  "alt": [
-   "File:Myalgia of the biceps brachii.jpg",
-   "File:Symptoms-muscle-pain.jpg",
-   "File:Valverde skinned muscle man.jpg",
-   "File:華の湯ボーリング資料展示P2171905.jpg"
-  ]
- },
  "gysutoretchi": {
   "key": "stretching exercise mat",
   "file": "File:Person sits on a yoga mat in a room and looks at a laptop while stretching and preparing for a workout.jpg",
@@ -5591,16 +5364,16 @@
  },
  "gykouishitsu": {
   "key": "locker room changing room gym",
-  "file": "File:Miners change room, Rammelsberg, Lower Saxony, Germany, 2015-05-17.jpg",
-  "by": "Slaunger",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Miners_change_room,_Rammelsberg,_Lower_Saxony,_Germany,_2015-05-17.jpg",
+  "file": "File:The box room at the gym Repeat Fitness.jpg",
+  "by": "Jan Laugesen fotofyn",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:The_box_room_at_the_gym_Repeat_Fitness.jpg",
   "alt": [
-   "File:Fenerbahçe Stadium Locker Room 20200925.jpg",
-   "File:Changeroom symbol112 with context.jpg",
-   "File:Silesian Stadium, Chorzow (DBR45836).jpg",
-   "File:Boys Games Changing Room -2.jpg",
-   "File:Boys Games Changing Room -1.jpg"
+   "File:Seitenansicht Grundschule Krötenbruck Hof 20210508 DSC09060.jpg",
+   "File:Wall Logo.jpg",
+   "File:JROTC Command and Staff at Joplin High School as of 2019.jpg",
+   "File:Flickr - Hugo90 - 1949 Kaiser.jpg",
+   "File:Installation view of The Balancing Act at the Sasse Museum.jpg"
   ]
  },
  "gyrokkaa": {
@@ -5626,30 +5399,6 @@
   "alt": [
    "File:Indoor Sports - Trying to Get a Number 6 Shoe onto a Number 9 Foot.jpg",
    "File:Bouldering at Sportrock, Virginia - 01.jpg"
-  ]
- },
- "gytaikai": {
-  "key": "gym reception desk",
-  "file": "File:North Ormesby Community Hub - reception desk (27974727953).jpg",
-  "by": "Libraries Taskforce",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:North_Ormesby_Community_Hub_-_reception_desk_(27974727953).jpg",
-  "alt": [
-   "File:Reception Area, Atlantic Reach Holiday Park - geograph.org.uk - 970409.jpg"
-  ]
- },
- "gypaasonaru": {
-  "key": "personal trainer gym training",
-  "file": "File:Personal-Training-FIT-LIFE-Private-Gym-HCM.jpg",
-  "by": "Nguyennhukhoi",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Personal-Training-FIT-LIFE-Private-Gym-HCM.jpg",
-  "alt": [
-   "File:Two people in a gym using BOSU balls.jpg",
-   "File:Personal trainer monitoring a client's movement during a fitball exercise.JPG",
-   "File:Trener-personalny-jansloniewicz.jpg",
-   "File:Personal Training at a Gym - Cable Crossover.JPG",
-   "File:Marina-Backshot.jpg"
   ]
  },
  "gypurotein": {
@@ -5716,114 +5465,6 @@
    "File:Iran-Japan basketball game-9.jpg"
   ]
  },
- "spekiden": {
-  "key": "ekiden relay race tasuki",
-  "file": "File:箱根駅伝ミュージアム前.jpg",
-  "by": "Quercus acuta",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E7%AE%B1%E6%A0%B9%E9%A7%85%E4%BC%9D%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%82%A2%E3%83%A0%E5%89%8D.jpg",
-  "alt": [
-   "File:箱根駅伝ミュージアム 2015 (24190623542).jpg",
-   "File:箱根駅伝 交通規制 (23425639703).jpg",
-   "File:箱根駅伝鶴見中継所.jpg",
-   "File:箱根駅伝コースマップ.PNG",
-   "File:箱根駅伝戸塚中継所.jpg"
-  ]
- },
- "spriree": {
-  "key": "relay race baton pass",
-  "file": "File:88リレー.jpg",
-  "by": "osami",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:88%E3%83%AA%E3%83%AC%E3%83%BC.jpg",
-  "alt": [
-   "File:Moshe Ganbash - Shiviti - Google Art Project.jpg",
-   "File:2022-08-21 European Championships 2022 – Women's 4 x 100 Metres by Sandro Halank–042.jpg",
-   "File:たんごリレー@KTR8500.jpg",
-   "File:リレーはタイコーデバイス (112785819).jpg",
-   "File:親子リレー その2 (8084592231).jpg"
-  ]
- },
- "spshiai": {
-  "key": "sports match Japan stadium",
-  "file": "File:Yellow Card of Daigo Furukawa.jpg",
-  "by": "Mr.ちゅらさん",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Yellow_Card_of_Daigo_Furukawa.jpg",
-  "alt": [
-   "File:試合1.jpg",
-   "File:Association football referee staged 02.jpg",
-   "File:Association football referee staged 03.jpg",
-   "File:試合終了 (7747778700).jpg",
-   "File:試合中 (6317960991).jpg"
-  ]
- },
- "sphikiwake": {
-  "key": "soccer scoreboard draw",
-  "file": "File:KuPS vs JIPPO soccer draw.jpg",
-  "by": "Ras",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:KuPS_vs_JIPPO_soccer_draw.jpg",
-  "alt": []
- },
- "spgyakuten": {
-  "key": "baseball home run celebration",
-  "file": "File:大野奨太 逆転ツーラン.jpg",
-  "by": "kazuto tozuka",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E9%87%8E%E5%A5%A8%E5%A4%AA_%E9%80%86%E8%BB%A2%E3%83%84%E3%83%BC%E3%83%A9%E3%83%B3.jpg",
-  "alt": [
-   "File:Phoenix Wright in Phoenix Wright Ace Attorney.png",
-   "File:Milseburg-Brocken 2025.jpg",
-   "File:Alpenpanorama Inneringen.jpg",
-   "File:Ground inversion layer 冬の朝に見られる大気の接地逆転層 - panoramio.jpg",
-   "File:Blick von der Wasserkuppe nach Süden.jpg"
-  ]
- },
- "spshinpan": {
-  "key": "referee whistle soccer",
-  "file": "File:Bradford on Avon Rugby Football Ground - geograph.org.uk - 610504.jpg",
-  "by": "Maurice Pullin",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Bradford_on_Avon_Rugby_Football_Ground_-_geograph.org.uk_-_610504.jpg",
-  "alt": []
- },
- "spkesshou": {
-  "key": "final match stadium crowd",
-  "file": "File:決勝 (1).jpg",
-  "by": "ASEN1122",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E6%B1%BA%E5%8B%9D_(1).jpg",
-  "alt": [
-   "File:決勝後 (15506039147).jpg",
-   "File:女子単決勝（一般）.JPG",
-   "File:1924年秋の早明決勝戦前の練習風景（戸塚球場）.jpg",
-   "File:Grand Championship グランドチャンピオン 決勝戦 (48124937577).jpg",
-   "File:1929年秋季早慶決勝戦.png"
-  ]
- },
- "spsenshu": {
-  "key": "athlete Japan national team",
-  "file": "File:Warrior Games athletes honored at Navy-Air Force football game 141004-D-DB155-022.jpg",
-  "by": "EJ Hersom",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Warrior_Games_athletes_honored_at_Navy-Air_Force_football_game_141004-D-DB155-022.jpg",
-  "alt": [
-   "File:Sergey Lapushkin Stoneham 2012.jpg",
-   "File:Men triple jump French Athletics Championships 2013 t160700.jpg",
-   "File:USO-CAB - 20131130 - Lucas Amorosino 1.jpg",
-   "File:20180128 FIS NC Worldcup Seefeld Ilka Herola 850 2666.jpg",
-   "File:永江恭平選手.jpg"
-  ]
- },
- "spkantoku": {
-  "key": "baseball manager dugout Japan",
-  "file": "File:Kyocera Dome Osaka manager's seat in visitor's dugout.jpg",
-  "by": "Yasu (talk)",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Kyocera_Dome_Osaka_manager%27s_seat_in_visitor%27s_dugout.jpg",
-  "alt": []
- },
  "spkoushien": {
   "key": "Koshien Stadium high school baseball",
   "file": "File:2020 Koshien High School Baseball Exchange Game Opening Ceremony 1.jpg",
@@ -5868,16 +5509,16 @@
  },
  "ouheddoraito": {
   "key": "headlamp hiking night",
-  "file": "File:Dülmen, Kirchspiel, Börnste, BMW Mini -- 2019 -- 7207-13.jpg",
-  "by": "Dietmar Rabich",
+  "file": "File:BMW M4 (G83) 1X7A7098.jpg",
+  "by": "Alexander-93",
   "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_BMW_Mini_--_2019_--_7207-13.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:BMW_M4_(G83)_1X7A7098.jpg",
   "alt": [
-   "File:BMW M4 (G83) 1X7A7098.jpg",
-   "File:Dülmen, Frühlingsfest Sportwagenmanufaktur Wiesmann -- 2013 -- 0128.jpg",
-   "File:Techno-Classica 2018, Essen (IMG 9994).jpg",
    "File:Dülmen, -Oldtimertreffen- -- 2004 -- 5.jpg",
-   "File:Dülmen, Wiesmann Sports Cars, Wiesmann GT MF5 -- 2018 -- 9562.jpg"
+   "File:Dülmen, Frühlingsfest Sportwagenmanufaktur Wiesmann -- 2013 -- 0128.jpg",
+   "File:Dülmen, Wiesmann Sports Cars, Wiesmann GT MF5 -- 2018 -- 9562.jpg",
+   "File:Techno-Classica 2018, Essen (IMG 9994).jpg",
+   "File:Dülmen, -Oldtimertreffen- -- 2004 -- 8.jpg"
   ]
  },
  "oukumasuzu": {
@@ -5892,20 +5533,6 @@
    "File:Red and black bear bells.jpg",
    "File:Colorful Bear bells at home improvement store in Japan.jpg",
    "File:Cosplayer of Meiling Li standing at WS23 20140309a.jpg"
-  ]
- },
- "oukoudoushoku": {
-  "key": "trail mix hiking snack",
-  "file": "File:Tupinambá cannibals (de Bry, 1593).jpg",
-  "by": "Theodor de Bry",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Tupinamb%C3%A1_cannibals_(de_Bry,_1593).jpg",
-  "alt": [
-   "File:Juvenile African Bush Elephant Foraging Serengeti Nov26 A7CR 17024.jpg",
-   "File:Left Walking Juvenile African Bush Elephant Serengeti Nov26 A7CR 17038.jpg",
-   "File:Juvenile African Bush Elephant Foraging Serengeti Nov26 A7CR 17008.jpg",
-   "File:Burundi 2010.jpg",
-   "File:Juvenile African Bush Elephant Foraging Serengeti Nov26 A7CR 17026.jpg"
   ]
  },
  "ousanchou": {
@@ -5928,20 +5555,6 @@
    "File:Ryomatagoya.jpg",
    "File:View from Kitadake-sansou.jpg",
    "File:A sea of clouds from Kitadake-sansou 01.jpg"
-  ]
- },
- "ougezan": {
-  "key": "hikers descending mountain trail Japan",
-  "file": "File:下山郵便局（山梨県南巨摩郡身延町） - panoramio.jpg",
-  "by": "浅野ます道",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%8B%E5%B1%B1%E9%83%B5%E4%BE%BF%E5%B1%80%EF%BC%88%E5%B1%B1%E6%A2%A8%E7%9C%8C%E5%8D%97%E5%B7%A8%E6%91%A9%E9%83%A1%E8%BA%AB%E5%BB%B6%E7%94%BA%EF%BC%89_-_panoramio.jpg",
-  "alt": [
-   "File:下山 - panoramio.jpg",
-   "File:华山下山步道.jpg",
-   "File:下山的路 - panoramio.jpg",
-   "File:下山順一郎博士.jpg",
-   "File:〈下山的波希米亞人〉.jpg"
   ]
  },
  "outento": {
@@ -5983,178 +5596,6 @@
    "File:野菜炒め (2721723831).jpg"
   ]
  },
- "snemoji": {
-  "key": "emoji smartphone keyboard",
-  "file": "File:Baybayin Keyboad by Gboard Screenshot.png",
-  "by": "Cunalum",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Baybayin_Keyboad_by_Gboard_Screenshot.png",
-  "alt": [
-   "File:Gboard screenshot.jpg",
-   "File:Gboard-typo-fault.jpg",
-   "File:Gboard Bangla (Bangladesh) Layout.png",
-   "File:Simplified Chinese (Handwriting).jpg",
-   "File:Simplified Chinese (Pinyin).jpg"
-  ]
- },
- "sntomodachitsuika": {
-  "key": "QR code smartphone scan",
-  "file": "File:QR codes at Ding Darling Refuge.jpg",
-  "by": "U.S. Fish and Wildlife Service Headquarters",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:QR_codes_at_Ding_Darling_Refuge.jpg",
-  "alt": [
-   "File:\"13 QR CODE ITA LANG - Chianti DOGC wine bottle code scan smartphone - qr code steps.png",
-   "File:QR Code pointé.jpg",
-   "File:Scanning QR codes at Ding Darling Refuge.jpg",
-   "File:This is a Q R code now used in whole part of the world you can also scan in your smartphone's- 2014-03-29 19-31.png",
-   "File:QR Droid 2663.png"
-  ]
- },
- "sntsuuchi": {
-  "key": "smartphone notifications lock screen",
-  "file": "File:Blackview A60 Smartphone Android mobile phone front face lock screen.jpg",
-  "by": "Acabashi",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Blackview_A60_Smartphone_Android_mobile_phone_front_face_lock_screen.jpg",
-  "alt": []
- },
- "snakaunto": {
-  "key": "social media account login screen",
-  "file": "File:PROアカウント以前 28 (239211672).jpg",
-  "by": "ketou-daisuki from Kyoto, japansko",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:PRO%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E4%BB%A5%E5%89%8D_28_(239211672).jpg",
-  "alt": [
-   "File:PROアカウント以前 39 (240479230).jpg",
-   "File:PROアカウント以前 02130009 (4720908).jpg",
-   "File:PROアカウント以前 02130026 (4720914).jpg",
-   "File:PROアカウント以前 109 0947 (2191447).jpg",
-   "File:PROアカウント以前 109 0941 (2191306).jpg"
-  ]
- },
- "sntoukou": {
-  "key": "social media post smartphone photo",
-  "file": "File:Social Media App Icons On The Screen of A Smartphone.jpg",
-  "by": "mikemacmarketing",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Social_Media_App_Icons_On_The_Screen_of_A_Smartphone.jpg",
-  "alt": [
-   "File:Safety, security key to social media use (4999991).jpg",
-   "File:Media multitasking.jpeg",
-   "File:Ala Napoleonica Procuratie dettaglio ufficio postale.jpg",
-   "File:Nancy Grace Roman Poses for Photo at Hubble Model (27257301907).jpg",
-   "File:倉敷 三宅商店 (13993323591).jpg"
-  ]
- },
- "sniine": {
-  "key": "like button thumbs up social media",
-  "file": "File:いいね！ (6075406262).jpg",
-  "by": "se7en",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%81%84%E3%81%84%E3%81%AD%EF%BC%81_(6075406262).jpg",
-  "alt": [
-   "File:Spotifyの端末連携いいね -spotify.jpg",
-   "File:どや顔いい顔してるね!.JPG",
-   "File:またあそんでね (17309109541).jpg",
-   "File:丸に違い杵（まる に ちがいきね）.png",
-   "File:Flag of Republic of Likes.png"
-  ]
- },
- "snforoo": {
-  "key": "follow button social media profile",
-  "file": "File:Anas platyrhynchos male mallard Lordship Recreation Ground Tottenham, London, England 1.jpg",
-  "by": "Acabashi",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_mallard_Lordship_Recreation_Ground_Tottenham,_London,_England_1.jpg",
-  "alt": [
-   "File:PACKARD 120 CONVERTIBLE COUPE (1939) (50072477626).jpg"
-  ]
- },
- "snriposuto": {
-  "key": "repost share button social media",
-  "file": "File:Riposto banner.jpg",
-  "by": "Davide Mauro",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Riposto_banner.jpg",
-  "alt": [
-   "File:Tramonto Riposto.jpg",
-   "File:Strop Baziliky svatého Petra v sicilském Riposto ve stylu sicilského baroka.jpg",
-   "File:Riposto (Catania province).jpg",
-   "File:Piazza Duomo (Riposto) 14 07 2020 01.jpg",
-   "File:Lungomare Riposto 2.jpg"
-  ]
- },
- "snhasshutagu": {
-  "key": "hashtag symbol sign",
-  "file": "File:Berlin, Flughafen Tempelhof, Smart EQ Forfour -- 2019 -- 4342.jpg",
-  "by": "Dietmar Rabich",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Berlin,_Flughafen_Tempelhof,_Smart_EQ_Forfour_--_2019_--_4342.jpg",
-  "alt": [
-   "File:IcanhazPDF lolcat.jpg",
-   "File:Norderney, Feuerwehr -- 2025 -- 9531.jpg",
-   "File:São Martinho (Madeira, Portugal), Promenade da Praia Formosa -- 2025 -- 0237.jpg",
-   "File:Algund, Blick auf Meran -- 2026 -- 3757.jpg",
-   "File:Berlin, Flughafen Tempelhof, Mercedes-Benz EQ -- 2019 -- 4341.jpg"
-  ]
- },
- "snsukusho": {
-  "key": "smartphone screenshot screen",
-  "file": "File:Where is the A?-screenshot.png",
-  "by": "RaboKarbakian",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Where_is_the_A%3F-screenshot.png",
-  "alt": [
-   "File:Dynamodb-aws-console.png",
-   "File:The Letter (1929) Vintage Publicity Portrait.jpg",
-   "File:Wikipedia Home Page.png",
-   "File:History section of the Pluto page in the Vector skin.png",
-   "File:Zientzia Kaiera 2023.png"
-  ]
- },
- "snburokku": {
-  "key": "block user smartphone social media",
-  "file": "File:レンジブロック.png",
-  "by": "Sai10ukazuki",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%AC%E3%83%B3%E3%82%B8%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF.png",
-  "alt": [
-   "File:ブロック塀 (14144803775).jpg",
-   "File:夜間点字ブロック.jpg",
-   "File:保育ブロック苗.jpg",
-   "File:ブロックモータムの画像.jpg",
-   "File:名古屋港辺りの点字ブロック.jpg"
-  ]
- },
- "snbazuru": {
-  "key": "viral social media smartphone crowd",
-  "file": "File:るのバス 一般運用.png",
-  "by": "PASMORO",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%82%8B%E3%81%AE%E3%83%90%E3%82%B9_%E4%B8%80%E8%88%AC%E9%81%8B%E7%94%A8.png",
-  "alt": [
-   "File:代走 るのバス.jpg",
-   "File:20200920 102646 さんぱーる バス乗り場.jpg",
-   "File:20200920 102918 さんぱーる バス乗り場.jpg",
-   "File:20200920 102732 さんぱーる バス乗り場.jpg",
-   "File:きよすあしがるバス・グリーンライン車両.jpg"
-  ]
- },
- "snenjou": {
-  "key": "angry comments social media smartphone",
-  "file": "File:NDL1302114 二日はなし地震亭念魚町々庵炎上.jpg",
-  "by": "Wikimedia Commons",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:NDL1302114_%E4%BA%8C%E6%97%A5%E3%81%AF%E3%81%AA%E3%81%97%E5%9C%B0%E9%9C%87%E4%BA%AD%E5%BF%B5%E9%AD%9A%E7%94%BA%E3%80%85%E5%BA%B5%E7%82%8E%E4%B8%8A.jpg",
-  "alt": [
-   "File:NDL1304002 二日はなし地震亭念魚町々庵炎上.jpg",
-   "File:Darvasa gas crater panorama crop.jpg",
-   "File:NDL-DC 1304002-Unknown Artist-二日はなし地震亭念魚町々庵炎上.jpg",
-   "File:NDL-DC 1304002-Unknown Artist-二日はなし地震亭念魚町々庵炎上-crd.jpg",
-   "File:B-18616 B737-809 China A-l SIN 02APR06 (6333811705).jpg"
-  ]
- },
  "nonomikai": {
   "key": "nomikai izakaya party Japan",
   "file": "File:三三七拍子 忘年会 拍手 締め 飲み会 (29932486950).jpg",
@@ -6167,20 +5608,6 @@
    "File:Nobel banquet 1958.jpg",
    "File:Royal Palace Banquet Sukkur.jpg",
    "File:1871-1872, La estafeta de palacio (historia del último reinado), Horrible festín de Burjarot.jpg"
-  ]
- },
- "nokanji": {
-  "key": "Japanese office party organizer",
-  "file": "File:Sesión General de la Unión Interparlamentaria, continuación (8587026436).jpg",
-  "by": "Asamblea Nacional del Ecuador",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Sesi%C3%B3n_General_de_la_Uni%C3%B3n_Interparlamentaria,_continuaci%C3%B3n_(8587026436).jpg",
-  "alt": [
-   "File:望月圭介幹事長.jpg",
-   "File:復旦大學卅週年紀念展覽會世界報紙展覽會全體幹事合影.jpg",
-   "File:民進黨立院黨團幹事長蔡其昌召開記者會.JPG",
-   "File:国会議事堂 第12控室 自由民主党幹事長室.jpg",
-   "File:12.22 總統接見「日本自民黨幹事長代行萩生田光一眾議員乙行」 - 54998861018.jpg"
   ]
  },
  "shmattress": {
@@ -6718,138 +6145,6 @@
    "File:3Com OfficeConnect ADSL Wireless 11g Firewall Router 2012-10-28-0866.jpg"
   ]
  },
- "sugiga": {
-  "key": "smartphone data usage",
-  "file": "File:Facebook (40992060262).jpg",
-  "by": "Book Catalog",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Facebook_(40992060262).jpg",
-  "alt": [
-   "File:Foreign Secretary James Cleverly attends G7 in Japan day 2.jpg",
-   "File:FEMA - 43779 - Mobile devices with the FEMA mobile pages showing in District of Columbia.jpg",
-   "File:OSMAnd map on the screen of the infotainment system of an Opel car-110954367.jpg",
-   "File:Moto Q9h in box (1718542592).jpg",
-   "File:Moto Q9h (1717694043).jpg"
-  ]
- },
- "sutsuushinseigen": {
-  "key": "slow internet loading smartphone",
-  "file": "File:防空に対する各家庭平常の準備 其の2 (ぼうくうにたいするかくかていへいじょうのじゅんび その２).jpg",
-  "by": "Unknown authorUnknown author",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E9%98%B2%E7%A9%BA%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E5%90%84%E5%AE%B6%E5%BA%AD%E5%B9%B3%E5%B8%B8%E3%81%AE%E6%BA%96%E5%82%99_%E5%85%B6%E3%81%AE2_(%E3%81%BC%E3%81%86%E3%81%8F%E3%81%86%E3%81%AB%E3%81%9F%E3%81%84%E3%81%99%E3%82%8B%E3%81%8B%E3%81%8F%E3%81%8B%E3%81%A6%E3%81%84%E3%81%B8%E3%81%84%E3%81%98%E3%82%87%E3%81%86%E3%81%AE%E3%81%98%E3%82%85%E3%82%93%E3%81%B3_%E3%81%9D%E3%81%AE%EF%BC%92).jpg",
-  "alt": []
- },
- "sukinaimoodo": {
-  "key": "airplane mode icon",
-  "file": "File:Intermodal transfer bike train icon.png",
-  "by": "Tommaso.sansone91",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Intermodal_transfer_bike_train_icon.png",
-  "alt": [
-   "File:Smartphone display screen.jpg"
-  ]
- },
- "sutezaringu": {
-  "key": "smartphone tethering laptop",
-  "file": "File:Sporophila frontalis.jpg",
-  "by": "Josephe Huët",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Sporophila_frontalis.jpg",
-  "alt": [
-   "File:UAV tethered flight.jpg",
-   "File:Phone tethering on laptop.jpg",
-   "File:Mobile phone tethered to a laptop.jpg",
-   "File:Stick-pc.jpg",
-   "File:Stick-pc-mouse-and-keyboard.jpg"
-  ]
- },
- "suapuri": {
-  "key": "smartphone apps home screen",
-  "file": "File:Smartphone Apps Banner for WikiVoyage.jpg",
-  "by": "Zcarstvnz Note the uploaders/authors listed above.",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Smartphone_Apps_Banner_for_WikiVoyage.jpg",
-  "alt": [
-   "File:OnePlus Nord smartphone displaying Android home screen.jpg",
-   "File:Dam to Row - Gravity Flow Water at P&J Ranches (20190828-NRCS-LSC-0835).jpg",
-   "File:Dam to Row - Gravity Flow Water at P&J Ranches (20190828-NRCS-LSC-0813).jpg",
-   "File:Dam to Row - Gravity Flow Water at P&J Ranches (20190828-NRCS-LSC-0787).jpg"
-  ]
- },
- "pckyouseishuuryou": {
-  "key": "task manager end task",
-  "file": "File:Workshops at Rhiwbach Village viewed from the manager's house - geograph.org.uk - 597639.jpg",
-  "by": "Eric Jones",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Workshops_at_Rhiwbach_Village_viewed_from_the_manager%27s_house_-_geograph.org.uk_-_597639.jpg",
-  "alt": [
-   "File:Taskkill über Taskleiste (Windows 11) 20240209.png",
-   "File:Instagram @peoacwa (23895152704).jpg"
-  ]
- },
- "pcmojibake": {
-  "key": "mojibake",
-  "file": "File:Mojibakevector.png",
-  "by": "Wikimedia Foundation",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Mojibakevector.png",
-  "alt": [
-   "File:Mojibake utf-8 em iso8859-1.png",
-   "File:Mojibake UTF-8 to ISO-8859.png",
-   "File:Mojibake-ThaiWikipedia.png",
-   "File:Mojibake Japanese CC Licence.png",
-   "File:Mojibake utf8 to euckr.png"
-  ]
- },
- "pckopipe": {
-  "key": "copy paste keyboard shortcut",
-  "file": "File:Sequence diagram of cut paste-ar.png",
-  "by": "Michel Bakni",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Sequence_diagram_of_cut_paste-ar.png",
-  "alt": [
-   "File:Nürnberg (DerHexer) 2011-08-27 39.jpg",
-   "File:Body painting - Copy-paste.jpg",
-   "File:My name is Paste. Copy Paste, proteste Victoria 9-7-12.JPG",
-   "File:Using CM02-01 Using two scratchpads together lead quickly to desired CSV-list (CSL).jpg",
-   "File:SH2101V Calc.jpg"
-  ]
- },
- "pcaninsutooru": {
-  "key": "uninstall program window",
-  "file": "File:Gentoo-portage-spacefm-unmerge.png",
-  "by": "Vitaly Zdanevich",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Gentoo-portage-spacefm-unmerge.png",
-  "alt": [
-   "File:Gentoo--equery-g-dependency-graph.png",
-   "File:Synaptic 0.91.3.png",
-   "File:Gentoo-equery-u-firefox.png",
-   "File:Linux-System-Structure-Linux-Distribution-Creative-Commons-CC-BY-SA-4.0.png",
-   "File:Gentoo-portage-system-update.png"
-  ]
- },
- "pcroguin": {
-  "key": "login screen",
-  "file": "File:ISA Workshop in Cameroon Oct 15.jpg",
-  "by": "Geugeor",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:ISA_Workshop_in_Cameroon_Oct_15.jpg",
-  "alt": [
-   "File:Mottets a voix seule - a 2, Et trois voix - Et symphonies - de M.r Couperin - btv1b108775205 (455 of 459).jpg",
-   "File:Login-Big-Tech-2025-Nov-WikiData.png",
-   "File:VirtualBox OBSD 27 10 2019 12 30 05.png"
-  ]
- },
- "pchenkan": {
-  "key": "Japanese input method kanji conversion",
-  "file": "File:ぶっかけ・ビデオ (2753342857).jpg",
-  "by": "Karl Baron",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%81%B6%E3%81%A3%E3%81%8B%E3%81%91%E3%83%BB%E3%83%93%E3%83%87%E3%82%AA_(2753342857).jpg",
-  "alt": []
- },
  "gyfukkin": {
   "key": "sit-up exercise",
   "file": "File:Personal training sit ups.jpg",
@@ -6862,34 +6157,6 @@
    "File:374 LRS gears up for Mission Generation Exercise (9526361).jpg",
    "File:ROK Army and Wolf Pack SFS partner up during Exercise BEVSENT 26-2 (9528215).jpg",
    "File:374 SFS, JASDF, JGSDF team up for bilateral exercise Guard and Protect in support of Keen Sword 25 (8734002).jpg"
-  ]
- },
- "gyyuusanso": {
-  "key": "jogging aerobic exercise",
-  "file": "File:Aerobics session by dettol cool at unilorin stadium 13.jpg",
-  "by": "Godstime Elijah",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Aerobics_session_by_dettol_cool_at_unilorin_stadium_13.jpg",
-  "alt": [
-   "File:Aerobics session by dettol cool at unilorin stadium 23.jpg",
-   "File:Aerobics session by dettol cool at unilorin stadium 37.jpg",
-   "File:National Marathon IMG 1567 (5563108196).jpg",
-   "File:A Personal Workout session 1.jpg",
-   "File:Aerobics session by dettol cool at unilorin stadium 34.jpg"
-  ]
- },
- "gynyuukai": {
-  "key": "membership application form",
-  "file": "File:HK TPD 大埔 Tai Po 安祥路 On Cheung Road 大埔體育會李福林體育館 Tai Po Sports Association Li Fook Lam Indoor Sports Centre membership application form December 2023 R12S.jpg",
-  "by": "Kitgor Shiklap Poerw",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:HK_TPD_%E5%A4%A7%E5%9F%94_Tai_Po_%E5%AE%89%E7%A5%A5%E8%B7%AF_On_Cheung_Road_%E5%A4%A7%E5%9F%94%E9%AB%94%E8%82%B2%E6%9C%83%E6%9D%8E%E7%A6%8F%E6%9E%97%E9%AB%94%E8%82%B2%E9%A4%A8_Tai_Po_Sports_Association_Li_Fook_Lam_Indoor_Sports_Centre_membership_application_form_December_2023_R12S.jpg",
-  "alt": [
-   "File:Facebook group membership application form (February 2023).png",
-   "File:Membership application form for for the Legion of Volunteer Alien Blood Donors For National Defense - DPLA - e407cda119347d921b0dd6d942b6f5c8 (page 2).jpg",
-   "File:Membership application form for for the Legion of Volunteer Alien Blood Donors For National Defense - DPLA - e407cda119347d921b0dd6d942b6f5c8 (page 1).jpg",
-   "File:James Edwin Hemphill (1932-2023) SAR membership application.jpg",
-   "File:Membership application for for SelfHelp of Emigres from Central Europe, Inc. - DPLA - b56fc35bdc00d2c308376ff0b363a4af.jpg"
   ]
  },
  "sptakkyuu": {
@@ -6934,62 +6201,6 @@
    "File:Tokyo Marathon 2019 Runner (47211807372).jpg"
   ]
  },
- "spyuushou": {
-  "key": "championship trophy ceremony Japan",
-  "file": "File:Tsurube Shofukutei and Ryan Moore - 32th The Mile Championship - Kyoto Racecourse (23203604155).jpg",
-  "by": "Ogiyoshisan",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Tsurube_Shofukutei_and_Ryan_Moore_-_32th_The_Mile_Championship_-_Kyoto_Racecourse_(23203604155).jpg",
-  "alt": [
-   "File:2013 Prince Takamado Cup Championship Winners - Ryukei Kashiwa 02.jpg",
-   "File:The Sumo Grand Championship (47938161927).jpg",
-   "File:The Sumo Grand Championship (47938160297).jpg",
-   "File:The Sumo Grand Championship (47938160557).jpg",
-   "File:Julie Johnston receiving trophy at 2012 FIFA U-20 Women's World Cup.jpg"
-  ]
- },
- "spyosen": {
-  "key": "track athletics heat start",
-  "file": "File:Start of the final heat of the 200 meter run at the 1904 Olympics.jpg",
-  "by": "Jessie Tarbox Beals (attributed)",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Start_of_the_final_heat_of_the_200_meter_run_at_the_1904_Olympics.jpg",
-  "alt": [
-   "File:Start of the final heat in the 100 yard handicap race at the 1904 Olympics.jpg",
-   "File:Start of the final heat of the 60 meter run at the 1904 Olympics.jpg",
-   "File:Start of the first heat of the 60-meter run at the 1904 Olympics.(Meyer Prinstein, George Poage, Clyde Blair, and William Hunter).jpg",
-   "File:US Navy 100109-N-9268E-310 Rear Adm. Robin M. Watters, Reserve Deputy and Chief of Staff of the U.S. Pacific Fleet, starts the women's sprint heat during the 16th annual Hispanic Track and Field Games.jpg",
-   "File:Alonzo Babers.JPEG"
-  ]
- },
- "sphalftime": {
-  "key": "halftime soccer stadium Japan",
-  "file": "File:ハーフタイムのドラムパターン.jpg",
-  "by": "Yuka2",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%8F%E3%83%BC%E3%83%95%E3%82%BF%E3%82%A4%E3%83%A0%E3%81%AE%E3%83%89%E3%83%A9%E3%83%A0%E3%83%91%E3%82%BF%E3%83%BC%E3%83%B3.jpg",
-  "alt": [
-   "File:Analog ハーフタイムデー (9176983762).jpg",
-   "File:Timeline of the UNLOCK Accelrator 2022.png",
-   "File:USMC-051224-N-4965F-003.jpg",
-   "File:Marquette vs. Milwaukee men's soccer 2023 08 (Milwaukee Panther Dance Team).jpg",
-   "File:Half time whistle.jpg"
-  ]
- },
- "oujunbiundou": {
-  "key": "warm-up stretching exercise group",
-  "file": "File:準備運動 - panoramio.jpg",
-  "by": "heriheri",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E6%BA%96%E5%82%99%E9%81%8B%E5%8B%95_-_panoramio.jpg",
-  "alt": [
-   "File:ON-FCG 5562.JPG",
-   "File:London Bees v Millwall Lionesses, 15 April 2017 (062) (cropped).jpg",
-   "File:Arsenal LFC v Kelly Smith All-Stars XI (011).jpg",
-   "File:Handball warmup session at unilorin 7.jpg",
-   "File:Cleveland Cavaliers vs. Milwaukee Bucks January 2024 08 (Milwaukee warming up).jpg"
-  ]
- },
  "ousutokku": {
   "key": "trekking poles hiking",
   "file": "File:ストックカー.jpg",
@@ -7032,48 +6243,6 @@
    "File:Bajo la lluvia (8993679767).jpg"
   ]
  },
- "snguruupu": {
-  "key": "group chat smartphone messaging",
-  "file": "File:RE♡QUILL.jpg",
-  "by": "Pari27",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:RE%E2%99%A1QUILL.jpg",
-  "alt": [
-   "File:SPIRAL.jpg",
-   "File:Little Mix at the BRIT Awards 2016.jpg",
-   "File:PeanutRE♡QUILL - HeartBeat.jpg",
-   "File:Kiss of Life Marie Claire.png",
-   "File:Ellie, member of the band THEM, performing at Capitol Hill Block Party.jpg"
-  ]
- },
- "sndm": {
-  "key": "direct message smartphone social media",
-  "file": "File:MK-2-15 and DM in Sokol depot.jpg",
-  "by": "pavel90",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:MK-2-15_and_DM_in_Sokol_depot.jpg",
-  "alt": [
-   "File:DM-338.jpg",
-   "File:1 mark brd 1967 retouched.jpg",
-   "File:Jetboot Jetski DM 2007 Krautsand 2.jpg",
-   "File:Blood glucose levels.png",
-   "File:Cartão verso girohc.jpg"
-  ]
- },
- "snmyuuto": {
-  "key": "mute icon speaker off",
-  "file": "File:Hutdämpfer mit Trumpete.jpg",
-  "by": "DrTrumpet",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Hutd%C3%A4mpfer_mit_Trumpete.jpg",
-  "alt": [
-   "File:Trumpet Plunger Mute.jpg",
-   "File:Hutdämpfer für Trumpete.jpg",
-   "File:Daempfer auf violine.jpg",
-   "File:Mute Records at Harrow Road, London (2000).jpg",
-   "File:Trumpet Straight Mute Ullvén.jpg"
-  ]
- },
  "noizakaya": {
   "key": "izakaya interior Japan",
   "file": "File:居酒屋 lanterns.jpg",
@@ -7087,67 +6256,6 @@
    "File:Quality izakaya in Ebisu 4.jpg",
    "File:Quality izakaya in Ebisu 10.jpg"
   ]
- },
- "nonijikai": {
-  "key": "karaoke room Japan",
-  "file": "File:Room 601, Karaoke Kan, Tokyo.jpg",
-  "by": "The Ingle Group",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Room_601,_Karaoke_Kan,_Tokyo.jpg",
-  "alt": [
-   "File:Broadway Karaoke Room (7067508285).jpg",
-   "File:Chinese calendar Years of Bad Luck chart.jpg"
-  ]
- },
- "nokangeikai": {
-  "key": "welcome party Japan office",
-  "file": "File:\"Celebrate Japanese Victory\" \"Victory to the Japanese Army and Navy\" \"Fair Japan Restaurant\" advertising pin from the 1904 St. Louis World’s Fair (cropped).jpg",
-  "by": "Unknown authorUnknown author",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:%22Celebrate_Japanese_Victory%22_%22Victory_to_the_Japanese_Army_and_Navy%22_%22Fair_Japan_Restaurant%22_advertising_pin_from_the_1904_St._Louis_World%E2%80%99s_Fair_(cropped).jpg",
-  "alt": [
-   "File:Yoshihide Suga and Alok Sharma at the Prime Minister's Office 2021 (3).jpg",
-   "File:Shinzo Abe and Song Tao at the Prime Minister's Office in 2018 (2).jpg",
-   "File:Yoshihide Suga and Alok Sharma at the Prime Minister's Office 2021 (1).jpg",
-   "File:Yoshihide Suga and Alok Sharma at the Prime Minister's Office 2021 (2).jpg",
-   "File:Shinzo Abe and Song Tao at the Prime Minister's Office in 2018 (1).jpg"
-  ]
- },
- "nojoshikai": {
-  "key": "women friends dining restaurant Japan",
-  "file": "File:日本大学女子学生懇親会（1922年）.jpg",
-  "by": "Unknown authorUnknown author",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:%E6%97%A5%E6%9C%AC%E5%A4%A7%E5%AD%A6%E5%A5%B3%E5%AD%90%E5%AD%A6%E7%94%9F%E6%87%87%E8%A6%AA%E4%BC%9A%EF%BC%881922%E5%B9%B4%EF%BC%89.jpg",
-  "alt": [
-   "File:南京市第六届中小学联合运动会女子初中组篮球冠军.jpg",
-   "File:明治大学女子部玄関.jpg",
-   "File:Barack Obama with artistic gymnastic McKayla Maroney 2.jpg",
-   "File:Child with Smallpox Bangladesh.jpg",
-   "File:同志社女子部卒業式記念撮影.jpg"
-  ]
- },
- "noogori": {
-  "key": "paying bill restaurant Japan",
-  "file": "File:NDL1304513 はつ卯のおごり.jpg",
-  "by": "豊国",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:NDL1304513_%E3%81%AF%E3%81%A4%E5%8D%AF%E3%81%AE%E3%81%8A%E3%81%94%E3%82%8A.jpg",
-  "alt": [
-   "File:NDL1304164 艶姿花の十二支 はつ卯のおごり.jpg",
-   "File:NDL-DC 1304513-Utagawa Kunisada-はつ卯のおごり-元治1-crd.jpg",
-   "File:NDL-DC 1304513-Utagawa Kunisada-はつ卯のおごり-元治1.jpg",
-   "File:NDL-DC 1304164-Utagawa Kunisada-艶姿花の十二支 はつ卯のおごり-元治1.jpg",
-   "File:NDL-DC 1304164-Utagawa Kunisada-艶姿花の十二支 はつ卯のおごり-元治1-crd.jpg"
-  ]
- },
- "nooshaku": {
-  "key": "pouring sake tokkuri",
-  "file": "File:手は白く塗ってない 2016 (29949968415).jpg",
-  "by": "Arnie Papp",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E6%89%8B%E3%81%AF%E7%99%BD%E3%81%8F%E5%A1%97%E3%81%A3%E3%81%A6%E3%81%AA%E3%81%84_2016_(29949968415).jpg",
-  "alt": []
  },
  "nononaru": {
   "key": "non-alcoholic beer can Japan",
@@ -7163,170 +6271,399 @@
    "File:Llimonà de sobre.jpg"
   ]
  },
- "tsosananajimi": {
-  "key": "children playing together Japan",
-  "file": "File:Tales of Ise LACMA M.39.2.380 (50 of 51).jpg",
-  "by": "Wikimedia Commons",
+ "shshikibuton": {
+  "key": "shikibuton Japanese futon mattress",
+  "file": "File:Futon (9455233917).jpg",
+  "by": "Atsushi Tadokoro",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Futon_(9455233917).jpg",
+  "alt": [
+   "File:休耕中 (39690227492).jpg",
+   "File:Print (BM 1937,0710,0.18).jpg",
+   "File:Seikoji engi emaki - scroll 1 p3.jpg",
+   "File:JR柄 敷き布団 (51931548115).jpg",
+   "File:Futons in a Ryokan - 2.jpg"
+  ]
+ },
+ "shbutoncover": {
+  "key": "duvet cover bedding",
+  "file": "File:MulberrySilk.JPG",
+  "by": "Lauraappletonsilkconcept",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:MulberrySilk.JPG",
+  "alt": [
+   "File:Amom.jpg",
+   "File:La cama deshecha (2724466831).jpg",
+   "File:Dubrovnik, varios 23.jpg",
+   "File:Comforter on bed.jpg",
+   "File:Yanan Shaanxi maoist city IMG 8413.JPG"
+  ]
+ },
+ "shboxsheets": {
+  "key": "fitted sheet mattress",
+  "file": "File:Safe Infant Sleep Tip Firm Flat Surface (44707786394).jpg",
+  "by": "NIH Image Gallery from Bethesda, Maryland, USA",
   "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Tales_of_Ise_LACMA_M.39.2.380_(50_of_51).jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Safe_Infant_Sleep_Tip_Firm_Flat_Surface_(44707786394).jpg",
   "alt": []
  },
- "tssenpai": {
-  "key": "Japanese students club activity",
-  "file": "File:Zushi Beach Club and the Zushi Marine Association DVIDS289062.jpg",
-  "by": "Seaman Charles Oki",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Zushi_Beach_Club_and_the_Zushi_Marine_Association_DVIDS289062.jpg",
+ "shshikipad": {
+  "key": "mattress pad bedding",
+  "file": "File:Interior of a hut with straw roof in a coffee restaurant near Li Phi Falls - Don Khon - Laos.jpg",
+  "by": "Basile Morin",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Interior_of_a_hut_with_straw_roof_in_a_coffee_restaurant_near_Li_Phi_Falls_-_Don_Khon_-_Laos.jpg",
   "alt": [
-   "File:ST. PATRICK'S FESTIVAL 2008 Japanese Horns.jpg",
-   "File:US Navy 100609-N-2013O-004 Scott Finlay, principal of Ikego Elementary School at Fleet Activities Yokosuka, and students conduct a beach clean-up at Zushi Beach.jpg",
-   "File:剣魂 広島大学体育会剣道部 2005 (9014981997).jpg",
-   "File:Ikego Elementary Presented Stellar School Award (9615402).jpg",
-   "File:Ikego Elementary Presented Stellar School Award (9615404).jpg"
+   "File:Platform bed from repurposed fire hose (36939985742).jpg",
+   "File:Airtrack.jpg",
+   "File:Camping Equipment (542927498).jpg",
+   "File:014Aa. Чехол из текстиля для коврика.jpg",
+   "File:Self-inflating mat.jpg"
   ]
  },
- "tskouhai": {
-  "key": "Japanese office workers colleagues",
-  "file": "File:15年前から知ってるダンスの後輩の結婚式！おめでとう！ それにしても、カメラマンさんがサカナくんみたいなキャラで爆笑の連続ww (16404562144).jpg",
-  "by": "JaggyBoss from JAPAN",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:15%E5%B9%B4%E5%89%8D%E3%81%8B%E3%82%89%E7%9F%A5%E3%81%A3%E3%81%A6%E3%82%8B%E3%83%80%E3%83%B3%E3%82%B9%E3%81%AE%E5%BE%8C%E8%BC%A9%E3%81%AE%E7%B5%90%E5%A9%9A%E5%BC%8F%EF%BC%81%E3%81%8A%E3%82%81%E3%81%A7%E3%81%A8%E3%81%86%EF%BC%81_%E3%81%9D%E3%82%8C%E3%81%AB%E3%81%97%E3%81%A6%E3%82%82%E3%80%81%E3%82%AB%E3%83%A1%E3%83%A9%E3%83%9E%E3%83%B3%E3%81%95%E3%82%93%E3%81%8C%E3%82%B5%E3%82%AB%E3%83%8A%E3%81%8F%E3%82%93%E3%81%BF%E3%81%9F%E3%81%84%E3%81%AA%E3%82%AD%E3%83%A3%E3%83%A9%E3%81%A7%E7%88%86%E7%AC%91%E3%81%AE%E9%80%A3%E7%B6%9Aww_(16404562144).jpg",
-  "alt": [
-   "File:21世紀の後輩たちへ ― 筑波大硬式野球部創部百十周年記念誌 ―.jpg",
-   "File:Startup Payanam Team.jpg",
-   "File:Менторство на професори (23.02.2021) 2.jpg",
-   "File:Менторство на професори (23.02.2021) 1.jpg",
-   "File:Working at a stand, Bicycle Kitchen, Los Angeles.jpg"
-  ]
- },
- "tsdouki": {
-  "key": "new employees ceremony Japan",
-  "file": "File:Four 'stick' commanders of 22nd Independent Parachute Company, 6th Airborne Division, synchronising their watches in front of an Armstrong Whitworth Albemarle at about 11 pm on 5 June 1944, just prior to take o H39070.jpg",
-  "by": "War Office official photographer, Malindine E G (Capt)",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Four_%27stick%27_commanders_of_22nd_Independent_Parachute_Company,_6th_Airborne_Division,_synchronising_their_watches_in_front_of_an_Armstrong_Whitworth_Albemarle_at_about_11_pm_on_5_June_1944,_just_prior_to_take_o_H39070.jpg",
-  "alt": [
-   "File:松山中学同期同窓名簿.jpg",
-   "File:高校の吹奏楽部の同期会！ ※写真の彼女は同期ではありません。 (16849519350).jpg",
-   "File:100mw AI orbital super computer.webp",
-   "File:Space sustainability overview black.png",
-   "File:Space sustainability overview.png"
-  ]
- },
- "tsshiriai": {
-  "key": "people greeting bowing Japan",
-  "file": "File:お知り合い (32200814638).jpg",
-  "by": "sprklg",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E7%9F%A5%E3%82%8A%E5%90%88%E3%81%84_(32200814638).jpg",
-  "alt": [
-   "File:キレイマムを友達や知り合いに伝えたいか？.png",
-   "File:麺屋レノン 塩 (6657956019).jpg",
-   "File:Yoshiko buell.jpg",
-   "File:TakehisaYumeji-1932-Spring Evening for Mrs Shirakawa.png"
-  ]
- },
- "tsgoukon": {
-  "key": "young people dinner party restaurant Japan",
-  "file": "File:Godocompa 1.jpg",
-  "by": "Kousuke Sekidou from Osaka, Japan",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Godocompa_1.jpg",
-  "alt": [
-   "File:Pink 萌え 合コン部 (425291192).jpg"
-  ]
- },
- "tshitomebore": {
-  "key": "heart shape red",
-  "file": "File:Love message in the shape of a heart.jpg",
-  "by": "George Hodan",
+ "shbedframe": {
+  "key": "bed frame wooden",
+  "file": "File:Fragment of a bed frame, wood - Museo Egizio (Turin) S 11111 02 p04.jpg",
+  "by": "Wikimedia Commons",
   "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Love_message_in_the_shape_of_a_heart.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Fragment_of_a_bed_frame,_wood_-_Museo_Egizio_(Turin)_S_11111_02_p04.jpg",
   "alt": [
-   "File:Red light heart shape from novel.jpg",
-   "File:Valentine's day M&Ms in the shape of a heart (8418026760).jpg",
-   "File:A smiling couple with heart shape baloons (32634784292).jpg",
-   "File:Red heart. Eastern grove. Near to the Musical fountain. - Margaret Island, Budapest, Hungary.JPG",
-   "File:Pyrrhososma nymphula Luc Viatour.jpg"
+   "File:Fragment of a bed frame, wood - Museo Egizio (Turin) S 11111 02 p03.jpg",
+   "File:Fragment of a bed frame, wood - Museo Egizio (Turin) S 11111 02 p01.jpg",
+   "File:Fragment of a bed frame, wood - Museo Egizio (Turin) S 11111 02 p02.jpg",
+   "File:Bunked double bed with a wooden frame. (51539646151).jpg",
+   "File:Bed with modern wooden frame in a hotel. (51536557243).jpg"
   ]
  },
- "tskataomoi": {
-  "key": "girl looking out window",
-  "file": "File:Henry Holiday - Dante and Beatrice - Google Art Project.jpg",
-  "by": "Henry Holiday (1839 - 1927)  (British) Born in London, England. Died in London, ",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Henry_Holiday_-_Dante_and_Beatrice_-_Google_Art_Project.jpg",
+ "shsemidouble": {
+  "key": "bed sizes mattress",
+  "file": "File:Most common European bed sizes.png",
+  "by": "Sauer202",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Most_common_European_bed_sizes.png",
   "alt": [
-   "File:Unhappy Valentine.jpg",
-   "File:Unrequited Love (7022819397).jpg",
-   "File:Left on read.jpg",
-   "File:Friendzone.png",
-   "File:Jacob Jordaens - A bearded man and a woman with a parrot, allegory of unrequited love.jpg"
+   "File:Product 965 size.jpg",
+   "File:2022-08-19 12 28 06 King-size Caitbrook Gray Full Storage Bed with a Medium to Firm Luxury Cooling Beautyrest Black mattress in the master bedroom of a house along Aquetong Lane in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+   "File:2022-08-19 12 28 13 King-size Caitbrook Gray Full Storage Bed with a Medium to Firm Luxury Cooling Beautyrest Black mattress in the master bedroom of a house along Aquetong Lane in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg",
+   "File:HK TKO 將軍澳 Tseung Kwan O Spot mall void furniture bed mattress size August 2022 Px3.jpg",
+   "File:Time for a Four-Mattress Award ? (2352203787).jpg"
   ]
  },
- "tsryouomoi": {
-  "key": "two hearts",
-  "file": "File:Two of Hearts, Two Brave Hearts, from Harlequin Cards, 2nd Series (N220) issued by Kinney Bros. MET DPB872237.jpg",
-  "by": "Kinney Brothers Tobacco Company",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Two_of_Hearts,_Two_Brave_Hearts,_from_Harlequin_Cards,_2nd_Series_(N220)_issued_by_Kinney_Bros._MET_DPB872237.jpg",
-  "alt": [
-   "File:Two Hearts sculpture - geograph.org.uk - 8102260.jpg",
-   "File:Two of Hearts. (5414270653).jpg",
-   "File:Two of Hearts (5426270971).jpg",
-   "File:Two of Hearts (4345416842).jpg",
-   "File:Heart and Soul nebulae.jpg"
-  ]
- },
- "tskinenbi": {
-  "key": "anniversary cake candles",
-  "file": "File:牛肉 記念日 (31688778883).jpg",
-  "by": "賢太郎 森川 from 埼玉県さいたま市浦和区, 日本",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E7%89%9B%E8%82%89_%E8%A8%98%E5%BF%B5%E6%97%A5_(31688778883).jpg",
-  "alt": [
-   "File:創立百周年記念「日時計」.jpg",
-   "File:９２式浮橋（自衛隊記念日行事観閲式）.jpg",
-   "File:１½ｔ 救急車（自衛隊記念日行事観閲式）.jpg",
-   "File:Japan Self-Defence Force Day 16062015 1.jpg",
-   "File:日露戦役記念燈（森山諏訪神社）.jpg"
-  ]
- },
- "tsenkyori": {
-  "key": "Shinkansen platform farewell",
-  "file": "File:Shinkansen-0-farewell-Shin-Osaka.jpg",
-  "by": "Dumpty-Humpty",
+ "shishoucase": {
+  "key": "衣装ケース",
+  "file": "File:相模湾3.jpg",
+  "by": "Felice Beato II",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Shinkansen-0-farewell-Shin-Osaka.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:%E7%9B%B8%E6%A8%A1%E6%B9%BE3.jpg",
+  "alt": []
+ },
+ "shterebidai": {
+  "key": "TV stand living room",
+  "file": "File:Turning Technology into Furniture - Stove(1886), Radiola60 in Cab.(1927-28), Predicta TV(1958-60), RCA TV(1949), Edison Phonograph(1919), Sewing Machine(1950-55,1860-65) - Fully Furnished - Historic Furniture Exhibit - Henry Ford Museum.jpg",
+  "by": "Michael Steeber from USA",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Turning_Technology_into_Furniture_-_Stove(1886),_Radiola60_in_Cab.(1927-28),_Predicta_TV(1958-60),_RCA_TV(1949),_Edison_Phonograph(1919),_Sewing_Machine(1950-55,1860-65)_-_Fully_Furnished_-_Historic_Furniture_Exhibit_-_Henry_Ford_Museum.jpg",
   "alt": [
-   "File:485 hibari final.jpg"
+   "File:EFTA00002134 - Cozy living room with wicker furniture a TV on a wooden stand and a tiled floor under soft lighting.jpg",
+   "File:EFTA00002197 - Modern living room with light gray wood flooring white walls and a vaulted ceiling A wicker sofa sits near a flat-screen TV on a wooden stand illuminated by natural light streaming through a....jpg",
+   "File:DSC 8575 A cozy elegantly furnished sitting room with two tufted armchairs ornate gold-accent tables patterned tile floor and rug warm lighting and decorative artwork on the walls.jpg",
+   "File:Art Deco, MATTHIAE'S CAFE AND BAKERY, 76-84, KEW ROAD - Flickr - JOHN K THORNE.jpg"
   ]
  },
- "tsnakanaori": {
-  "key": "handshake friends",
-  "file": "File:055.3 402 La rencontre d'Esaü et de Jacob (Genesis 33 4) • invenit James Tissot • pinxit James Tissot • excudit Maurice de Brunoff apud Philip de Vere • praesentat Phillip Medhurst.jpg",
-  "by": "Phillip Medhurst",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:055.3_402_La_rencontre_d%27Esa%C3%BC_et_de_Jacob_(Genesis_33_4)_%E2%80%A2_invenit_James_Tissot_%E2%80%A2_pinxit_James_Tissot_%E2%80%A2_excudit_Maurice_de_Brunoff_apud_Philip_de_Vere_%E2%80%A2_praesentat_Phillip_Medhurst.jpg",
+ "shlowtable": {
+  "key": "low table Japanese room",
+  "file": "File:Ryokan roomIMG 0819C.JPG",
+  "by": "אלי שני (שנילי • שיחה)",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ryokan_roomIMG_0819C.JPG",
   "alt": [
-   "File:054.3 402 Jacob voit venir à lui Esaü (Genesis 33 1) • invenit James Tissot • pinxit James Tissot • excudit Maurice de Brunoff apud Philip de Vere • praesentat Phillip Medhurst.jpg",
-   "File:Handshake 4 PEACE - 11.11.18 Graz.jpg",
-   "File:The statue 'Reconciliation' in the old Coventry Cathedral - geograph.org.uk - 2444898.jpg",
-   "File:Jun&Ai (32).JPG"
+   "File:Interior of a ryokan room (2999708441).jpg",
+   "File:Meal time at a Japanese hotel - DPLA - 6ce9605bc42e56c3a71a81707ca49014 (page 1).jpg",
+   "File:Meal time at a Japanese hotel - DPLA - 6ce9605bc42e56c3a71a81707ca49014 (page 2).jpg",
+   "File:Takayama, Part II - Takayama6392.jpg",
+   "File:San Francisco Go Club 09 40 21 561000.jpeg"
   ]
  },
- "tsshitsuren": {
-  "key": "broken heart",
-  "file": "File:BPD 1.png",
-  "by": "MissLunaRose12",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:BPD_1.png",
+ "niwettotisshu": {
+  "key": "wet wipes pack",
+  "file": "File:Pampers Sensitive x12 baby wipes lingettes bébé Feuchttücher (2).jpg",
+  "by": "Ip19216811",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Pampers_Sensitive_x12_baby_wipes_lingettes_b%C3%A9b%C3%A9_Feuchtt%C3%BCcher_(2).jpg",
   "alt": [
-   "File:Museum of Broken Relationships Zagreb 2012.jpg",
-   "File:National Union of Students, Unison, University and College Union strike placard, University of Leeds (5).jpg",
-   "File:Love cover art.png",
-   "File:Cœur de Neufchâtel 06.jpg",
-   "File:ManifClimatGenève-6avril2019-05.jpg"
+   "File:Pampers Sensitive x12 baby wipes lingettes bébé Feuchttücher (3).jpg",
+   "File:Wash mitts.jpg"
+  ]
+ },
+ "nimenbou": {
+  "key": "cotton swabs",
+  "file": "File:White menbo.jpg",
+  "by": "Aney",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:White_menbo.jpg",
+  "alt": [
+   "File:Cotton swab, package and swabs.jpg",
+   "File:Babyflow cotton swab.jpg",
+   "File:Cotton swabs (or cotton buds) -in round container.jpg",
+   "File:Black menbo.jpg",
+   "File:Box of old wooden cotton swabs.jpg"
+  ]
+ },
+ "nitsumekiri": {
+  "key": "nail clippers",
+  "file": "File:Nail-clippers-variety.jpg",
+  "by": "Evan-Amos",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Nail-clippers-variety.jpg",
+  "alt": [
+   "File:2023 Obcinacze do paznokci.jpg",
+   "File:Nail clippers (compound lever).jpg",
+   "File:Nail clippers silver.JPG",
+   "File:Nail Clippers (48008082723).jpg",
+   "File:7 105 Nail Clippers (25165772222).jpg"
+  ]
+ },
+ "sohouki": {
+  "key": "Japanese broom houki",
+  "file": "File:手作り座敷ほうき (35810637605).jpg",
+  "by": "__U___",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E6%89%8B%E4%BD%9C%E3%82%8A%E5%BA%A7%E6%95%B7%E3%81%BB%E3%81%86%E3%81%8D_(35810637605).jpg",
+  "alt": [
+   "File:ほうき (8238489608).jpg",
+   "File:ほうき ちりとり (43621728314).jpg",
+   "File:国道158号赤ほうきスノーシェッド(5185987533).jpg",
+   "File:Hue Vietnam Broom-in-Càn-Thành-Palace-01.jpg",
+   "File:Lalka z miotłą na bramie farmy, Mörbisch am See, Austria, 20220425 1453 5276.jpg"
+  ]
+ },
+ "sohyouhaku": {
+  "key": "bleach bottle laundry",
+  "file": "File:Lejia de ceniza.jpg",
+  "by": "El Mono Español",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lejia_de_ceniza.jpg",
+  "alt": [
+   "File:1910 circa Emil Uhlmann GmbH Reklamemarke Vignette Seiten.jpg",
+   "File:Madame Lalloyau la belle bouchère (case 8) 1896.jpg",
+   "File:HK Kao Bleaches 2.JPG",
+   "File:Splendor Solis - Traité d'Alchimie - Femmes lavant le linge.jpg",
+   "File:View of the bleach works, at Lleweny, in Denbighshire.jpeg"
+  ]
+ },
+ "sogomutebukuro": {
+  "key": "rubber gloves cleaning",
+  "file": "File:ゴム手袋 (164767223).jpg",
+  "by": "shuets udono",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%82%B4%E3%83%A0%E6%89%8B%E8%A2%8B_(164767223).jpg",
+  "alt": [
+   "File:Butyl rubber gloves.JPG",
+   "File:Defense.gov News Photo 050412-N-1485H-006.jpg",
+   "File:ICU IV 1.jpg",
+   "File:III MIG - CID Investigates Notional UUV During Kaiju Rain (8981177).jpg",
+   "File:Primera etapa limpieza quebrada Carrizo (7873131334).jpg"
+  ]
+ },
+ "soheyaboshi": {
+  "key": "laundry drying indoors room Japan",
+  "file": "File:部屋干し (12901598145).jpg",
+  "by": "urasimaru",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E9%83%A8%E5%B1%8B%E5%B9%B2%E3%81%97_(12901598145).jpg",
+  "alt": [
+   "File:半部屋干し (2898050225).jpg",
+   "File:Kurogane Goya Inside.JPG"
+  ]
+ },
+ "sokoinran": {
+  "key": "coin laundry Japan",
+  "file": "File:Coin Sneaker Laundry in Japan 2010.jpg",
+  "by": "akihito nakanishi",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Coin_Sneaker_Laundry_in_Japan_2010.jpg",
+  "alt": [
+   "File:Coin Washer at Motomachi Coin Laundry Kadoma.jpg",
+   "File:Coin Dryer at Motomachi Coin Laundry Kadoma.jpg",
+   "File:Nomura Cleaning&Coin Laundry Konoike Higashi-Osaka.jpg",
+   "File:Aqua Coin Laundry Machine at Inada Higashi-Osaka.jpg",
+   "File:Japanese hotel coin laundry.jpg"
+  ]
+ },
+ "bukaeshin": {
+  "key": "ballpoint pen refill",
+  "file": "File:Jinhao 182 twist action ballpoint pen disassembled.jpg",
+  "by": "Francis Flinch",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Jinhao_182_twist_action_ballpoint_pen_disassembled.jpg",
+  "alt": [
+   "File:Jinhao 182 twist action ballpoint pen.jpg",
+   "File:Parker-style G2 ballpoint refill.jpg",
+   "File:Parker Jotter & Sheaffer Sentinel ballpoints.jpg",
+   "File:A student answering a test.jpg",
+   "File:Monami 153 ball pen.jpg"
+  ]
+ },
+ "bushuusei": {
+  "key": "correction tape",
+  "file": "File:Correction tape by Jinuo 20230316 191713.jpg",
+  "by": "Wiki Farazi",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Correction_tape_by_Jinuo_20230316_191713.jpg",
+  "alt": [
+   "File:Correction tape by Jinuo 20230316 192150.jpg",
+   "File:Transparent black-blue correction tape.jpg",
+   "File:Correction tape (5mmx8m).jpg",
+   "File:Fullmark Correction Tape 2.jpg",
+   "File:Fullmark Correction Tape 4.jpg"
+  ]
+ },
+ "bugamutepu": {
+  "key": "packing tape cardboard box",
+  "file": "File:Gumtape.jpg",
+  "by": "osamu imamura",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Gumtape.jpg",
+  "alt": [
+   "File:120107-LA-USC-UCLA02.jpg",
+   "File:Ipodcover.JPG",
+   "File:Bear spray taped to strut.jpg",
+   "File:Nuit Boréale 2013 248.jpg",
+   "File:120107-LA-USC-UCLA01.jpg"
+  ]
+ },
+ "pcmonitaa": {
+  "key": "computer monitor display",
+  "file": "File:EIZO Foris FG2421 VGA computer monitor displaying test pattern.png",
+  "by": "Lucasbosch",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:EIZO_Foris_FG2421_VGA_computer_monitor_displaying_test_pattern.png",
+  "alt": [
+   "File:Computer monitor screen image simulated.jpg",
+   "File:Smaky 100 IMG 4149.jpg",
+   "File:Computer display, Rostov-on-Don, Russia.jpg",
+   "File:Display size measurements.png",
+   "File:Cat monitor reflection.jpg"
+  ]
+ },
+ "pckopiiyoushi": {
+  "key": "copy paper A4 ream",
+  "file": "File:1990s Rank Xerox A4 75gsm copier paper cardboard box and A4 paper made in Sweden.jpg",
+  "by": "R. Henrik Nilsson",
+  "lic": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:1990s_Rank_Xerox_A4_75gsm_copier_paper_cardboard_box_and_A4_paper_made_in_Sweden.jpg",
+  "alt": []
+ },
+ "gybenchipuresu": {
+  "key": "bench press",
+  "file": "File:Bench press.webp",
+  "by": "Wikideas1",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bench_press.webp",
+  "alt": [
+   "File:Bench-press-2.png",
+   "File:Decline bench press.webp",
+   "File:Personal training instruction for Bench press.jpg",
+   "File:Bench press at an outdoor fitness station.jpg",
+   "File:Personal training dumbbell chest press.jpg"
+  ]
+ },
+ "gyudetatefuse": {
+  "key": "push-up exercise",
+  "file": "File:Push-up-with-feet-on-an-exercise-ball-1.png",
+  "by": "Everkinetic",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Push-up-with-feet-on-an-exercise-ball-1.png",
+  "alt": [
+   "File:Push-up-with-feet-on-an-exercise-ball-2.png",
+   "File:Push-up bars.jpg",
+   "File:Handstand pushup.jpg",
+   "File:Push-up-2.png",
+   "File:Push-up-1.png"
+  ]
+ },
+ "ousuitou": {
+  "key": "stainless water bottle flask Japan",
+  "file": "File:Military Canteen 7984.jpg",
+  "by": "Ashley Pomeroy",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Military_Canteen_7984.jpg",
+  "alt": [
+   "File:T-fal Mug.jpg",
+   "File:Musée d'histoire de Nantes - 694 - Gourde en grès, bellarmine.jpg",
+   "File:Musée d'histoire de Nantes - 676 - Gourde, pot à pharmacie, pot à lait, saleron.jpg",
+   "File:Golden canteen with dragon, Ming Dynasty.jpg",
+   "File:Musée d'histoire de Nantes - 695 - Gourde en grès, bellarmine.jpg"
+  ]
+ },
+ "outozanguchi": {
+  "key": "登山口 trailhead Japan sign",
+  "file": "File:Nanatsugataketozanguchi Station.png",
+  "by": "Ff2249",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Nanatsugataketozanguchi_Station.png",
+  "alt": [
+   "File:バス停から、白雲橋コース登山口へ.jpg",
+   "File:バス停から、白雲橋コース登山口へ 6.jpg",
+   "File:バス停から、白雲橋コース登山口へ 18.jpg",
+   "File:バス停から、白雲橋コース登山口へ 12.jpg",
+   "File:バス停から、白雲橋コース登山口へ 14.jpg"
+  ]
+ },
+ "outakibi": {
+  "key": "campfire camping night",
+  "file": "File:Midsummer bonfire closeup.jpg",
+  "by": "Janne Karaste",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Midsummer_bonfire_closeup.jpg",
+  "alt": [
+   "File:Tupinambá cannibals (de Bry, 1593).jpg",
+   "File:Large bonfire.jpg",
+   "File:Burning Man 2014 (15128868536).jpg",
+   "File:Lag Ba'Omer bonfire Tel Aviv Israel.jpg",
+   "File:Animacion-con-plastilina-y-clay-animation-pelicula-Kuzmich-153.jpg"
+  ]
+ },
+ "ourantan": {
+  "key": "camping lantern",
+  "file": "File:Lantern Hill camping - geograph.org.uk - 5753306.jpg",
+  "by": "Evelyn Simak",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Lantern_Hill_camping_-_geograph.org.uk_-_5753306.jpg",
+  "alt": [
+   "File:The Lantern Hill camping site - geograph.org.uk - 5753305.jpg",
+   "File:Flowering tree by Lantern Hill camping - geograph.org.uk - 5753309.jpg",
+   "File:Enbrighten LED Camping Lantern.jpg",
+   "File:Streamlight LED Camping Lantern - The Siege (41339394074).jpg",
+   "File:Lantern used for sexing assholes.jpg"
+  ]
+ },
+ "nokanpai": {
+  "key": "kanpai toast beer glasses Japan",
+  "file": "File:クリームソーダで乾杯 (6950384038).jpg",
+  "by": "Manabu Itoh",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%82%BD%E3%83%BC%E3%83%80%E3%81%A7%E4%B9%BE%E6%9D%AF_(6950384038).jpg",
+  "alt": [
+   "File:サッカー元日本代表 乾杯 (30871965166).jpg",
+   "File:Akosmbo Toast.jpg",
+   "File:Vertragsunterzeichnung Sessionsvertrag und Rathausempfang 2015-2510.jpg",
+   "File:Karaburma 0276 Zajec-Snoj-Sbarbaro-Rojc.jpg",
+   "File:Wikimedia Israel Senior Citizens editing course, summer 2018 3.jpg"
+  ]
+ },
+ "nohaibooru": {
+  "key": "highball whisky soda glass Japan",
+  "file": "File:Jim Beam Special Highball at Nikudonya Yakiniku, Xidan (20210429112203).jpg",
+  "by": "N509FZ",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Jim_Beam_Special_Highball_at_Nikudonya_Yakiniku,_Xidan_(20210429112203).jpg",
+  "alt": [
+   "File:Suntory Beer Ball.jpg",
+   "File:ハイボール (7904039656).jpg",
+   "File:ハイボール KIRIN (40863751953).jpg",
+   "File:TAKARA焼酎ハイボールレモン.jpg",
+   "File:銀だこ ハイボール酒場 (55020120967).jpg"
   ]
  }
 }
