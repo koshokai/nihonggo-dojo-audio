@@ -21,7 +21,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -q && sudo apt-get install -yq espeak-ng
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "torch==2.5.1" --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" soundfile numpy
       - name: Generate
         run: |
