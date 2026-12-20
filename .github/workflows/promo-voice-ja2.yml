@@ -37,9 +37,9 @@ jobs:
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-gb-panda.json; then mkdir -p promo/voice-gb && PAUSE=0.45 python3 promo/voice.py promo/lines-gb-panda.json promo/voice-gb 10; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-film-ja.json; then mkdir -p promo/voice-film-ja && python3 promo/voice.py promo/lines-film-ja.json promo/voice-film-ja 29; fi
           # AI 短剧第1集：リン=春日部つむぎ(8)、店员=白上虎太郎(12)、邻居=冥鳴ひまり(14)
-          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama1-rin.json; then mkdir -p promo/voice-drama1 && python3 promo/voice.py promo/lines-drama1-rin.json promo/voice-drama1 8; fi
-          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama1-clerk.json; then mkdir -p promo/voice-drama1 && python3 promo/voice.py promo/lines-drama1-clerk.json promo/voice-drama1 12; fi
-          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama1-nb.json; then mkdir -p promo/voice-drama1 && python3 promo/voice.py promo/lines-drama1-nb.json promo/voice-drama1 14; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama1-rin.json; then mkdir -p promo/voice-drama1 && PAUSE=0.5 python3 promo/voice.py promo/lines-drama1-rin.json promo/voice-drama1 8; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama1-clerk.json; then mkdir -p promo/voice-drama1 && PAUSE=0.5 python3 promo/voice.py promo/lines-drama1-clerk.json promo/voice-drama1 12; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama1-nb.json; then mkdir -p promo/voice-drama1 && PAUSE=0.5 python3 promo/voice.py promo/lines-drama1-nb.json promo/voice-drama1 14; fi
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-use-ja.json; then mkdir -p promo/voice-use-ja && python3 promo/voice.py promo/lines-use-ja.json promo/voice-use-ja 29; fi
       - name: Commit
         run: |
