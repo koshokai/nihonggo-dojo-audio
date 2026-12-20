@@ -2582,7 +2582,8 @@
  },
  "shterebidai": {
   "q": "TV stand living room",
-  "w": "テレビ台"
+  "w": "テレビ台",
+  "skip": true
  },
  "shlowtable": {
   "q": "low table Japanese room",
@@ -2670,11 +2671,13 @@
  },
  "nibodysoap": {
   "q": "body wash bottle",
-  "w": "ボディソープ"
+  "w": "ボディソープ",
+  "skip": true
  },
  "nihandsoap": {
   "q": "hand soap dispenser",
-  "w": "ハンドソープ"
+  "w": "ハンドソープ",
+  "skip": true
  },
  "nitsumekae": {
   "q": "詰め替え 洗剤",
@@ -2896,7 +2899,8 @@
  },
  "pcdesuku": {
   "q": "desktop computer tower",
-  "w": "デスクトップパソコン"
+  "w": "デスクトップパソコン",
+  "skip": true
  },
  "pckiiboodo": {
   "q": "Japanese keyboard layout JIS",
@@ -2993,7 +2997,8 @@
  },
  "susutando": {
   "q": "smartphone stand desk",
-  "w": "スマホスタンド"
+  "w": "スマホスタンド",
+  "skip": true
  },
  "sujuuden": {
   "q": "smartphone low battery screen",
@@ -3471,7 +3476,8 @@
  },
  "ourantan": {
   "q": "camping lantern",
-  "w": "ランタン"
+  "w": "ランタン",
+  "skip": true
  },
  "oubaabekyuu": {
   "q": "barbecue grill outdoor Japan",
