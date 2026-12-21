@@ -82,5 +82,19 @@
   "author": "stephan",
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File%3AElevator_door_closing.ogg"
+ },
+ {
+  "id": "sfx-bell",
+  "title": "File:Old school bell 5.ogg",
+  "author": "ezwa",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File%3AOld_school_bell_5.ogg"
+ },
+ {
+  "id": "sfx-water",
+  "title": "File:Bathtub water splashes.ogg",
+  "author": "gradha",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File%3ABathtub_water_splashes.ogg"
  }
 ]
