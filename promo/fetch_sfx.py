@@ -16,12 +16,22 @@ strip = lambda s: re.sub(r'\s+', ' ', re.sub('<[^>]+>', '', s or '')).strip()
 if os.path.exists('promo/sfx-queries.json'):
     out, seen = [], set()
     for q in json.load(open('promo/sfx-queries.json', encoding='utf-8')):
-        r = api(action='query', generator='search', gsrsearch=q + ' filetype:audio', gsrnamespace=6, gsrlimit=25, prop='imageinfo', iiprop='extmetadata|size|mediatype')
-        for p in (r.get('query', {}).get('pages', {}) or {}).values():
+        if q.startswith('Category:'):  # 分类：取里面的文件，再往下一层子分类
+            pages, cats = [], [q]
+            sub = api(action='query', list='categorymembers', cmtitle=q, cmtype='subcat', cmlimit=30).get('query', {}).get('categorymembers', [])
+            cats += [c['title'] for c in sub][:12]
+            for c in cats:
+                r = api(action='query', generator='categorymembers', gcmtitle=c, gcmtype='file', gcmlimit=40, prop='imageinfo', iiprop='extmetadata|size|mediatype')
+                pages += [dict(p, q=c) for p in (r.get('query', {}).get('pages', {}) or {}).values()]; time.sleep(1)
+        else:
+            r = api(action='query', generator='search', gsrsearch=q + ' filetype:audio', gsrnamespace=6, gsrlimit=25, prop='imageinfo', iiprop='extmetadata|size|mediatype')
+            pages = list((r.get('query', {}).get('pages', {}) or {}).values())
+        for p in pages:
+            if p['title'].lower().rsplit('.', 1)[-1] not in ('ogg', 'oga', 'wav', 'mp3', 'flac', 'opus', 'webm'): continue
             i = p['imageinfo'][0]; m = i.get('extmetadata', {}); lic = m.get('LicenseShortName', {}).get('value', '')
             if p['title'] in seen or not OK.match(lic): continue
             seen.add(p['title'])
-            out.append({'q': q, 'title': p['title'], 'license': lic, 'author': strip(m.get('Artist', {}).get('value'))[:80],
+            out.append({'q': p.get('q', q), 'title': p['title'], 'license': lic, 'author': strip(m.get('Artist', {}).get('value'))[:80],
                         'dur': round(i.get('duration') or 0, 1), 'desc': strip(m.get('ImageDescription', {}).get('value'))[:160],
                         'page': 'https://commons.wikimedia.org/wiki/' + urllib.parse.quote(p['title'].replace(' ', '_'))})
         time.sleep(1.5)
