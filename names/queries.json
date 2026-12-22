@@ -4792,5 +4792,269 @@
   "q": "Japanese vegetable market stall",
   "w": "旬",
   "skip": true
+ },
+ "trsuzume": {
+  "q": "Passer montanus Japan",
+  "w": "スズメ"
+ },
+ "trkarasu": {
+  "q": "Corvus macrorhynchos Japan",
+  "w": "カラス"
+ },
+ "trhato": {
+  "q": "Columba livia park pigeon",
+  "w": "ハト"
+ },
+ "trtsubame": {
+  "q": "Hirundo rustica nest",
+  "w": "ツバメ"
+ },
+ "truguisu": {
+  "q": "Horornis diphone",
+  "w": "ウグイス"
+ },
+ "trmejiro": {
+  "q": "Zosterops japonicus",
+  "w": "メジロ"
+ },
+ "trhiyodori": {
+  "q": "Hypsipetes amaurotis",
+  "w": "ヒヨドリ"
+ },
+ "trmukudori": {
+  "q": "Spodiopsar cineraceus",
+  "w": "ムクドリ"
+ },
+ "trkamo": {
+  "q": "Anas zonorhyncha",
+  "w": "カモ"
+ },
+ "trhakuchou": {
+  "q": "Cygnus cygnus Japan lake",
+  "w": "白鳥"
+ },
+ "trtsuru": {
+  "q": "Grus japonensis Hokkaido",
+  "w": "ツル"
+ },
+ "trsagi": {
+  "q": "Egretta garzetta",
+  "w": "サギ"
+ },
+ "trkawasemi": {
+  "q": "Alcedo atthis",
+  "w": "カワセミ"
+ },
+ "trfukurou": {
+  "q": "Strix uralensis",
+  "w": "フクロウ"
+ },
+ "trtaka": {
+  "q": "Accipiter gentilis",
+  "w": "タカ"
+ },
+ "trwashi": {
+  "q": "Haliaeetus pelagicus",
+  "w": "ワシ"
+ },
+ "trtonbi": {
+  "q": "Milvus migrans Japan",
+  "w": "トンビ"
+ },
+ "trkamome": {
+  "q": "Larus canus",
+  "w": "カモメ"
+ },
+ "trkiji": {
+  "q": "Phasianus versicolor",
+  "w": "キジ"
+ },
+ "trniwatori": {
+  "q": "Gallus gallus domesticus rooster hen",
+  "w": "ニワトリ"
+ },
+ "trhiyoko": {
+  "q": "Gallus gallus domesticus chick",
+  "w": "ひよこ"
+ },
+ "trahiru": {
+  "q": "American Pekin duck",
+  "w": "アヒル"
+ },
+ "seairuka": {
+  "q": "Tursiops truncatus",
+  "w": "イルカ"
+ },
+ "seakujira": {
+  "q": "Megaptera novaeangliae",
+  "w": "クジラ"
+ },
+ "seashachi": {
+  "q": "Orcinus orca",
+  "w": "シャチ"
+ },
+ "seasame": {
+  "q": "Carcharhinus melanopterus",
+  "w": "サメ"
+ },
+ "seajinbeezame": {
+  "q": "Rhincodon typus",
+  "w": "ジンベエザメ"
+ },
+ "seaei": {
+  "q": "stingray underside aquarium",
+  "w": "エイ"
+ },
+ "seamanbou": {
+  "q": "Mola mola",
+  "w": "マンボウ"
+ },
+ "seakurage": {
+  "q": "Aurelia aurita",
+  "w": "クラゲ"
+ },
+ "seaumigame": {
+  "q": "Chelonia mydas",
+  "w": "ウミガメ"
+ },
+ "seaazarashi": {
+  "q": "Phoca largha",
+  "w": "アザラシ"
+ },
+ "seaashika": {
+  "q": "Zalophus californianus",
+  "w": "アシカ"
+ },
+ "searakko": {
+  "q": "Enhydra lutris",
+  "w": "ラッコ"
+ },
+ "seatako": {
+  "q": "Octopus vulgaris",
+  "w": "タコ"
+ },
+ "seaika": {
+  "q": "Todarodes pacificus",
+  "w": "イカ"
+ },
+ "seakani": {
+  "q": "Chionoecetes opilio",
+  "w": "カニ"
+ },
+ "seaebi": {
+  "q": "Marsupenaeus japonicus",
+  "w": "エビ"
+ },
+ "seayadokari": {
+  "q": "Paguroidea hermit crab shell",
+  "w": "ヤドカリ"
+ },
+ "seahitode": {
+  "q": "Patiria pectinifera",
+  "w": "ヒトデ"
+ },
+ "seauni": {
+  "q": "Mesocentrotus nudus sea urchin",
+  "w": "ウニ"
+ },
+ "seanamako": {
+  "q": "Apostichopus japonicus",
+  "w": "ナマコ"
+ },
+ "seasango": {
+  "q": "coral reef Okinawa",
+  "w": "サンゴ"
+ },
+ "seakumanomi": {
+  "q": "Amphiprion ocellaris",
+  "w": "クマノミ"
+ },
+ "skmaguro": {
+  "q": "Thunnus orientalis",
+  "w": "マグロ"
+ },
+ "sksake": {
+  "q": "Oncorhynchus keta",
+  "w": "サケ"
+ },
+ "sksaba": {
+  "q": "Scomber japonicus",
+  "w": "サバ"
+ },
+ "skaji": {
+  "q": "Trachurus japonicus",
+  "w": "アジ"
+ },
+ "skiwashi": {
+  "q": "Sardinops melanostictus",
+  "w": "イワシ"
+ },
+ "sktai": {
+  "q": "Pagrus major",
+  "w": "タイ"
+ },
+ "skburi": {
+  "q": "Seriola quinqueradiata",
+  "w": "ブリ"
+ },
+ "skkatsuo": {
+  "q": "Katsuwonus pelamis",
+  "w": "カツオ"
+ },
+ "skunagi": {
+  "q": "unagi kabayaki",
+  "w": "ウナギ"
+ },
+ "skanago": {
+  "q": "anago sushi",
+  "w": "アナゴ"
+ },
+ "skhirame": {
+  "q": "Paralichthys olivaceus",
+  "w": "ヒラメ"
+ },
+ "skkarei": {
+  "q": "righteye flounder Pleuronectidae",
+  "w": "カレイ"
+ },
+ "sktara": {
+  "q": "Gadus macrocephalus",
+  "w": "タラ"
+ },
+ "skfugu": {
+  "q": "Takifugu rubripes",
+  "w": "フグ"
+ },
+ "skayu": {
+  "q": "Plecoglossus altivelis",
+  "w": "アユ"
+ },
+ "skhokke": {
+  "q": "Pleurogrammus azonus",
+  "w": "ホッケ"
+ },
+ "skshishamo": {
+  "q": "shishamo grilled",
+  "w": "シシャモ"
+ },
+ "skikura": {
+  "q": "ikura salmon roe",
+  "w": "イクラ"
+ },
+ "sktarako": {
+  "q": "tarako pollock roe",
+  "w": "たらこ"
+ },
+ "skhotate": {
+  "q": "Mizuhopecten yessoensis",
+  "w": "ホタテ"
+ },
+ "skasari": {
+  "q": "Ruditapes philippinarum",
+  "w": "アサリ"
+ },
+ "skshijimi": {
+  "q": "Corbicula japonica",
+  "w": "シジミ"
  }
 }
