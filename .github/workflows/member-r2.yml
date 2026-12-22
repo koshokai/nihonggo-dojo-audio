@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: verify / copy / purge / signtest / fndiag / usage
+        description: verify / copy / purge / signtest / fndiag / usage / status
         default: verify
         required: true
 permissions:
@@ -41,7 +41,7 @@ jobs:
           CHROME: /usr/bin/google-chrome
         run: cd src/tools && npm i -s --no-save aws4fetch@1.0.20 playwright-core@1.49.1 >/dev/null && node r2_sign_test.mjs
       - name: Run
-        if: inputs.mode != 'signtest' && inputs.mode != 'fndiag' && inputs.mode != 'usage'
+        if: inputs.mode != 'signtest' && inputs.mode != 'fndiag' && inputs.mode != 'usage' && inputs.mode != 'status'
         env:
           SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
@@ -57,3 +57,9 @@ jobs:
           SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: cd src/tools && PYTHONDONTWRITEBYTECODE=1 python3 sb_usage.py
+      - name: Status
+        if: inputs.mode == 'status'
+        env:
+          SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: cd src/tools && PYTHONDONTWRITEBYTECODE=1 python3 sb_status.py
