@@ -44,7 +44,7 @@ jobs:
       - name: Install Kokoro
         run: |
           sudo apt-get update -q && sudo apt-get install -yq espeak-ng ffmpeg
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" "misaki[zh]" soundfile numpy
       - name: Samples
         run: |

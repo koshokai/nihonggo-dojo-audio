@@ -62,7 +62,7 @@ jobs:
         timeout-minutes: 20
         run: |
           sudo apt-get update -q && sudo apt-get install -yq espeak-ng ffmpeg
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" "misaki[zh]" soundfile numpy
           if [ "${{ inputs.mode }}" = retake ]; then pip install -q torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q funasr modelscope pypinyin cn2an; fi
       - name: Generate

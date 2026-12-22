@@ -22,7 +22,7 @@ jobs:
         run: |
           docker run -d --name voicevox --log-driver none -p 50021:50021 voicevox/voicevox_engine:cpu-latest > /dev/null
           sudo apt-get update -q && sudo apt-get install -yq espeak-ng
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" soundfile numpy
       - name: English
         run: |

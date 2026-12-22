@@ -54,7 +54,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -q && sudo apt-get install -yq espeak-ng ffmpeg
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" soundfile numpy
       - name: Generate
         run: EN_AUDIO_DIR=$GITHUB_WORKSPACE/site KOKORO_FORCE=${{ inputs.force && '1' || '' }} python3 src/tools/gen_audio_kokoro.py text --shard ${{ matrix.shard }} --shards 8
@@ -89,7 +89,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get update -q && sudo apt-get install -yq espeak-ng ffmpeg
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q "kokoro>=0.9" soundfile numpy
       - name: Generate
         run: EN_AUDIO_DIR=$GITHUB_WORKSPACE/site KOKORO_FORCE=${{ inputs.force && '1' || '' }} python3 src/tools/gen_audio_kokoro.py listen
