@@ -25,7 +25,8 @@ cred = json.loads(CF.read_text(encoding='utf-8')) if CF.exists() else {}
 # 看过之后觉得不对、删掉的照片（File: 标题）：以后不再选它们
 RJ = ROOT / 'names' / 'reject.json'
 REJECT = set(json.loads(RJ.read_text(encoding='utf-8'))) if RJ.exists() else set()
-OK_LIC = re.compile(r'^(CC0|CC BY(-SA)? [1-4]\.0|CC BY(-SA)? [1-4]\.0 \w+|Public domain|PD.*)$', re.I)
+OK_LIC = re.compile(r'^(CC0|CC BY(-SA)? [1-4]\.[05]|CC BY(-SA)? [1-4]\.[05] \w+|Public domain|PD.*)$', re.I)
+WHY = []   # 最近一次 info() 里没通过的照片和原因（没找到照片时打印出来，方便换条目或搜索词）
 
 
 _last, _gap = {}, {}
@@ -76,14 +77,17 @@ def api(params):
 def info(titles):
     d = api({'action': 'query', 'titles': '|'.join(titles), 'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime', 'iiurlwidth': 960})   # 用标准尺寸 960（有缓存），下载后再缩成 720；非标准尺寸要现场生成，容易被 429
     out = {}
+    WHY[:] = [] if d else ['请求失败']
     for p in d.get('query', {}).get('pages', []):
         ii = (p.get('imageinfo') or [None])[0]
         if not ii or ii.get('mime') not in ('image/jpeg', 'image/png', 'image/webp'):
+            WHY.append(f"{p.get('title')}: {ii.get('mime') if ii else '没有这个文件'}")
             continue
         m = ii.get('extmetadata', {})
         lic = m.get('LicenseShortName', {}).get('value', '')
         by = re.sub(r'<[^>]+>', '', m.get('Artist', {}).get('value', '')).strip() or 'Wikimedia Commons'
         if not OK_LIC.match(lic) or ii.get('width', 0) < 500:
+            WHY.append(f"{p.get('title')}: {lic or '没有授权信息'} {ii.get('width', 0)}px")
             continue
         # 缩略图地址现在是 thumb.wikimedia.org，换成 upload.wikimedia.org（同样的路径），去掉 ?utm_… 参数
         thumb = re.sub(r'^https://thumb\.wikimedia\.org/', 'https://upload.wikimedia.org/', ii['thumburl'].split('?')[0])
@@ -134,7 +138,7 @@ for id_, o in Q.items():
     # 搜索结果的顺序里第一张能用的（横图优先）
     pick = next((t for t in cands if t in ok and ok[t]['w'] >= ok[t]['h']), None) or next((t for t in cands if t in ok), None)
     if not pick:
-        print('  没找到能用的照片')
+        print('  没找到能用的照片', f'（候选 {len(cands)} 张）', '；'.join(WHY[:4]))
         if id_ in cred and cred[id_].get('key') != key:   # 换了搜索词却没找到：旧照片不对，删掉
             del cred[id_]; (OUT / f'{id_}.webp').unlink(missing_ok=True)
             CF.write_text(json.dumps(cred, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')

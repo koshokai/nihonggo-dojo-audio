@@ -3860,7 +3860,7 @@
  "pthamusutaa": {
   "q": "Syrian hamster pet",
   "w": "ハムスター",
-  "wp": "Golden hamster"
+  "wp": "Hamster"
  },
  "ptinko": {
   "q": "budgerigar Melopsittacus undulatus",
@@ -3890,12 +3890,11 @@
  "ptkubiwa": {
   "q": "dog collar",
   "w": "首輪",
-  "wp": "Dog collar"
+  "wp": "Collar (animal)"
  },
  "ptriido": {
-  "q": "dog leash walking",
-  "w": "リード",
-  "wp": "Leash"
+  "q": "dog walking on leash",
+  "w": "リード"
  },
  "ptesa": {
   "q": "dry pet food bowl",
@@ -4150,7 +4149,7 @@
  "mschou": {
   "q": "Pieris rapae butterfly flower",
   "w": "チョウ",
-  "wp": "Pieris rapae"
+  "wp": "ja:モンシロチョウ"
  },
  "msga": {
   "q": "moth insect resting closeup",
@@ -4170,7 +4169,7 @@
  "mshotaru": {
   "q": "Luciola cruciata firefly",
   "w": "ホタル",
-  "wp": "Firefly"
+  "wp": "ja:ゲンジボタル"
  },
  "mskamakiri": {
   "q": "Tenodera aridifolia mantis",
@@ -4220,7 +4219,7 @@
  "msgokiburi": {
   "q": "Periplaneta fuliginosa cockroach",
   "w": "ゴキブリ",
-  "wp": "Cockroach"
+  "wp": "American cockroach"
  },
  "mskumo": {
   "q": "Trichonephila clavata spider web",
@@ -4245,7 +4244,7 @@
  "msnamekuji": {
   "q": "slug gastropod closeup leaf",
   "w": "ナメクジ",
-  "wp": "Slug"
+  "wp": "ja:ナメクジ"
  },
  "mskamemushi": {
   "q": "Halyomorpha halys",
@@ -4315,7 +4314,7 @@
  "nknikukyuu": {
   "q": "cat paw pads",
   "w": "肉球",
-  "wp": "Paw"
+  "wp": "ja:肉球"
  },
  "nkhige": {
   "q": "cat whiskers closeup",
@@ -4345,7 +4344,7 @@
  "nkhane": {
   "q": "bird feather",
   "w": "羽",
-  "wp": "Feather"
+  "wp": "ja:羽毛"
  },
  "nkuroko": {
   "q": "fish scales closeup",
@@ -4355,7 +4354,7 @@
  "nkkoura": {
   "q": "turtle carapace basking",
   "w": "甲羅",
-  "wp": "Carapace"
+  "wp": "Turtle shell"
  },
  "nktoumin": {
   "q": "hibernating dormouse",
@@ -4438,7 +4437,7 @@
   "wp": "Watering can"
  },
  "egmizuyari": {
-  "q": "watering plants garden",
+  "q": "watering plants watering can garden",
   "w": "水やり"
  },
  "eghiryou": {
@@ -4464,12 +4463,12 @@
  "egtanikushokubutsu": {
   "q": "Echeveria succulent pot",
   "w": "多肉植物",
-  "wp": "Succulent plant"
+  "wp": "Echeveria"
  },
  "egsaboten": {
   "q": "cactus in pot",
   "w": "サボテン",
-  "wp": "Cactus"
+  "wp": "Echinocactus grusonii"
  },
  "egkateisaien": {
   "q": "vegetable garden backyard tomatoes",
@@ -4504,7 +4503,7 @@
  "hnbara": {
   "q": "red rose flower",
   "w": "バラ",
-  "wp": "Rose"
+  "wp": "Garden roses"
  },
  "hnyuri": {
   "q": "Lilium white lily flower",
@@ -4634,7 +4633,7 @@
  "treyashi": {
   "q": "palm trees coast Miyazaki",
   "w": "ヤシ",
-  "wp": "Coconut"
+  "wp": "Arecaceae"
  },
  "tremiki": {
   "q": "tree trunk bark",
@@ -4657,7 +4656,7 @@
   "wp": "Tree stump"
  },
  "trekokage": {
-  "q": "shade under tree park",
+  "q": "shade under large tree park bench",
   "w": "木陰"
  },
  "trenamiki": {
@@ -4708,7 +4707,7 @@
  "knshimeji": {
   "q": "Hypsizygus tessellatus buna shimeji",
   "w": "しめじ",
-  "wp": "Shimeji"
+  "wp": "ja:ブナシメジ"
  },
  "knmaitake": {
   "q": "Grifola frondosa maitake",
@@ -4733,7 +4732,7 @@
  "knkikurage": {
   "q": "Auricularia wood ear mushroom",
   "w": "きくらげ",
-  "wp": "ja:キクラゲ"
+  "wp": "Auricularia auricula-judae"
  },
  "kntakenoko": {
   "q": "bamboo shoots takenoko",
@@ -4753,32 +4752,32 @@
  "knfukinotou": {
   "q": "Petasites japonicus flower bud fukinoto",
   "w": "ふきのとう",
-  "wp": "Petasites japonicus"
+  "wp": "ja:フキ"
  },
  "kntaranome": {
   "q": "Aralia elata shoots taranome",
   "w": "たらの芽",
-  "wp": "Aralia elata"
+  "wp": "ja:タラノキ"
  },
  "knmyouga": {
   "q": "Zingiber mioga buds myoga",
   "w": "みょうが",
-  "wp": "Myoga"
+  "wp": "ja:ミョウガ"
  },
  "knooba": {
   "q": "green shiso leaves Perilla frutescens",
   "w": "大葉",
-  "wp": "Shiso"
+  "wp": "ja:シソ"
  },
  "knmitsuba": {
   "q": "Cryptotaenia japonica mitsuba",
   "w": "三つ葉",
-  "wp": "Cryptotaenia japonica"
+  "wp": "ja:ミツバ"
  },
  "knwasabi": {
   "q": "wasabi rhizome Eutrema japonicum",
   "w": "わさび",
-  "wp": "Wasabi"
+  "wp": "ja:ワサビ"
  },
  "knsanshou": {
   "q": "Zanthoxylum piperitum sansho",
@@ -4848,7 +4847,7 @@
  "vgkomatsuna": {
   "q": "komatsuna",
   "w": "小松菜",
-  "wp": "Komatsuna"
+  "wp": "ja:コマツナ"
  },
  "vgnaganegi": {
   "q": "Welsh onion negi",
@@ -4881,9 +4880,8 @@
   "wp": "Kabocha"
  },
  "vggobou": {
-  "q": "gobo burdock root",
-  "w": "ごぼう",
-  "wp": "ja:ゴボウ"
+  "q": "burdock root gobo vegetable",
+  "w": "ごぼう"
  },
  "vgrenkon": {
   "q": "lotus root renkon",
@@ -4903,7 +4901,7 @@
  "vgshouga": {
   "q": "ginger root",
   "w": "しょうが",
-  "wp": "Ginger"
+  "wp": "ja:ショウガ"
  },
  "vgninniku": {
   "q": "garlic bulbs",
@@ -4928,7 +4926,7 @@
  "frmomo": {
   "q": "Japanese white peach fruit",
   "w": "桃",
-  "wp": "Peach"
+  "wp": "ja:モモ"
  },
  "frnashi": {
   "q": "Pyrus pyrifolia nashi pear",
@@ -4968,7 +4966,7 @@
  "frkiui": {
   "q": "kiwifruit",
   "w": "キウイ",
-  "wp": "Kiwifruit"
+  "wp": "ja:キウイフルーツ"
  },
  "frbanana": {
   "q": "bananas",
@@ -4993,7 +4991,7 @@
  "frichijiku": {
   "q": "fig fruit Ficus carica",
   "w": "いちじく",
-  "wp": "Fig"
+  "wp": "ja:イチジク"
  },
  "frburuuberii": {
   "q": "blueberries",
@@ -5253,7 +5251,7 @@
  "sksake": {
   "q": "Oncorhynchus keta",
   "w": "サケ",
-  "wp": "Chum salmon"
+  "wp": "ja:サケ"
  },
  "sksaba": {
   "q": "Scomber japonicus",
@@ -5338,7 +5336,7 @@
  "sktarako": {
   "q": "tarako pollock roe",
   "w": "たらこ",
-  "wp": "Pollock roe"
+  "wp": "ja:たらこ"
  },
  "skhotate": {
   "q": "Mizuhopecten yessoensis",
