@@ -1,5 +1,6 @@
-"""「这个日语叫什么？」的照片：按 names/queries.json（{id: {q: 搜索词, w: 日语词, file?: 指定的 File: 名}}）
-在 Wikimedia Commons 找一张自由授权的照片，缩成 720px 宽的 webp 存到 names/img/<id>.webp，
+"""「这个日语叫什么？」的照片：按 names/queries.json（{id: {q: 搜索词, w: 日语词, wp?: 维基百科条目名, file?: 指定的 File: 名}}）
+在 Wikimedia Commons 找一张自由授权的照片（有 wp 就先用那个条目的首图：动物、植物这些词，条目首图最有代表性；
+wp 写英语版条目名，别的语言写「ja:条目名」；首图不能用再按 q 搜），缩成 720px 宽的 webp 存到 names/img/<id>.webp，
 出处和授权写进 names/img/credits.json。已经下载过、搜索词和指定文件都没变的跳过。
 names-img.yml 调用：python3 tools/names_img.py"""
 import io
@@ -95,6 +96,14 @@ def search(q):
     return [r['title'] for r in d.get('query', {}).get('search', [])]
 
 
+def lead_image(wp):
+    lang, title = wp.split(':', 1) if re.match(r'^[a-z]{2,3}:', wp) else ('en', wp)
+    d = get(f'https://{lang}.wikipedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'prop': 'pageimages', 'piprop': 'name', 'redirects': 1, 'titles': title, 'format': 'json', 'formatversion': 2}))
+    pages = (json.loads(d) if d else {}).get('query', {}).get('pages', [])
+    name = pages[0].get('pageimage') if pages else None
+    return 'File:' + name.replace('_', ' ') if name else None
+
+
 changed = 0
 for id_, o in Q.items():
     if BUDGET and time.time() > STOP:
@@ -106,18 +115,22 @@ for id_, o in Q.items():
             CF.write_text(json.dumps(cred, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
             changed += 1
         continue
-    key = o.get('file') or o['q']
+    key = o.get('file') or ('wp:' + o['wp'] if o.get('wp') else o['q'])
     if (OUT / f'{id_}.webp').exists() and cred.get(id_, {}).get('key') == key and cred[id_].get('file') not in REJECT:
         continue
     print(id_, key)
+    # 别的词已经用了的照片不再选（例如两个过年的词搜到同一张）
+    taken = {v.get('file') for k, v in cred.items() if k != id_}
+    cands, ok = [], {}
     if o.get('file'):
         cands = [o['file'] if o['file'].startswith('File:') else 'File:' + o['file']]
-    else:
-        cands = search(o['q']) or search(o['w'])
-        # 别的词已经用了的照片不再选（例如两个过年的词搜到同一张）
-        taken = {v.get('file') for k, v in cred.items() if k != id_}
-        cands = [t for t in cands if t not in taken and t not in REJECT]
+    elif o.get('wp'):
+        t = lead_image(o['wp'])
+        cands = [t] if t and t not in taken and t not in REJECT else []
     ok = info(cands[:12]) if cands else {}
+    if not ok and not o.get('file'):
+        cands = [t for t in (search(o['q']) or search(o['w'])) if t not in taken and t not in REJECT]
+        ok = info(cands[:12]) if cands else {}
     # 搜索结果的顺序里第一张能用的（横图优先）
     pick = next((t for t in cands if t in ok and ok[t]['w'] >= ok[t]['h']), None) or next((t for t in cands if t in ok), None)
     if not pick:

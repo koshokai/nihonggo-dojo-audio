@@ -3813,355 +3813,443 @@
  },
  "ptinu": {
   "q": "domestic dog portrait",
-  "w": "犬"
+  "w": "犬",
+  "wp": "Dog"
  },
  "ptneko": {
   "q": "domestic cat portrait",
-  "w": "猫"
+  "w": "猫",
+  "wp": "Cat"
  },
  "ptkoinu": {
   "q": "puppy",
-  "w": "子犬"
+  "w": "子犬",
+  "wp": "Puppy"
  },
  "ptkoneko": {
   "q": "kitten",
-  "w": "子猫"
+  "w": "子猫",
+  "wp": "Kitten"
  },
  "ptshibainu": {
   "q": "Shiba Inu dog",
-  "w": "柴犬"
+  "w": "柴犬",
+  "wp": "Shiba Inu"
  },
  "ptmikeneko": {
   "q": "calico cat",
-  "w": "三毛猫"
+  "w": "三毛猫",
+  "wp": "Calico cat"
  },
  "ptnoraneko": {
   "q": "stray cat Japan street",
-  "w": "野良猫"
+  "w": "野良猫",
+  "wp": "Feral cat"
  },
  "ptusagi": {
   "q": "domestic rabbit",
-  "w": "うさぎ"
+  "w": "うさぎ",
+  "wp": "Domestic rabbit"
  },
  "pthamusutaa": {
   "q": "Syrian hamster pet",
-  "w": "ハムスター"
+  "w": "ハムスター",
+  "wp": "Golden hamster"
  },
  "ptinko": {
   "q": "budgerigar Melopsittacus undulatus",
-  "w": "インコ"
+  "w": "インコ",
+  "wp": "Budgerigar"
  },
  "ptkingyo": {
   "q": "goldfish Carassius auratus aquarium",
-  "w": "金魚"
+  "w": "金魚",
+  "wp": "Goldfish"
  },
  "ptmedaka": {
   "q": "Oryzias latipes medaka",
-  "w": "メダカ"
+  "w": "メダカ",
+  "wp": "Japanese rice fish"
  },
  "ptkame": {
   "q": "Japanese pond turtle Mauremys japonica",
-  "w": "亀"
+  "w": "亀",
+  "wp": "Japanese pond turtle"
  },
  "ptnettaigyo": {
   "q": "tropical fish aquarium neon tetra",
-  "w": "熱帯魚"
+  "w": "熱帯魚",
+  "wp": "Neon tetra"
  },
  "ptkubiwa": {
   "q": "dog collar",
-  "w": "首輪"
+  "w": "首輪",
+  "wp": "Dog collar"
  },
  "ptriido": {
   "q": "dog leash walking",
-  "w": "リード"
+  "w": "リード",
+  "wp": "Leash"
  },
  "ptesa": {
   "q": "dry pet food bowl",
-  "w": "餌"
+  "w": "餌",
+  "wp": "Pet food"
  },
  "ptnekosuna": {
   "q": "cat litter box",
-  "w": "猫砂"
+  "w": "猫砂",
+  "wp": "Litter box"
  },
  "pttsumetogi": {
   "q": "cat scratching post",
-  "w": "爪とぎ"
+  "w": "爪とぎ",
+  "wp": "Scratching post"
  },
  "ptdoubutsubyouin": {
   "q": "veterinary clinic Japan",
-  "w": "動物病院"
+  "w": "動物病院",
+  "wp": "ja:動物病院"
  },
  "ptpettoshoppu": {
   "q": "pet shop Japan",
-  "w": "ペットショップ"
+  "w": "ペットショップ",
+  "wp": "Pet store"
  },
  "pthogoneko": {
   "q": "cat animal shelter adoption",
-  "w": "保護猫"
+  "w": "保護猫",
+  "wp": "Animal shelter"
  },
  "zoraion": {
   "q": "lion Panthera leo male",
-  "w": "ライオン"
+  "w": "ライオン",
+  "wp": "Lion"
  },
  "zotora": {
   "q": "tiger Panthera tigris",
-  "w": "トラ"
+  "w": "トラ",
+  "wp": "Tiger"
  },
  "zozou": {
   "q": "elephant Elephas maximus",
-  "w": "ゾウ"
+  "w": "ゾウ",
+  "wp": "Asian elephant"
  },
  "zokirin": {
   "q": "giraffe",
-  "w": "キリン"
+  "w": "キリン",
+  "wp": "Giraffe"
  },
  "zokaba": {
   "q": "hippopotamus",
-  "w": "カバ"
+  "w": "カバ",
+  "wp": "Hippopotamus"
  },
  "zosai": {
   "q": "rhinoceros",
-  "w": "サイ"
+  "w": "サイ",
+  "wp": "White rhinoceros"
  },
  "zoshimauma": {
   "q": "zebra Equus quagga",
-  "w": "シマウマ"
+  "w": "シマウマ",
+  "wp": "Plains zebra"
  },
  "zopanda": {
   "q": "giant panda eating bamboo",
-  "w": "パンダ"
+  "w": "パンダ",
+  "wp": "Giant panda"
  },
  "zoressaapanda": {
   "q": "red panda Ailurus fulgens",
-  "w": "レッサーパンダ"
+  "w": "レッサーパンダ",
+  "wp": "Red panda"
  },
  "zokoara": {
   "q": "koala Phascolarctos cinereus",
-  "w": "コアラ"
+  "w": "コアラ",
+  "wp": "Koala"
  },
  "zokangaruu": {
   "q": "red kangaroo",
-  "w": "カンガルー"
+  "w": "カンガルー",
+  "wp": "Red kangaroo"
  },
  "zogorira": {
   "q": "western lowland gorilla",
-  "w": "ゴリラ"
+  "w": "ゴリラ",
+  "wp": "Western lowland gorilla"
  },
  "zochinpanjii": {
   "q": "chimpanzee Pan troglodytes",
-  "w": "チンパンジー"
+  "w": "チンパンジー",
+  "wp": "Chimpanzee"
  },
  "zopengin": {
   "q": "Humboldt penguin",
-  "w": "ペンギン"
+  "w": "ペンギン",
+  "wp": "Humboldt penguin"
  },
  "zohokkyokuguma": {
   "q": "polar bear Ursus maritimus",
-  "w": "ホッキョクグマ"
+  "w": "ホッキョクグマ",
+  "wp": "Polar bear"
  },
  "zoookami": {
   "q": "gray wolf Canis lupus",
-  "w": "オオカミ"
+  "w": "オオカミ",
+  "wp": "Wolf"
  },
  "zorakuda": {
   "q": "camel Tottori sand dunes",
-  "w": "ラクダ"
+  "w": "ラクダ",
+  "wp": "Dromedary"
  },
  "zochiitaa": {
   "q": "cheetah Acinonyx jubatus",
-  "w": "チーター"
+  "w": "チーター",
+  "wp": "Cheetah"
  },
  "zowani": {
   "q": "crocodile Crocodylus",
-  "w": "ワニ"
+  "w": "ワニ",
+  "wp": "Nile crocodile"
  },
  "zohebi": {
   "q": "Elaphe climacophora snake",
-  "w": "ヘビ"
+  "w": "ヘビ",
+  "wp": "Japanese rat snake"
  },
  "zokapibara": {
   "q": "capybara hot spring Japan",
-  "w": "カピバラ"
+  "w": "カピバラ",
+  "wp": "Capybara"
  },
  "zofuramingo": {
   "q": "flamingo Phoenicopterus",
-  "w": "フラミンゴ"
+  "w": "フラミンゴ",
+  "wp": "Flamingo"
  },
  "ystanuki": {
   "q": "Nyctereutes viverrinus",
-  "w": "タヌキ"
+  "w": "タヌキ",
+  "wp": "Japanese raccoon dog"
  },
  "yskitsune": {
   "q": "Ezo red fox Hokkaido",
-  "w": "キツネ"
+  "w": "キツネ",
+  "wp": "Red fox"
  },
  "ysinoshishi": {
   "q": "Sus scrofa leucomystax",
-  "w": "イノシシ"
+  "w": "イノシシ",
+  "wp": "Wild boar"
  },
  "yskuma": {
   "q": "Asian black bear Ursus thibetanus",
-  "w": "クマ"
+  "w": "クマ",
+  "wp": "Asian black bear"
  },
  "yssaru": {
   "q": "Japanese macaque Macaca fuscata",
-  "w": "サル"
+  "w": "サル",
+  "wp": "Japanese macaque"
  },
  "yskamoshika": {
   "q": "Capricornis crispus",
-  "w": "カモシカ"
+  "w": "カモシカ",
+  "wp": "Japanese serow"
  },
  "ysrisu": {
   "q": "Sciurus lis Japanese squirrel",
-  "w": "リス"
+  "w": "リス",
+  "wp": "Japanese squirrel"
  },
  "ysmusasabi": {
   "q": "Petaurista leucogenys",
-  "w": "ムササビ"
+  "w": "ムササビ",
+  "wp": "Japanese giant flying squirrel"
  },
  "ysitachi": {
   "q": "Mustela itatsi",
-  "w": "イタチ"
+  "w": "イタチ",
+  "wp": "Japanese weasel"
  },
  "yshakubishin": {
   "q": "Paguma larvata",
-  "w": "ハクビシン"
+  "w": "ハクビシン",
+  "wp": "Masked palm civet"
  },
  "ysmogura": {
   "q": "European mole Talpa europaea",
-  "w": "モグラ"
+  "w": "モグラ",
+  "wp": "European mole"
  },
  "yskoumori": {
   "q": "Pipistrellus bat",
-  "w": "コウモリ"
+  "w": "コウモリ",
+  "wp": "Japanese house bat"
  },
  "ysnezumi": {
   "q": "house mouse Mus musculus",
-  "w": "ネズミ"
+  "w": "ネズミ",
+  "wp": "House mouse"
  },
  "yskaeru": {
   "q": "Japanese tree frog Dryophytes japonicus",
-  "w": "カエル"
+  "w": "カエル",
+  "wp": "Japanese tree frog"
  },
  "ystokage": {
   "q": "Plestiodon japonicus",
-  "w": "トカゲ"
+  "w": "トカゲ",
+  "wp": "Plestiodon japonicus"
  },
  "ysyamori": {
   "q": "Gekko japonicus",
-  "w": "ヤモリ"
+  "w": "ヤモリ",
+  "wp": "Gekko japonicus"
  },
  "ysushi": {
   "q": "Holstein cow pasture",
-  "w": "牛"
+  "w": "牛",
+  "wp": "Holstein Friesian"
  },
  "ysuma": {
   "q": "horse pasture",
-  "w": "馬"
+  "w": "馬",
+  "wp": "Horse"
  },
  "ysbuta": {
   "q": "domestic pig farm",
-  "w": "豚"
+  "w": "豚",
+  "wp": "Pig"
  },
  "yshitsuji": {
   "q": "sheep pasture",
-  "w": "羊"
+  "w": "羊",
+  "wp": "Sheep"
  },
  "ysyagi": {
   "q": "domestic goat",
-  "w": "ヤギ"
+  "w": "ヤギ",
+  "wp": "Goat"
  },
  "ysroba": {
   "q": "donkey",
-  "w": "ロバ"
+  "w": "ロバ",
+  "wp": "Donkey"
  },
  "mschou": {
   "q": "Pieris rapae butterfly flower",
-  "w": "チョウ"
+  "w": "チョウ",
+  "wp": "Pieris rapae"
  },
  "msga": {
   "q": "moth insect resting closeup",
-  "w": "ガ"
+  "w": "ガ",
+  "wp": "Moth"
  },
  "mskabutomushi": {
   "q": "Trypoxylus dichotomus",
-  "w": "カブトムシ"
+  "w": "カブトムシ",
+  "wp": "Japanese rhinoceros beetle"
  },
  "mskuwagata": {
   "q": "Lucanus maculifemoratus stag beetle",
-  "w": "クワガタ"
+  "w": "クワガタ",
+  "wp": "Stag beetle"
  },
  "mshotaru": {
   "q": "Luciola cruciata firefly",
-  "w": "ホタル"
+  "w": "ホタル",
+  "wp": "Firefly"
  },
  "mskamakiri": {
   "q": "Tenodera aridifolia mantis",
-  "w": "カマキリ"
+  "w": "カマキリ",
+  "wp": "Mantis"
  },
  "msbatta": {
   "q": "Locusta migratoria grasshopper",
-  "w": "バッタ"
+  "w": "バッタ",
+  "wp": "Grasshopper"
  },
  "mskoorogi": {
   "q": "Teleogryllus emma cricket",
-  "w": "コオロギ"
+  "w": "コオロギ",
+  "wp": "Cricket (insect)"
  },
  "mstentoumushi": {
   "q": "Coccinella septempunctata",
-  "w": "テントウムシ"
+  "w": "テントウムシ",
+  "wp": "Coccinella septempunctata"
  },
  "msari": {
   "q": "Formica japonica ant",
-  "w": "アリ"
+  "w": "アリ",
+  "wp": "Ant"
  },
  "msmitsubachi": {
   "q": "Apis cerana japonica honeybee flower",
-  "w": "ミツバチ"
+  "w": "ミツバチ",
+  "wp": "Western honey bee"
  },
  "mssuzumebachi": {
   "q": "Vespa mandarinia hornet",
-  "w": "スズメバチ"
+  "w": "スズメバチ",
+  "wp": "Asian giant hornet"
  },
  "mska": {
   "q": "Aedes albopictus mosquito",
-  "w": "蚊"
+  "w": "蚊",
+  "wp": "Mosquito"
  },
  "mshae": {
   "q": "Musca domestica housefly",
-  "w": "ハエ"
+  "w": "ハエ",
+  "wp": "Housefly"
  },
  "msgokiburi": {
   "q": "Periplaneta fuliginosa cockroach",
-  "w": "ゴキブリ"
+  "w": "ゴキブリ",
+  "wp": "Cockroach"
  },
  "mskumo": {
   "q": "Trichonephila clavata spider web",
-  "w": "クモ"
+  "w": "クモ",
+  "wp": "Spider"
  },
  "msmukade": {
   "q": "Scolopendra subspinipes mutilans",
-  "w": "ムカデ"
+  "w": "ムカデ",
+  "wp": "Centipede"
  },
  "msdangomushi": {
   "q": "Armadillidium vulgare",
-  "w": "ダンゴムシ"
+  "w": "ダンゴムシ",
+  "wp": "Armadillidium vulgare"
  },
  "mskatatsumuri": {
   "q": "Euhadra snail leaf",
-  "w": "カタツムリ"
+  "w": "カタツムリ",
+  "wp": "Snail"
  },
  "msnamekuji": {
   "q": "slug gastropod closeup leaf",
-  "w": "ナメクジ"
+  "w": "ナメクジ",
+  "wp": "Slug"
  },
  "mskamemushi": {
   "q": "Halyomorpha halys",
-  "w": "カメムシ"
+  "w": "カメムシ",
+  "wp": "Brown marmorated stink bug"
  },
  "msmushisasare": {
   "q": "mosquito bite skin",
-  "w": "虫刺され"
+  "w": "虫刺され",
+  "wp": "Insect bites and stings"
  },
  "nkwanwan": {
   "q": "dog barking",
@@ -4215,43 +4303,53 @@
  },
  "nkshippo": {
   "q": "dog wagging tail",
-  "w": "しっぽ"
+  "w": "しっぽ",
+  "wp": "Tail"
  },
  "nknikukyuu": {
   "q": "cat paw pads",
-  "w": "肉球"
+  "w": "肉球",
+  "wp": "Paw"
  },
  "nkhige": {
   "q": "cat whiskers closeup",
-  "w": "ひげ"
+  "w": "ひげ",
+  "wp": "Whiskers"
  },
  "nktategami": {
   "q": "horse mane wind",
-  "w": "たてがみ"
+  "w": "たてがみ",
+  "wp": "Mane (horse)"
  },
  "nktsuno": {
   "q": "goat horns closeup",
-  "w": "角"
+  "w": "角",
+  "wp": "Horn (anatomy)"
  },
  "nkkiba": {
   "q": "tiger fangs yawning",
-  "w": "牙"
+  "w": "牙",
+  "wp": "Fang"
  },
  "nkkuchibashi": {
   "q": "bird beak closeup",
-  "w": "くちばし"
+  "w": "くちばし",
+  "wp": "Beak"
  },
  "nkhane": {
   "q": "bird feather",
-  "w": "羽"
+  "w": "羽",
+  "wp": "Feather"
  },
  "nkuroko": {
   "q": "fish scales closeup",
-  "w": "うろこ"
+  "w": "うろこ",
+  "wp": "Fish scale"
  },
  "nkkoura": {
   "q": "turtle carapace basking",
-  "w": "甲羅"
+  "w": "甲羅",
+  "wp": "Carapace"
  },
  "nktoumin": {
   "q": "hibernating dormouse",
@@ -4260,63 +4358,78 @@
  },
  "nkmure": {
   "q": "herd of deer Nara park",
-  "w": "群れ"
+  "w": "群れ",
+  "wp": "Herd"
  },
  "egtane": {
   "q": "vegetable seeds in hand",
-  "w": "種"
+  "w": "種",
+  "wp": "Seed"
  },
  "egme": {
   "q": "seedling sprout soil",
-  "w": "芽"
+  "w": "芽",
+  "wp": "Germination"
  },
  "egne": {
   "q": "tree roots above ground",
-  "w": "根"
+  "w": "根",
+  "wp": "Root"
  },
  "egkuki": {
   "q": "plant stem closeup",
-  "w": "茎"
+  "w": "茎",
+  "wp": "Plant stem"
  },
  "egha": {
   "q": "green leaf closeup",
-  "w": "葉"
+  "w": "葉",
+  "wp": "Leaf"
  },
  "eghanabira": {
   "q": "cherry blossom petals on water",
-  "w": "花びら"
+  "w": "花びら",
+  "wp": "Petal"
  },
  "egtsubomi": {
   "q": "rose bud",
-  "w": "つぼみ"
+  "w": "つぼみ",
+  "wp": "Bud"
  },
  "egmi": {
   "q": "persimmon tree with fruit",
-  "w": "実"
+  "w": "実",
+  "wp": "ja:カキノキ"
  },
  "egtoge": {
   "q": "rose thorns stem",
-  "w": "とげ"
+  "w": "とげ",
+  "wp": "Thorns, spines, and prickles"
  },
  "egtsuru": {
   "q": "morning glory vine climbing",
-  "w": "つる"
+  "w": "つる",
+  "wp": "Vine"
  },
  "egnae": {
   "q": "tomato seedlings in pots",
-  "w": "苗"
+  "w": "苗",
+  "wp": "Seedling"
  },
  "egkyuukon": {
   "q": "tulip bulbs",
-  "w": "球根"
+  "w": "球根",
+  "wp": "Bulb"
  },
  "eguekibachi": {
   "q": "terracotta flowerpot plant",
-  "w": "植木鉢"
+  "w": "植木鉢",
+  "wp": "Flowerpot"
  },
  "egjouro": {
   "q": "watering can garden",
-  "w": "じょうろ"
+  "w": "じょうろ",
+  "wp": "Watering can"
  },
  "egmizuyari": {
   "q": "watering plants garden",
@@ -4324,115 +4437,143 @@
  },
  "eghiryou": {
   "q": "garden fertilizer granules",
-  "w": "肥料"
+  "w": "肥料",
+  "wp": "Fertilizer"
  },
  "egzassou": {
   "q": "weeds growing garden",
-  "w": "雑草"
+  "w": "雑草",
+  "wp": "Weed"
  },
  "egkusamushiri": {
   "q": "pulling weeds by hand garden",
-  "w": "草むしり"
+  "w": "草むしり",
+  "wp": "Weed control"
  },
  "egkanyoushokubutsu": {
   "q": "Monstera deliciosa houseplant pot",
-  "w": "観葉植物"
+  "w": "観葉植物",
+  "wp": "Houseplant"
  },
  "egtanikushokubutsu": {
   "q": "Echeveria succulent pot",
-  "w": "多肉植物"
+  "w": "多肉植物",
+  "wp": "Succulent plant"
  },
  "egsaboten": {
   "q": "cactus in pot",
-  "w": "サボテン"
+  "w": "サボテン",
+  "wp": "Cactus"
  },
  "egkateisaien": {
   "q": "vegetable garden backyard tomatoes",
-  "w": "家庭菜園"
+  "w": "家庭菜園",
+  "wp": "Kitchen garden"
  },
  "hnchuurippu": {
   "q": "tulip flowers field",
-  "w": "チューリップ"
+  "w": "チューリップ",
+  "wp": "Tulip"
  },
  "hnhimawari": {
   "q": "Helianthus annuus sunflower field",
-  "w": "ひまわり"
+  "w": "ひまわり",
+  "wp": "Common sunflower"
  },
  "hnasagao": {
   "q": "Ipomoea nil flower",
-  "w": "朝顔"
+  "w": "朝顔",
+  "wp": "Ipomoea nil"
  },
  "hnajisai": {
   "q": "Hydrangea macrophylla flowers Japan",
-  "w": "紫陽花"
+  "w": "紫陽花",
+  "wp": "Hydrangea macrophylla"
  },
  "hnkiku": {
   "q": "chrysanthemum flowers",
-  "w": "菊"
+  "w": "菊",
+  "wp": "Chrysanthemum"
  },
  "hnbara": {
   "q": "red rose flower",
-  "w": "バラ"
+  "w": "バラ",
+  "wp": "Rose"
  },
  "hnyuri": {
   "q": "Lilium white lily flower",
-  "w": "ユリ"
+  "w": "ユリ",
+  "wp": "Lilium"
  },
  "hntsubaki": {
   "q": "Camellia japonica red flower",
-  "w": "椿"
+  "w": "椿",
+  "wp": "Camellia japonica"
  },
  "hnkosumosu": {
   "q": "Cosmos bipinnatus field",
-  "w": "コスモス"
+  "w": "コスモス",
+  "wp": "Cosmos bipinnatus"
  },
  "hnsumire": {
   "q": "Viola mandshurica flower",
-  "w": "スミレ"
+  "w": "スミレ",
+  "wp": "ja:スミレ"
  },
  "hnhasu": {
   "q": "Nelumbo nucifera flower pond",
-  "w": "蓮"
+  "w": "蓮",
+  "wp": "Nelumbo nucifera"
  },
  "hnbotan": {
   "q": "Paeonia suffruticosa flower",
-  "w": "牡丹"
+  "w": "牡丹",
+  "wp": "ja:ボタン (植物)"
  },
  "hnkaaneeshon": {
   "q": "red carnation flowers",
-  "w": "カーネーション"
+  "w": "カーネーション",
+  "wp": "Dianthus caryophyllus"
  },
  "hnsuisen": {
   "q": "Narcissus tazetta flowers",
-  "w": "水仙"
+  "w": "水仙",
+  "wp": "Narcissus tazetta"
  },
  "hnhanashoubu": {
   "q": "Iris ensata garden",
-  "w": "花菖蒲"
+  "w": "花菖蒲",
+  "wp": "Iris ensata"
  },
  "hnrabendaa": {
   "q": "lavender field Furano",
-  "w": "ラベンダー"
+  "w": "ラベンダー",
+  "wp": "Lavandula"
  },
  "hnkinmokusei": {
   "q": "Osmanthus fragrans aurantiacus flowers",
-  "w": "金木犀"
+  "w": "金木犀",
+  "wp": "ja:キンモクセイ"
  },
  "hnpanjii": {
   "q": "pansy flowers Viola wittrockiana",
-  "w": "パンジー"
+  "w": "パンジー",
+  "wp": "Pansy"
  },
  "hnkochouran": {
   "q": "Phalaenopsis white orchid pot",
-  "w": "胡蝶蘭"
+  "w": "胡蝶蘭",
+  "wp": "Phalaenopsis"
  },
  "hnkasumisou": {
   "q": "Gypsophila paniculata flowers",
-  "w": "かすみ草"
+  "w": "かすみ草",
+  "wp": "Gypsophila paniculata"
  },
  "hnhanataba": {
   "q": "flower bouquet",
-  "w": "花束"
+  "w": "花束",
+  "wp": "Flower bouquet"
  },
  "hnhanakotoba": {
   "q": "yellow roses bouquet",
@@ -4441,59 +4582,73 @@
  },
  "tretake": {
   "q": "Phyllostachys bamboo culms",
-  "w": "竹"
+  "w": "竹",
+  "wp": "Bamboo"
  },
  "tresugi": {
   "q": "Cryptomeria japonica tree",
-  "w": "杉"
+  "w": "杉",
+  "wp": "Cryptomeria"
  },
  "trehinoki": {
   "q": "Chamaecyparis obtusa tree",
-  "w": "ヒノキ"
+  "w": "ヒノキ",
+  "wp": "Chamaecyparis obtusa"
  },
  "trekaede": {
   "q": "Acer palmatum tree",
-  "w": "カエデ"
+  "w": "カエデ",
+  "wp": "Acer palmatum"
  },
  "trekeyaki": {
   "q": "Zelkova serrata tree",
-  "w": "ケヤキ"
+  "w": "ケヤキ",
+  "wp": "Zelkova serrata"
  },
  "treyanagi": {
   "q": "Salix babylonica weeping willow",
-  "w": "柳"
+  "w": "柳",
+  "wp": "Salix babylonica"
  },
  "trekusunoki": {
   "q": "Cinnamomum camphora giant tree shrine",
-  "w": "クスノキ"
+  "w": "クスノキ",
+  "wp": "ja:クスノキ"
  },
  "treshirakaba": {
   "q": "Betula platyphylla forest Japan",
-  "w": "白樺"
+  "w": "白樺",
+  "wp": "ja:シラカンバ"
  },
  "trebuna": {
   "q": "Fagus crenata forest Shirakami",
-  "w": "ブナ"
+  "w": "ブナ",
+  "wp": "Fagus crenata"
  },
  "treyashi": {
   "q": "palm trees coast Miyazaki",
-  "w": "ヤシ"
+  "w": "ヤシ",
+  "wp": "Coconut"
  },
  "tremiki": {
   "q": "tree trunk bark",
-  "w": "幹"
+  "w": "幹",
+  "wp": "Trunk (botany)"
  },
  "treeda": {
   "q": "tree branch",
-  "w": "枝"
+  "w": "枝",
+  "wp": "Branch"
  },
  "trenenrin": {
   "q": "tree rings cross section",
-  "w": "年輪"
+  "w": "年輪",
+  "wp": "Dendrochronology"
  },
  "trekirikabu": {
   "q": "tree stump",
-  "w": "切り株"
+  "w": "切り株",
+  "wp": "Tree stump"
  },
  "trekokage": {
   "q": "shade under tree park",
@@ -4501,287 +4656,358 @@
  },
  "trenamiki": {
   "q": "tree-lined avenue Japan",
-  "w": "並木"
+  "w": "並木",
+  "wp": "Avenue (landscape)"
  },
  "trechikurin": {
   "q": "Arashiyama bamboo grove",
-  "w": "竹林"
+  "w": "竹林",
+  "wp": "Bamboo Forest (Kyoto)"
  },
  "tremori": {
   "q": "forest Japan trees",
-  "w": "森"
+  "w": "森",
+  "wp": "Forest"
  },
  "trekafun": {
   "q": "Cryptomeria japonica pollen",
-  "w": "花粉"
+  "w": "花粉",
+  "wp": "Pollen"
  },
  "trematsubokkuri": {
   "q": "pine cone",
-  "w": "松ぼっくり"
+  "w": "松ぼっくり",
+  "wp": "Conifer cone"
  },
  "trebonsai": {
   "q": "bonsai pine tree",
-  "w": "盆栽"
+  "w": "盆栽",
+  "wp": "Bonsai"
  },
  "trekinomi": {
   "q": "acorns nuts forest floor",
-  "w": "木の実"
+  "w": "木の実",
+  "wp": "Acorn"
  },
  "knshiitake": {
   "q": "shiitake mushroom Lentinula edodes",
-  "w": "しいたけ"
+  "w": "しいたけ",
+  "wp": "Shiitake"
  },
  "knenoki": {
   "q": "enoki mushroom Flammulina cultivated",
-  "w": "えのき"
+  "w": "えのき",
+  "wp": "Enokitake"
  },
  "knshimeji": {
   "q": "Hypsizygus tessellatus buna shimeji",
-  "w": "しめじ"
+  "w": "しめじ",
+  "wp": "Shimeji"
  },
  "knmaitake": {
   "q": "Grifola frondosa maitake",
-  "w": "まいたけ"
+  "w": "まいたけ",
+  "wp": "Grifola frondosa"
  },
  "kneringi": {
   "q": "Pleurotus eryngii mushroom",
-  "w": "エリンギ"
+  "w": "エリンギ",
+  "wp": "Pleurotus eryngii"
  },
  "knnameko": {
   "q": "Pholiota microspora nameko",
-  "w": "なめこ"
+  "w": "なめこ",
+  "wp": "Pholiota microspora"
  },
  "knmasshuruumu": {
   "q": "Agaricus bisporus white mushroom",
-  "w": "マッシュルーム"
+  "w": "マッシュルーム",
+  "wp": "Agaricus bisporus"
  },
  "knkikurage": {
   "q": "Auricularia wood ear mushroom",
-  "w": "きくらげ"
+  "w": "きくらげ",
+  "wp": "ja:キクラゲ"
  },
  "kntakenoko": {
   "q": "bamboo shoots takenoko",
-  "w": "たけのこ"
+  "w": "たけのこ",
+  "wp": "Bamboo shoot"
  },
  "knwarabi": {
   "q": "Pteridium aquilinum fiddlehead warabi",
-  "w": "わらび"
+  "w": "わらび",
+  "wp": "ja:ワラビ"
  },
  "knzenmai": {
   "q": "Osmunda japonica fiddlehead zenmai",
-  "w": "ぜんまい"
+  "w": "ぜんまい",
+  "wp": "ja:ゼンマイ"
  },
  "knfukinotou": {
   "q": "Petasites japonicus flower bud fukinoto",
-  "w": "ふきのとう"
+  "w": "ふきのとう",
+  "wp": "Petasites japonicus"
  },
  "kntaranome": {
   "q": "Aralia elata shoots taranome",
-  "w": "たらの芽"
+  "w": "たらの芽",
+  "wp": "Aralia elata"
  },
  "knmyouga": {
   "q": "Zingiber mioga buds myoga",
-  "w": "みょうが"
+  "w": "みょうが",
+  "wp": "Myoga"
  },
  "knooba": {
   "q": "green shiso leaves Perilla frutescens",
-  "w": "大葉"
+  "w": "大葉",
+  "wp": "Shiso"
  },
  "knmitsuba": {
   "q": "Cryptotaenia japonica mitsuba",
-  "w": "三つ葉"
+  "w": "三つ葉",
+  "wp": "Cryptotaenia japonica"
  },
  "knwasabi": {
   "q": "wasabi rhizome Eutrema japonicum",
-  "w": "わさび"
+  "w": "わさび",
+  "wp": "Wasabi"
  },
  "knsanshou": {
   "q": "Zanthoxylum piperitum sansho",
-  "w": "山椒"
+  "w": "山椒",
+  "wp": "Zanthoxylum piperitum"
  },
  "knpakuchii": {
   "q": "coriander leaves cilantro",
-  "w": "パクチー"
+  "w": "パクチー",
+  "wp": "Coriander"
  },
  "knbajiru": {
   "q": "basil leaves Ocimum basilicum",
-  "w": "バジル"
+  "w": "バジル",
+  "wp": "Basil"
  },
  "knsansai": {
   "q": "sansai mountain vegetables Japan",
-  "w": "山菜"
+  "w": "山菜",
+  "wp": "Sansai"
  },
  "kndokukinoko": {
   "q": "Amanita muscaria",
-  "w": "毒キノコ"
+  "w": "毒キノコ",
+  "wp": "Amanita muscaria"
  },
  "vgdaikon": {
   "q": "daikon radish",
-  "w": "大根"
+  "w": "大根",
+  "wp": "Daikon"
  },
  "vgninjin": {
   "q": "carrots vegetable",
-  "w": "人参"
+  "w": "人参",
+  "wp": "Carrot"
  },
  "vgtamanegi": {
   "q": "onion bulbs",
-  "w": "玉ねぎ"
+  "w": "玉ねぎ",
+  "wp": "Onion"
  },
  "vgjagaimo": {
   "q": "potatoes",
-  "w": "じゃがいも"
+  "w": "じゃがいも",
+  "wp": "Potato"
  },
  "vgsatsumaimo": {
   "q": "sweet potato Ipomoea batatas",
-  "w": "さつまいも"
+  "w": "さつまいも",
+  "wp": "Sweet potato"
  },
  "vgkyabetsu": {
   "q": "cabbage head",
-  "w": "キャベツ"
+  "w": "キャベツ",
+  "wp": "Cabbage"
  },
  "vghakusai": {
   "q": "napa cabbage",
-  "w": "白菜"
+  "w": "白菜",
+  "wp": "Napa cabbage"
  },
  "vghourensou": {
   "q": "spinach leaves",
-  "w": "ほうれん草"
+  "w": "ほうれん草",
+  "wp": "Spinach"
  },
  "vgkomatsuna": {
   "q": "komatsuna",
-  "w": "小松菜"
+  "w": "小松菜",
+  "wp": "Komatsuna"
  },
  "vgnaganegi": {
   "q": "Welsh onion negi",
-  "w": "長ねぎ"
+  "w": "長ねぎ",
+  "wp": "ja:ネギ"
  },
  "vgnasu": {
   "q": "Japanese eggplant",
-  "w": "なす"
+  "w": "なす",
+  "wp": "Eggplant"
  },
  "vgkyuuri": {
   "q": "Japanese cucumber",
-  "w": "きゅうり"
+  "w": "きゅうり",
+  "wp": "Cucumber"
  },
  "vgtomato": {
   "q": "tomatoes",
-  "w": "トマト"
+  "w": "トマト",
+  "wp": "Tomato"
  },
  "vgpiiman": {
   "q": "green bell pepper",
-  "w": "ピーマン"
+  "w": "ピーマン",
+  "wp": "ja:ピーマン"
  },
  "vgkabocha": {
   "q": "kabocha squash",
-  "w": "かぼちゃ"
+  "w": "かぼちゃ",
+  "wp": "Kabocha"
  },
  "vggobou": {
   "q": "gobo burdock root",
-  "w": "ごぼう"
+  "w": "ごぼう",
+  "wp": "ja:ゴボウ"
  },
  "vgrenkon": {
   "q": "lotus root renkon",
-  "w": "れんこん"
+  "w": "れんこん",
+  "wp": "ja:蓮根"
  },
  "vgmoyashi": {
   "q": "bean sprouts",
-  "w": "もやし"
+  "w": "もやし",
+  "wp": "Mung bean sprout"
  },
  "vgnira": {
   "q": "Allium tuberosum garlic chives",
-  "w": "にら"
+  "w": "にら",
+  "wp": "Allium tuberosum"
  },
  "vgshouga": {
   "q": "ginger root",
-  "w": "しょうが"
+  "w": "しょうが",
+  "wp": "Ginger"
  },
  "vgninniku": {
   "q": "garlic bulbs",
-  "w": "にんにく"
+  "w": "にんにく",
+  "wp": "Garlic"
  },
  "vgokura": {
   "q": "okra pods",
-  "w": "オクラ"
+  "w": "オクラ",
+  "wp": "Okra"
  },
  "frringo": {
   "q": "Fuji apple",
-  "w": "りんご"
+  "w": "りんご",
+  "wp": "Apple"
  },
  "frbudou": {
   "q": "Kyoho grapes",
-  "w": "ぶどう"
+  "w": "ぶどう",
+  "wp": "Grape"
  },
  "frmomo": {
   "q": "Japanese white peach fruit",
-  "w": "桃"
+  "w": "桃",
+  "wp": "Peach"
  },
  "frnashi": {
   "q": "Pyrus pyrifolia nashi pear",
-  "w": "梨"
+  "w": "梨",
+  "wp": "Pyrus pyrifolia"
  },
  "frichigo": {
   "q": "strawberries",
-  "w": "いちご"
+  "w": "いちご",
+  "wp": "Strawberry"
  },
  "frsuika": {
   "q": "watermelon",
-  "w": "すいか"
+  "w": "すいか",
+  "wp": "Watermelon"
  },
  "frmeron": {
   "q": "muskmelon Japan",
-  "w": "メロン"
+  "w": "メロン",
+  "wp": "ja:メロン"
  },
  "frsakuranbo": {
   "q": "Sato Nishiki cherry",
-  "w": "さくらんぼ"
+  "w": "さくらんぼ",
+  "wp": "Cherry"
  },
  "frbiwa": {
   "q": "loquat fruit",
-  "w": "びわ"
+  "w": "びわ",
+  "wp": "Loquat"
  },
  "fryuzu": {
   "q": "yuzu fruit",
-  "w": "ゆず"
+  "w": "ゆず",
+  "wp": "Yuzu"
  },
  "frkiui": {
   "q": "kiwifruit",
-  "w": "キウイ"
+  "w": "キウイ",
+  "wp": "Kiwifruit"
  },
  "frbanana": {
   "q": "bananas",
-  "w": "バナナ"
+  "w": "バナナ",
+  "wp": "Banana"
  },
  "frremon": {
   "q": "lemons",
-  "w": "レモン"
+  "w": "レモン",
+  "wp": "Lemon"
  },
  "frpainappuru": {
   "q": "pineapple",
-  "w": "パイナップル"
+  "w": "パイナップル",
+  "wp": "Pineapple"
  },
  "frmangoo": {
   "q": "mango fruit",
-  "w": "マンゴー"
+  "w": "マンゴー",
+  "wp": "Mango"
  },
  "frichijiku": {
   "q": "fig fruit Ficus carica",
-  "w": "いちじく"
+  "w": "いちじく",
+  "wp": "Fig"
  },
  "frburuuberii": {
   "q": "blueberries",
-  "w": "ブルーベリー"
+  "w": "ブルーベリー",
+  "wp": "Blueberry"
  },
  "frsumomo": {
   "q": "Prunus salicina plum fruit",
-  "w": "すもも"
+  "w": "すもも",
+  "wp": "Prunus salicina"
  },
  "frdekopon": {
   "q": "dekopon",
-  "w": "デコポン"
+  "w": "デコポン",
+  "wp": "Dekopon"
  },
  "frhoshigaki": {
   "q": "hoshigaki dried persimmon",
-  "w": "干し柿"
+  "w": "干し柿",
+  "wp": "ja:干し柿"
  },
  "frkajuu": {
   "q": "orange juice glass",
@@ -4795,266 +5021,332 @@
  },
  "trsuzume": {
   "q": "Passer montanus Japan",
-  "w": "スズメ"
+  "w": "スズメ",
+  "wp": "Eurasian tree sparrow"
  },
  "trkarasu": {
   "q": "Corvus macrorhynchos Japan",
-  "w": "カラス"
+  "w": "カラス",
+  "wp": "Large-billed crow"
  },
  "trhato": {
   "q": "Columba livia park pigeon",
-  "w": "ハト"
+  "w": "ハト",
+  "wp": "Rock dove"
  },
  "trtsubame": {
   "q": "Hirundo rustica nest",
-  "w": "ツバメ"
+  "w": "ツバメ",
+  "wp": "Barn swallow"
  },
  "truguisu": {
   "q": "Horornis diphone",
-  "w": "ウグイス"
+  "w": "ウグイス",
+  "wp": "Japanese bush warbler"
  },
  "trmejiro": {
   "q": "Zosterops japonicus",
-  "w": "メジロ"
+  "w": "メジロ",
+  "wp": "Warbling white-eye"
  },
  "trhiyodori": {
   "q": "Hypsipetes amaurotis",
-  "w": "ヒヨドリ"
+  "w": "ヒヨドリ",
+  "wp": "Brown-eared bulbul"
  },
  "trmukudori": {
   "q": "Spodiopsar cineraceus",
-  "w": "ムクドリ"
+  "w": "ムクドリ",
+  "wp": "White-cheeked starling"
  },
  "trkamo": {
   "q": "Anas zonorhyncha",
-  "w": "カモ"
+  "w": "カモ",
+  "wp": "Eastern spot-billed duck"
  },
  "trhakuchou": {
   "q": "Cygnus cygnus Japan lake",
-  "w": "白鳥"
+  "w": "白鳥",
+  "wp": "Whooper swan"
  },
  "trtsuru": {
   "q": "Grus japonensis Hokkaido",
-  "w": "ツル"
+  "w": "ツル",
+  "wp": "Red-crowned crane"
  },
  "trsagi": {
   "q": "Egretta garzetta",
-  "w": "サギ"
+  "w": "サギ",
+  "wp": "Little egret"
  },
  "trkawasemi": {
   "q": "Alcedo atthis",
-  "w": "カワセミ"
+  "w": "カワセミ",
+  "wp": "Common kingfisher"
  },
  "trfukurou": {
   "q": "Strix uralensis",
-  "w": "フクロウ"
+  "w": "フクロウ",
+  "wp": "Ural owl"
  },
  "trtaka": {
   "q": "Accipiter gentilis",
-  "w": "タカ"
+  "w": "タカ",
+  "wp": "Eurasian goshawk"
  },
  "trwashi": {
   "q": "Haliaeetus pelagicus",
-  "w": "ワシ"
+  "w": "ワシ",
+  "wp": "Steller's sea eagle"
  },
  "trtonbi": {
   "q": "Milvus migrans Japan",
-  "w": "トンビ"
+  "w": "トンビ",
+  "wp": "Black kite"
  },
  "trkamome": {
   "q": "Larus canus",
-  "w": "カモメ"
+  "w": "カモメ",
+  "wp": "Common gull"
  },
  "trkiji": {
   "q": "Phasianus versicolor",
-  "w": "キジ"
+  "w": "キジ",
+  "wp": "Green pheasant"
  },
  "trniwatori": {
   "q": "Gallus gallus domesticus rooster hen",
-  "w": "ニワトリ"
+  "w": "ニワトリ",
+  "wp": "Chicken"
  },
  "trhiyoko": {
   "q": "Gallus gallus domesticus chick",
-  "w": "ひよこ"
+  "w": "ひよこ",
+  "wp": "ja:ひよこ"
  },
  "trahiru": {
   "q": "American Pekin duck",
-  "w": "アヒル"
+  "w": "アヒル",
+  "wp": "Domestic duck"
  },
  "seairuka": {
   "q": "Tursiops truncatus",
-  "w": "イルカ"
+  "w": "イルカ",
+  "wp": "Common bottlenose dolphin"
  },
  "seakujira": {
   "q": "Megaptera novaeangliae",
-  "w": "クジラ"
+  "w": "クジラ",
+  "wp": "Humpback whale"
  },
  "seashachi": {
   "q": "Orcinus orca",
-  "w": "シャチ"
+  "w": "シャチ",
+  "wp": "Orca"
  },
  "seasame": {
   "q": "Carcharhinus melanopterus",
-  "w": "サメ"
+  "w": "サメ",
+  "wp": "Great white shark"
  },
  "seajinbeezame": {
   "q": "Rhincodon typus",
-  "w": "ジンベエザメ"
+  "w": "ジンベエザメ",
+  "wp": "Whale shark"
  },
  "seaei": {
   "q": "stingray underside aquarium",
-  "w": "エイ"
+  "w": "エイ",
+  "wp": "Stingray"
  },
  "seamanbou": {
   "q": "Mola mola",
-  "w": "マンボウ"
+  "w": "マンボウ",
+  "wp": "Ocean sunfish"
  },
  "seakurage": {
   "q": "Aurelia aurita",
-  "w": "クラゲ"
+  "w": "クラゲ",
+  "wp": "Jellyfish"
  },
  "seaumigame": {
   "q": "Chelonia mydas",
-  "w": "ウミガメ"
+  "w": "ウミガメ",
+  "wp": "Green sea turtle"
  },
  "seaazarashi": {
   "q": "Phoca largha",
-  "w": "アザラシ"
+  "w": "アザラシ",
+  "wp": "Spotted seal"
  },
  "seaashika": {
   "q": "Zalophus californianus",
-  "w": "アシカ"
+  "w": "アシカ",
+  "wp": "California sea lion"
  },
  "searakko": {
   "q": "Enhydra lutris",
-  "w": "ラッコ"
+  "w": "ラッコ",
+  "wp": "Sea otter"
  },
  "seatako": {
   "q": "Octopus vulgaris",
-  "w": "タコ"
+  "w": "タコ",
+  "wp": "Common octopus"
  },
  "seaika": {
   "q": "Todarodes pacificus",
-  "w": "イカ"
+  "w": "イカ",
+  "wp": "Japanese flying squid"
  },
  "seakani": {
   "q": "Chionoecetes opilio",
-  "w": "カニ"
+  "w": "カニ",
+  "wp": "Crab"
  },
  "seaebi": {
   "q": "Marsupenaeus japonicus",
-  "w": "エビ"
+  "w": "エビ",
+  "wp": "Shrimp"
  },
  "seayadokari": {
   "q": "Paguroidea hermit crab shell",
-  "w": "ヤドカリ"
+  "w": "ヤドカリ",
+  "wp": "Hermit crab"
  },
  "seahitode": {
   "q": "Patiria pectinifera",
-  "w": "ヒトデ"
+  "w": "ヒトデ",
+  "wp": "Starfish"
  },
  "seauni": {
   "q": "Mesocentrotus nudus sea urchin",
-  "w": "ウニ"
+  "w": "ウニ",
+  "wp": "Sea urchin"
  },
  "seanamako": {
   "q": "Apostichopus japonicus",
-  "w": "ナマコ"
+  "w": "ナマコ",
+  "wp": "Sea cucumber"
  },
  "seasango": {
   "q": "coral reef Okinawa",
-  "w": "サンゴ"
+  "w": "サンゴ",
+  "wp": "Coral"
  },
  "seakumanomi": {
   "q": "Amphiprion ocellaris",
-  "w": "クマノミ"
+  "w": "クマノミ",
+  "wp": "Ocellaris clownfish"
  },
  "skmaguro": {
   "q": "Thunnus orientalis",
-  "w": "マグロ"
+  "w": "マグロ",
+  "wp": "Pacific bluefin tuna"
  },
  "sksake": {
   "q": "Oncorhynchus keta",
-  "w": "サケ"
+  "w": "サケ",
+  "wp": "Chum salmon"
  },
  "sksaba": {
   "q": "Scomber japonicus",
-  "w": "サバ"
+  "w": "サバ",
+  "wp": "Chub mackerel"
  },
  "skaji": {
   "q": "Trachurus japonicus",
-  "w": "アジ"
+  "w": "アジ",
+  "wp": "Japanese jack mackerel"
  },
  "skiwashi": {
   "q": "Sardinops melanostictus",
-  "w": "イワシ"
+  "w": "イワシ",
+  "wp": "ja:マイワシ"
  },
  "sktai": {
   "q": "Pagrus major",
-  "w": "タイ"
+  "w": "タイ",
+  "wp": "Pagrus major"
  },
  "skburi": {
   "q": "Seriola quinqueradiata",
-  "w": "ブリ"
+  "w": "ブリ",
+  "wp": "Japanese amberjack"
  },
  "skkatsuo": {
   "q": "Katsuwonus pelamis",
-  "w": "カツオ"
+  "w": "カツオ",
+  "wp": "Skipjack tuna"
  },
  "skunagi": {
   "q": "unagi kabayaki",
-  "w": "ウナギ"
+  "w": "ウナギ",
+  "wp": "Japanese eel"
  },
  "skanago": {
   "q": "anago sushi",
-  "w": "アナゴ"
+  "w": "アナゴ",
+  "wp": "ja:マアナゴ"
  },
  "skhirame": {
   "q": "Paralichthys olivaceus",
-  "w": "ヒラメ"
+  "w": "ヒラメ",
+  "wp": "Olive flounder"
  },
  "skkarei": {
   "q": "righteye flounder Pleuronectidae",
-  "w": "カレイ"
+  "w": "カレイ",
+  "wp": "ja:カレイ"
  },
  "sktara": {
   "q": "Gadus macrocephalus",
-  "w": "タラ"
+  "w": "タラ",
+  "wp": "Pacific cod"
  },
  "skfugu": {
   "q": "Takifugu rubripes",
-  "w": "フグ"
+  "w": "フグ",
+  "wp": "Takifugu rubripes"
  },
  "skayu": {
   "q": "Plecoglossus altivelis",
-  "w": "アユ"
+  "w": "アユ",
+  "wp": "Ayu sweetfish"
  },
  "skhokke": {
   "q": "Pleurogrammus azonus",
-  "w": "ホッケ"
+  "w": "ホッケ",
+  "wp": "Okhotsk atka mackerel"
  },
  "skshishamo": {
   "q": "shishamo grilled",
-  "w": "シシャモ"
+  "w": "シシャモ",
+  "wp": "Shishamo"
  },
  "skikura": {
   "q": "ikura salmon roe",
-  "w": "イクラ"
+  "w": "イクラ",
+  "wp": "ja:イクラ"
  },
  "sktarako": {
   "q": "tarako pollock roe",
-  "w": "たらこ"
+  "w": "たらこ",
+  "wp": "Pollock roe"
  },
  "skhotate": {
   "q": "Mizuhopecten yessoensis",
-  "w": "ホタテ"
+  "w": "ホタテ",
+  "wp": "ja:ホタテガイ"
  },
  "skasari": {
   "q": "Ruditapes philippinarum",
-  "w": "アサリ"
+  "w": "アサリ",
+  "wp": "ja:アサリ"
  },
  "skshijimi": {
   "q": "Corbicula japonica",
-  "w": "シジミ"
+  "w": "シジミ",
+  "wp": "ja:シジミ"
  }
 }
