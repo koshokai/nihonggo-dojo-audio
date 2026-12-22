@@ -524,7 +524,7 @@
  "manhooru": {
   "q": "Japanese manhole cover colorful design",
   "w": "マンホール",
-  "wp": "Japanese manhole covers"
+  "wp": "Manhole cover"
  },
  "benchi": {
   "q": "park bench Japan",
@@ -862,7 +862,7 @@
  "kairo": {
   "q": "Disposable hand warmer",
   "w": "カイロ",
-  "wp": "ja:懐炉"
+  "skip": true
  },
  "yutanpo": {
   "q": "yutanpo",
@@ -1105,7 +1105,7 @@
  "bansoukou": {
   "q": "Adhesive bandage",
   "w": "絆創膏",
-  "wp": "ja:絆創膏"
+  "wp": "Band-Aid"
  },
  "masuku": {
   "q": "Surgical face masks box",
@@ -1656,7 +1656,7 @@
  "amido": {
   "q": "window screen Japanese sliding window",
   "w": "網戸",
-  "wp": "ja:網戸"
+  "skip": true
  },
  "amado": {
   "q": "amado storm shutters Japanese house",
@@ -2600,7 +2600,7 @@
  "shsugatami": {
   "q": "full-length mirror",
   "w": "姿見",
-  "wp": "ja:姿見"
+  "skip": true
  },
  "shkasatate": {
   "q": "umbrella stand Japan",
@@ -2752,7 +2752,7 @@
  "sojuunanzai": {
   "q": "fabric softener bottle",
   "w": "柔軟剤",
-  "wp": "Fabric softener"
+  "skip": true
  },
  "sohyouhaku": {
   "q": "bleach bottle laundry",
@@ -2809,7 +2809,7 @@
  "bushaapen": {
   "q": "mechanical pencil Japan",
   "w": "シャープペンシル",
-  "wp": "Mechanical pencil"
+  "wp": "ja:シャープペンシル"
  },
  "bukaeshin": {
   "q": "ballpoint pen refill",
@@ -2906,7 +2906,7 @@
  "pcdesuku": {
   "q": "desktop computer tower",
   "w": "デスクトップパソコン",
-  "wp": "Desktop computer"
+  "wp": "ja:デスクトップパソコン"
  },
  "pckiiboodo": {
   "q": "Japanese keyboard layout JIS",
@@ -3075,7 +3075,7 @@
  "sukyuuaarukoodo": {
   "q": "QR code",
   "w": "QRコード",
-  "wp": "QR code"
+  "skip": true
  },
  "sutezaringu": {
   "q": "smartphone tethering laptop",
@@ -3865,7 +3865,7 @@
  "ptinko": {
   "q": "budgerigar Melopsittacus undulatus",
   "w": "インコ",
-  "wp": "Budgerigar"
+  "wp": "ja:セキセイインコ"
  },
  "ptkingyo": {
   "q": "goldfish Carassius auratus aquarium",
@@ -3890,7 +3890,7 @@
  "ptkubiwa": {
   "q": "dog collar",
   "w": "首輪",
-  "wp": "Collar (animal)"
+  "wp": "ja:首輪"
  },
  "ptriido": {
   "q": "dog walking on leash",
@@ -4074,7 +4074,7 @@
  "ysmusasabi": {
   "q": "Petaurista leucogenys",
   "w": "ムササビ",
-  "wp": "Japanese giant flying squirrel"
+  "wp": "ja:ムササビ"
  },
  "ysitachi": {
   "q": "Mustela itatsi",
@@ -4312,9 +4312,8 @@
   "wp": "Tail"
  },
  "nknikukyuu": {
-  "q": "cat paw pads",
-  "w": "肉球",
-  "wp": "ja:肉球"
+  "q": "cat paw",
+  "w": "肉球"
  },
  "nkhige": {
   "q": "cat whiskers closeup",
@@ -4344,7 +4343,7 @@
  "nkhane": {
   "q": "bird feather",
   "w": "羽",
-  "wp": "ja:羽毛"
+  "wp": "Pennaceous feather"
  },
  "nkuroko": {
   "q": "fish scales closeup",
@@ -4384,7 +4383,7 @@
  "egkuki": {
   "q": "plant stem closeup",
   "w": "茎",
-  "wp": "Plant stem"
+  "wp": "ja:茎"
  },
  "egha": {
   "q": "green leaf closeup",
@@ -4419,7 +4418,7 @@
  "egnae": {
   "q": "tomato seedlings in pots",
   "w": "苗",
-  "wp": "Seedling"
+  "wp": "ja:苗"
  },
  "egkyuukon": {
   "q": "tulip bulbs",
@@ -4578,7 +4577,7 @@
  "hnhanataba": {
   "q": "flower bouquet",
   "w": "花束",
-  "wp": "Flower bouquet"
+  "wp": "ja:花束"
  },
  "hnhanakotoba": {
   "q": "yellow roses bouquet",
@@ -4633,7 +4632,7 @@
  "treyashi": {
   "q": "palm trees coast Miyazaki",
   "w": "ヤシ",
-  "wp": "Arecaceae"
+  "wp": "Phoenix canariensis"
  },
  "tremiki": {
   "q": "tree trunk bark",
@@ -4750,14 +4749,13 @@
   "wp": "ja:ゼンマイ"
  },
  "knfukinotou": {
-  "q": "Petasites japonicus flower bud fukinoto",
-  "w": "ふきのとう",
-  "wp": "ja:フキ"
+  "q": "fukinoto butterbur flower buds",
+  "w": "ふきのとう"
  },
  "kntaranome": {
   "q": "Aralia elata shoots taranome",
   "w": "たらの芽",
-  "wp": "ja:タラノキ"
+  "skip": true
  },
  "knmyouga": {
   "q": "Zingiber mioga buds myoga",
@@ -4765,9 +4763,8 @@
   "wp": "ja:ミョウガ"
  },
  "knooba": {
-  "q": "green shiso leaves Perilla frutescens",
-  "w": "大葉",
-  "wp": "ja:シソ"
+  "q": "green shiso leaves",
+  "w": "大葉"
  },
  "knmitsuba": {
   "q": "Cryptotaenia japonica mitsuba",
@@ -4787,7 +4784,7 @@
  "knpakuchii": {
   "q": "coriander leaves cilantro",
   "w": "パクチー",
-  "wp": "Coriander"
+  "wp": "ja:コリアンダー"
  },
  "knbajiru": {
   "q": "basil leaves Ocimum basilicum",
@@ -4832,7 +4829,7 @@
  "vgkyabetsu": {
   "q": "cabbage head",
   "w": "キャベツ",
-  "wp": "Cabbage"
+  "wp": "ja:キャベツ"
  },
  "vghakusai": {
   "q": "napa cabbage",
@@ -4847,7 +4844,7 @@
  "vgkomatsuna": {
   "q": "komatsuna",
   "w": "小松菜",
-  "wp": "ja:コマツナ"
+  "skip": true
  },
  "vgnaganegi": {
   "q": "Welsh onion negi",
@@ -4877,11 +4874,12 @@
  "vgkabocha": {
   "q": "kabocha squash",
   "w": "かぼちゃ",
-  "wp": "Kabocha"
+  "wp": "ja:カボチャ"
  },
  "vggobou": {
   "q": "burdock root gobo vegetable",
-  "w": "ごぼう"
+  "w": "ごぼう",
+  "skip": true
  },
  "vgrenkon": {
   "q": "lotus root renkon",
@@ -4901,12 +4899,12 @@
  "vgshouga": {
   "q": "ginger root",
   "w": "しょうが",
-  "wp": "ja:ショウガ"
+  "wp": "de:Ingwer"
  },
  "vgninniku": {
   "q": "garlic bulbs",
   "w": "にんにく",
-  "wp": "Garlic"
+  "wp": "ja:ニンニク"
  },
  "vgokura": {
   "q": "okra pods",
@@ -4924,9 +4922,8 @@
   "wp": "Grape"
  },
  "frmomo": {
-  "q": "Japanese white peach fruit",
-  "w": "桃",
-  "wp": "ja:モモ"
+  "q": "peaches fruit",
+  "w": "桃"
  },
  "frnashi": {
   "q": "Pyrus pyrifolia nashi pear",
@@ -4989,9 +4986,8 @@
   "wp": "Mango"
  },
  "frichijiku": {
-  "q": "fig fruit Ficus carica",
-  "w": "いちじく",
-  "wp": "ja:イチジク"
+  "q": "fresh figs fruit",
+  "w": "いちじく"
  },
  "frburuuberii": {
   "q": "blueberries",
@@ -5124,9 +5120,8 @@
   "wp": "Chicken"
  },
  "trhiyoko": {
-  "q": "Gallus gallus domesticus chick",
-  "w": "ひよこ",
-  "wp": "ja:ひよこ"
+  "q": "yellow chicks",
+  "w": "ひよこ"
  },
  "trahiru": {
   "q": "American Pekin duck",
@@ -5246,7 +5241,7 @@
  "skmaguro": {
   "q": "Thunnus orientalis",
   "w": "マグロ",
-  "wp": "Pacific bluefin tuna"
+  "wp": "ja:クロマグロ"
  },
  "sksake": {
   "q": "Oncorhynchus keta",
@@ -5316,7 +5311,7 @@
  "skayu": {
   "q": "Plecoglossus altivelis",
   "w": "アユ",
-  "wp": "Ayu sweetfish"
+  "wp": "ja:アユ"
  },
  "skhokke": {
   "q": "Pleurogrammus azonus",
@@ -5336,7 +5331,7 @@
  "sktarako": {
   "q": "tarako pollock roe",
   "w": "たらこ",
-  "wp": "ja:たらこ"
+  "skip": true
  },
  "skhotate": {
   "q": "Mizuhopecten yessoensis",
