@@ -2910,7 +2910,7 @@
  "pcdesuku": {
   "q": "desktop PC monitor keyboard tower",
   "w": "デスクトップパソコン",
-  "wp": "de:Desktop-Computer"
+  "skip": true
  },
  "pckiiboodo": {
   "q": "Japanese keyboard layout JIS",
@@ -3899,7 +3899,7 @@
  "ptriido": {
   "q": "dog on leash",
   "w": "リード",
-  "wp": "de:Hundeleine"
+  "skip": true
  },
  "ptesa": {
   "q": "dry pet food bowl",
@@ -4423,7 +4423,7 @@
  "egnae": {
   "q": "vegetable seedlings in tray",
   "w": "苗",
-  "wp": "es:Plántula"
+  "skip": true
  },
  "egkyuukon": {
   "q": "tulip bulbs",
@@ -4845,7 +4845,7 @@
  "vghourensou": {
   "q": "spinach leaves bunch",
   "w": "ほうれん草",
-  "wp": "ja:ホウレンソウ"
+  "skip": true
  },
  "vgkomatsuna": {
   "q": "komatsuna",
