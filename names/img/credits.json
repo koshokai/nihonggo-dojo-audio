@@ -6513,18 +6513,12 @@
   "alt": []
  },
  "pthamusutaa": {
-  "key": "wp:Golden hamster",
-  "file": "File:Baby Hamster - 2 Weeks Old.jpg",
-  "by": "Augustus Binu : flickr : Instagram",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Baby_Hamster_-_2_Weeks_Old.jpg",
-  "alt": [
-   "File:Syrian hamster on blanket.jpg",
-   "File:Syrian Hamster Winking.jpg",
-   "File:Brown Syrian hamster (male).jpg",
-   "File:Cream-colored long-hair pet Syrian hamster with banana.jpg",
-   "File:Syrian Hamster Mid-grooming.jpg"
-  ]
+  "key": "wp:Hamster",
+  "file": "File:European hamster (Cricetus cricetus) Meidling.jpg",
+  "by": "Charles J. Sharp",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:European_hamster_(Cricetus_cricetus)_Meidling.jpg",
+  "alt": []
  },
  "ptkingyo": {
   "key": "wp:Goldfish",
@@ -6551,17 +6545,17 @@
   "alt": []
  },
  "ptriido": {
-  "key": "wp:Leash",
-  "file": "File:リード・トラビス.jpg",
-  "by": "Sakuragijr",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%AA%E3%83%BC%E3%83%89%E3%83%BB%E3%83%88%E3%83%A9%E3%83%93%E3%82%B9.jpg",
+  "key": "dog walking on leash",
+  "file": "File:Dog on leash, walking in the Red Rocks Park, Morrison, Colorado 16.jpg",
+  "by": "Lovemedead",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Dog_on_leash,_walking_in_the_Red_Rocks_Park,_Morrison,_Colorado_16.jpg",
   "alt": [
-   "File:リード.jpg",
-   "File:リードするもギャラリー.jpg",
-   "File:リード・トラビスの画像.jpg",
-   "File:リードトラビスの画像.jpg",
-   "File:中国バス「リードライナー」（専用塗装車両）.JPG"
+   "File:Dog on a Leash, Wassenaarse Slag, Netherlands-DSC02431.jpg",
+   "File:Dog walking on Walden Recreation Ground - geograph.org.uk - 1655814.jpg",
+   "File:Visitor walking dog leash rialto beach hikers c bubar march 06-2015 (17184427098).jpg",
+   "File:Girl walking dog 001.jpg",
+   "File:Dog walking woman.jpg"
   ]
  },
  "ptesa": {
@@ -6803,12 +6797,18 @@
   "alt": []
  },
  "mschou": {
-  "key": "wp:Pieris rapae",
-  "file": "File:Pieris.rapae.mounted.jpg",
-  "by": "Sarefo",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Pieris.rapae.mounted.jpg",
-  "alt": []
+  "key": "wp:ja:モンシロチョウ",
+  "file": "File:Hesperia comma 02.JPG",
+  "by": "AfroBrazilian",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hesperia_comma_02.JPG",
+  "alt": [
+   "File:Pieris cheiranthi qtl1.jpg",
+   "File:Parthenos sylvia philippensis.jpg",
+   "File:Dark Small-branded Swift.jpg",
+   "File:Inachis io Lill-Jansskogen.JPG",
+   "File:Danaus plexippus (7).jpg"
+  ]
  },
  "msga": {
   "key": "wp:Moth",
@@ -6819,18 +6819,12 @@
   "alt": []
  },
  "mshotaru": {
-  "key": "wp:Firefly",
-  "file": "File:Church of the Fireflies.jpg",
-  "by": "Jonathanfv",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Church_of_the_Fireflies.jpg",
-  "alt": [
-   "File:Leptogenys laeviceps 20210822 011357 0718 D500 Yathumon M A.jpg",
-   "File:Firefly Nevit 02670 cr.jpg",
-   "File:Fireflies,Nativeplants Botanical Garden 2.jpg",
-   "File:Light trails of fireflies.jpg",
-   "File:Nativeplants Botanical Garden 227.jpg"
-  ]
+  "key": "wp:ja:ゲンジボタル",
+  "file": "File:Luciola cruciata.jpg",
+  "by": "Alpsdake",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Luciola_cruciata.jpg",
+  "alt": []
  },
  "mskamakiri": {
   "key": "wp:Mantis",
@@ -6905,12 +6899,18 @@
   "alt": []
  },
  "nknikukyuu": {
-  "key": "wp:Paw",
-  "file": "File:Paw and pads.jpg",
-  "by": "Amos T Fairchild",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Paw_and_pads.jpg",
-  "alt": []
+  "key": "wp:ja:肉球",
+  "file": "File:肉球くらぶ (4669601102).jpg",
+  "by": "ayu oshimi",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E8%82%89%E7%90%83%E3%81%8F%E3%82%89%E3%81%B6_(4669601102).jpg",
+  "alt": [
+   "File:猫の後ろ足の肉球.jpg",
+   "File:肉球みくじ (19334404480).jpg",
+   "File:Pawmsa.png",
+   "File:Flickr - bslmmrs - Tigerfeet.jpg",
+   "File:DogDewClawTika1 wb.jpg"
+  ]
  },
  "nkkiba": {
   "key": "wp:Fang",
@@ -6918,14 +6918,6 @@
   "by": "Marco d'Itri",
   "lic": "CC BY-SA 2.0",
   "url": "https://commons.wikimedia.org/wiki/File:Fangs_01_rfc1036.jpg",
-  "alt": []
- },
- "nkhane": {
-  "key": "wp:Feather",
-  "file": "File:Types de plumes. - Larousse pour tous, -1907-1910-.jpg",
-  "by": "Adolphe Millot (1857-1921) (ill.); Gothance 14:26, 3 December 2007 (UTC) (scanné",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Types_de_plumes._-_Larousse_pour_tous,_-1907-1910-.jpg",
   "alt": []
  },
  "nkmure": {
@@ -7000,20 +6992,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:MetalwateringcansDec08.jpg",
   "alt": []
  },
- "egmizuyari": {
-  "key": "watering plants garden",
-  "file": "File:Young girl watering plants in a garden (1491225).jpg",
-  "by": "Geoff Charles",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Young_girl_watering_plants_in_a_garden_(1491225).jpg",
-  "alt": [
-   "File:Young girl watering plants in a garden (1491223).jpg",
-   "File:Young girl watering plants in a garden (1491224).jpg",
-   "File:Child watering plants in a vibrant garden on a sunny day.jpg",
-   "File:Gardener watering his plants MET DP875319.jpg",
-   "File:Colorful watering can on stone edge near flowering plants in a sunny garden setting.jpg"
-  ]
- },
  "egzassou": {
   "key": "wp:Weed",
   "file": "File:Stairs with weed.jpg",
@@ -7039,19 +7017,19 @@
   "alt": []
  },
  "egtanikushokubutsu": {
-  "key": "wp:Succulent plant",
-  "file": "File:Split Aloe.jpg",
-  "by": "Raul654",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Split_Aloe.jpg",
+  "key": "wp:Echeveria",
+  "file": "File:Echeveria elegans - 1.jpg",
+  "by": "Eria Wei",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Echeveria_elegans_-_1.jpg",
   "alt": []
  },
  "egsaboten": {
-  "key": "wp:Cactus",
-  "file": "File:Various Cactaceae.jpg",
-  "by": "G. Mütrel, Leipzig ; Berlin ; Wien : F.A. Brockhaus",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Various_Cactaceae.jpg",
+  "key": "wp:Echinocactus grusonii",
+  "file": "File:Echinocactus grusonii (aka).jpg",
+  "by": "André Karwath aka Aka",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Echinocactus_grusonii_(aka).jpg",
   "alt": []
  },
  "egkateisaien": {
@@ -7071,11 +7049,11 @@
   "alt": []
  },
  "hnbara": {
-  "key": "wp:Rose",
-  "file": "File:Rosa rubiginosa 1.jpg",
-  "by": "Stan Shebs",
+  "key": "wp:Garden roses",
+  "file": "File:Rosa Peace 1945.jpg",
+  "by": "Roozitaa",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Rosa_rubiginosa_1.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Rosa_Peace_1945.jpg",
   "alt": []
  },
  "hntsubaki": {
@@ -7140,14 +7118,6 @@
   "by": "KENPEI",
   "lic": "CC BY-SA 3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Tsuboi-Hachimangu_Kusunoki(Osaka_midorino_hyakusen).jpg",
-  "alt": []
- },
- "treyashi": {
-  "key": "wp:Coconut",
-  "file": "File:Cocos nucifera - Köhler–s Medizinal-Pflanzen-187.jpg",
-  "by": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Cocos_nucifera_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-187.jpg",
   "alt": []
  },
  "tremiki": {
@@ -7215,11 +7185,11 @@
   "alt": []
  },
  "knshimeji": {
-  "key": "wp:Shimeji",
-  "file": "File:Asian mushrooms.jpg",
-  "by": "FotoosVanRobin from Netherlands",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Asian_mushrooms.jpg",
+  "key": "wp:ja:ブナシメジ",
+  "file": "File:Hypsizygus marmoreus.jpg",
+  "by": "Akira.Sasaki",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hypsizygus_marmoreus.jpg",
   "alt": []
  },
  "knmaitake": {
@@ -7239,11 +7209,11 @@
   "alt": []
  },
  "knkikurage": {
-  "key": "wp:ja:キクラゲ",
-  "file": "File:キクラゲ.JPG",
-  "by": "Akira.Sasaki",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%82%AD%E3%82%AF%E3%83%A9%E3%82%B2.JPG",
+  "key": "wp:Auricularia auricula-judae",
+  "file": "File:Jelly Ear, Auricularia auricula-judae, UK 2.jpg",
+  "by": "Stu's Images",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Jelly_Ear,_Auricularia_auricula-judae,_UK_2.jpg",
   "alt": []
  },
  "knwarabi": {
@@ -7262,28 +7232,20 @@
   "url": "https://commons.wikimedia.org/wiki/File:Osmunda_japonica_zenmai01.jpg",
   "alt": []
  },
- "kntaranome": {
-  "key": "wp:Aralia elata",
-  "file": "File:Aralia elata en fleur4081.jpg",
+ "knmyouga": {
+  "key": "wp:ja:ミョウガ",
+  "file": "File:W myouga1071.jpg",
   "by": "‘Uncle Carl’ (カールおじさん).",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Aralia_elata_en_fleur4081.jpg",
-  "alt": []
- },
- "knmyouga": {
-  "key": "wp:Myoga",
-  "file": "File:ミョウガ(茗荷)(Zingiber mioga)-花 (5852495693).jpg",
-  "by": "yamatsu",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%9F%E3%83%A7%E3%82%A6%E3%82%AC(%E8%8C%97%E8%8D%B7)(Zingiber_mioga)-%E8%8A%B1_(5852495693).jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:W_myouga1071.jpg",
   "alt": []
  },
  "knmitsuba": {
-  "key": "wp:Cryptotaenia japonica",
-  "file": "File:Cryptotaenia japonica1.jpg",
-  "by": "Wikimedia Commons",
+  "key": "wp:ja:ミツバ",
+  "file": "File:Mitsuba 20080513.JPG",
+  "by": "あおもりくま（Aomorikuma）",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Cryptotaenia_japonica1.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Mitsuba_20080513.JPG",
   "alt": []
  },
  "knsanshou": {
@@ -7351,17 +7313,17 @@
   "alt": []
  },
  "vgkomatsuna": {
-  "key": "wp:Komatsuna",
-  "file": "File:Silence Japan Premiere- Komatsu Nana (36370225594).jpg",
-  "by": "Dick Thomas Johnson from Tokyo, Japan",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Silence_Japan_Premiere-_Komatsu_Nana_(36370225594).jpg",
+  "key": "wp:ja:コマツナ",
+  "file": "File:マホロバの三種盛り(よだれ鶏，鰤とゆで卵のポテサラ，鶏と小松菜のスパイス炒め，めじまぐろ，蓮根とツナのマヨ和え，豚トロとキムチのキッシュ)IMG 20220324.jpg",
+  "by": "経済特区",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%9E%E3%83%9B%E3%83%AD%E3%83%90%E3%81%AE%E4%B8%89%E7%A8%AE%E7%9B%9B%E3%82%8A(%E3%82%88%E3%81%A0%E3%82%8C%E9%B6%8F%EF%BC%8C%E9%B0%A4%E3%81%A8%E3%82%86%E3%81%A7%E5%8D%B5%E3%81%AE%E3%83%9D%E3%83%86%E3%82%B5%E3%83%A9%EF%BC%8C%E9%B6%8F%E3%81%A8%E5%B0%8F%E6%9D%BE%E8%8F%9C%E3%81%AE%E3%82%B9%E3%83%91%E3%82%A4%E3%82%B9%E7%82%92%E3%82%81%EF%BC%8C%E3%82%81%E3%81%98%E3%81%BE%E3%81%90%E3%82%8D%EF%BC%8C%E8%93%AE%E6%A0%B9%E3%81%A8%E3%83%84%E3%83%8A%E3%81%AE%E3%83%9E%E3%83%A8%E5%92%8C%E3%81%88%EF%BC%8C%E8%B1%9A%E3%83%88%E3%83%AD%E3%81%A8%E3%82%AD%E3%83%A0%E3%83%81%E3%81%AE%E3%82%AD%E3%83%83%E3%82%B7%E3%83%A5)IMG_20220324.jpg",
   "alt": [
-   "File:Nana Komatsu 20170117 cropped.jpg",
-   "File:Silence Japan Premiere- Kubozuka Yosuke, Martin Scorsese, Asano Tadanobu & Komatsu Nana (37016856966) (cropped).jpg",
-   "File:Silence Japan Premiere- Kubozuka Yosuke, Martin Scorsese, Asano Tadanobu & Komatsu Nana (36370222054).jpg",
-   "File:Silence Japan Premiere- Kubozuka Yosuke, Martin Scorsese, Asano Tadanobu & Komatsu Nana (37016856966).jpg",
-   "File:マホロバの三種盛り(よだれ鶏，鰤とゆで卵のポテサラ，鶏と小松菜のスパイス炒め，めじまぐろ，蓮根とツナのマヨ和え，豚トロとキムチのキッシュ)IMG 20220324.jpg"
+   "File:江戸菜 袋入り20210530.jpg",
+   "File:村上！特上！鉄板ステーキ重 D'sスタジアムステーキ 明治神宮野球場 2024年9月29日の東京 202409291757 IMG 0929.jpg",
+   "File:江戸菜20210530.jpg",
+   "File:New Orleans Farmers Market Uptown Aug 2011 Mustard Turnip Collard Greens.JPG",
+   "File:Yellowtail teriyaki with komatsuna greens ブリ照り焼きと小松菜.jpg"
   ]
  },
  "vgnasu": {
@@ -7389,12 +7351,18 @@
   "alt": []
  },
  "vggobou": {
-  "key": "wp:ja:ゴボウ",
-  "file": "File:W gobou4031.jpg",
-  "by": "The original uploader was たね at Japanese Wikipedia.",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:W_gobou4031.jpg",
-  "alt": []
+  "key": "burdock root gobo vegetable",
+  "file": "File:Grote klit of grote klis (Arctium lappa) 19-01-2026. (d.j.b.).jpg",
+  "by": "Famberhorst",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Grote_klit_of_grote_klis_(Arctium_lappa)_19-01-2026._(d.j.b.).jpg",
+  "alt": [
+   "File:ArctiumLappa1.jpg",
+   "File:Arctium lappa02.jpg",
+   "File:Arctium lappa BW 2026 G1.jpg",
+   "File:Jeune bardane perçant l'asphalte d'une piste cyclable, Lille printemps 2019a 07.jpg",
+   "File:Jeune bardane perçant l'asphalte d'une piste cyclable, Lille printemps 2019a 01.jpg"
+  ]
  },
  "vgrenkon": {
   "key": "wp:ja:蓮根",
@@ -7410,14 +7378,6 @@
   "by": "Krzysztof Ziarnek, Kenraiz",
   "lic": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:Allium_tuberosum_kz01.jpg",
-  "alt": []
- },
- "vgshouga": {
-  "key": "wp:Ginger",
-  "file": "File:Koeh-146-no text.jpg",
-  "by": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Koeh-146-no_text.jpg",
   "alt": []
  },
  "frmeron": {
@@ -7461,11 +7421,11 @@
   "alt": []
  },
  "frichijiku": {
-  "key": "wp:Fig",
-  "file": "File:Ficus carica L, 1771.jpg",
-  "by": "Trew, C.J",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Ficus_carica_L,_1771.jpg",
+  "key": "wp:ja:イチジク",
+  "file": "File:Illustration Ficus carica0 clean.jpg",
+  "by": "User:Kilom691",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Illustration_Ficus_carica0_clean.jpg",
   "alt": []
  },
  "frburuuberii": {
@@ -7525,18 +7485,12 @@
   "alt": []
  },
  "ptkubiwa": {
-  "key": "wp:Dog collar",
-  "file": "File:Gold with lapis lazuli, carnelian choker Great Death Pit at Ur, jewellery of Body 36, 2500 BCE, British Museum.jpg",
-  "by": "SpeakingArch",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Gold_with_lapis_lazuli,_carnelian_choker_Great_Death_Pit_at_Ur,_jewellery_of_Body_36,_2500_BCE,_British_Museum.jpg",
-  "alt": [
-   "File:Penampilan Tiara Andini di Solo Batik Music Festival 2022, Surakarta, Jawa Tengah.jpg",
-   "File:Kanthi or silver choker with bells and minakari, circa 1890s, Saskhir, Jubbal, Shimla.jpg",
-   "File:Kolorerat porträtt av sittande kvinna i folkdräkt.Skåne - Nordiska Museet - NMA.0039751.jpg",
-   "File:Cutting 5375681482 dd9fba2eaa o.jpg",
-   "File:Therese A. Jenkins, ca 1910s.jpg"
-  ]
+  "key": "wp:Collar (animal)",
+  "file": "File:Tie up collar.JPG",
+  "by": "Cgoodwin",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Tie_up_collar.JPG",
+  "alt": []
  },
  "pttsumetogi": {
   "key": "wp:Scratching post",
@@ -7713,11 +7667,11 @@
   ]
  },
  "msgokiburi": {
-  "key": "wp:Cockroach",
-  "file": "File:Snodgrass common household roaches.png",
-  "by": "Wikimedia Commons",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Snodgrass_common_household_roaches.png",
+  "key": "wp:American cockroach",
+  "file": "File:American-cockroach.jpg",
+  "by": "Gary Alpert",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:American-cockroach.jpg",
   "alt": []
  },
  "msmukade": {
@@ -7729,11 +7683,11 @@
   "alt": []
  },
  "msnamekuji": {
-  "key": "wp:Slug",
-  "file": "File:Slugs 1896.png",
-  "by": "Adams, Lionel Ernest (1854–1945)",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Slugs_1896.png",
+  "key": "wp:ja:ナメクジ",
+  "file": "File:Meghimatium fruhstorferi.JPG",
+  "by": "Wikimedia Commons",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Meghimatium_fruhstorferi.JPG",
   "alt": []
  },
  "msmushisasare": {
@@ -7769,12 +7723,18 @@
   "alt": []
  },
  "nkkoura": {
-  "key": "wp:Carapace",
-  "file": "File:Penaeus diagram carapace.png",
-  "by": "Wikimedia Commons",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Penaeus_diagram_carapace.png",
-  "alt": []
+  "key": "wp:Turtle shell",
+  "file": "File:Carcinus maenas (carapace).png",
+  "by": "Anja",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Carcinus_maenas_(carapace).png",
+  "alt": [
+   "File:Scute of the carapace of a Texas tortoise Gopherus berlandieri.jpg",
+   "File:Caparazones de tortuga en Museo Universitario de Historia Natural \"Dr. Manuel M.Villada\" 01.jpg",
+   "File:Testudo marginata - carapax.jpg",
+   "File:Naturalis Biodiversity Center - ZMA.MOLL.384684 - Garnieria mouhoti (Pfeiffer, 1862) - Clausiliidae - Mollusc shell.jpeg",
+   "File:Aegla laevis carapace profile.png"
+  ]
  },
  "egmi": {
   "key": "wp:ja:カキノキ",
@@ -7991,27 +7951,27 @@
   "alt": []
  },
  "knfukinotou": {
-  "key": "wp:Petasites japonicus",
-  "file": "File:FukiJI1.jpg",
-  "by": "Joi Ito",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:FukiJI1.jpg",
+  "key": "wp:ja:フキ",
+  "file": "File:Fuki.jpg",
+  "by": "Sphl",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Fuki.jpg",
   "alt": []
  },
  "knooba": {
-  "key": "wp:Shiso",
-  "file": "File:Perilla frutescens var. acuta.JPG",
-  "by": "Dalgial",
+  "key": "wp:ja:シソ",
+  "file": "File:Red Shiso - Perilla frutescens var. crispa f. purpurea.jpg",
+  "by": "Namazu-tron",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Perilla_frutescens_var._acuta.JPG",
+  "url": "https://commons.wikimedia.org/wiki/File:Red_Shiso_-_Perilla_frutescens_var._crispa_f._purpurea.jpg",
   "alt": []
  },
  "knwasabi": {
-  "key": "wp:Wasabi",
-  "file": "File:Wasabia japonica 4.JPG",
-  "by": "Qwert1234",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Wasabia_japonica_4.JPG",
+  "key": "wp:ja:ワサビ",
+  "file": "File:Azumino Wasabi fields.jpg",
+  "by": "江戸村のとくぞう",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Azumino_Wasabi_fields.jpg",
   "alt": []
  },
  "knsansai": {
@@ -8071,11 +8031,11 @@
   "alt": []
  },
  "frmomo": {
-  "key": "wp:Peach",
-  "file": "File:Illustration Prunus persica clean no descr.jpg",
-  "by": "File:Illustration Prunus persica0.jpg: PLEASE COMPLETE AUTHOR INFORMATION\nderiva",
+  "key": "wp:ja:モモ",
+  "file": "File:Illustration Prunus persica0.jpg",
+  "by": "Wikimedia Commons",
   "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Illustration_Prunus_persica_clean_no_descr.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Illustration_Prunus_persica0.jpg",
   "alt": []
  },
  "frnashi": {
@@ -8108,14 +8068,6 @@
   "by": "spurekar",
   "lic": "CC BY 2.0",
   "url": "https://commons.wikimedia.org/wiki/File:Cherry_season_(48216568227).jpg",
-  "alt": []
- },
- "frkiui": {
-  "key": "wp:Kiwifruit",
-  "file": "File:Actinidia fruits.jpg",
-  "by": "Crowhurst  et al.",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Actinidia_fruits.jpg",
   "alt": []
  },
  "frremon": {
@@ -8447,11 +8399,11 @@
   "alt": []
  },
  "sksake": {
-  "key": "wp:Chum salmon",
-  "file": "File:Dog Salmon Breeding Male.jpg",
-  "by": "A. Hoen and Co.",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Dog_Salmon_Breeding_Male.jpg",
+  "key": "wp:ja:サケ",
+  "file": "File:Salmon (breeding color).jpg",
+  "by": "No machine-readable author provided. Vineyard assumed (based on copyright claims",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Salmon_(breeding_color).jpg",
   "alt": []
  },
  "sksaba": {
@@ -8561,12 +8513,18 @@
   "alt": []
  },
  "sktarako": {
-  "key": "wp:Pollock roe",
-  "file": "File:Alaska pollack liver roe milt.jpg",
-  "by": "yoyo",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Alaska_pollack_liver_roe_milt.jpg",
-  "alt": []
+  "key": "wp:ja:たらこ",
+  "file": "File:ファミマのたらこバターおにぎり.jpg",
+  "by": "Kyu3a",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%95%E3%82%A1%E3%83%9F%E3%83%9E%E3%81%AE%E3%81%9F%E3%82%89%E3%81%93%E3%83%90%E3%82%BF%E3%83%BC%E3%81%8A%E3%81%AB%E3%81%8E%E3%82%8A.jpg",
+  "alt": [
+   "File:たらこサービス (13836379964).jpg",
+   "File:Tarako by yuko photonote.jpg",
+   "File:Blini at restaurant Perho.jpg",
+   "File:Бутерброд с икрой минтая 2.jpg",
+   "File:Freshippo pollack roe baguette.jpg"
+  ]
  },
  "skhotate": {
   "key": "wp:ja:ホタテガイ",
@@ -9351,5 +9309,342 @@
    "File:Kuniyoshi Utagawa, Sharks.jpg",
    "File:Fan-shaped drawing of fish swimming upstream LCCN2009630015.jpg"
   ]
+ },
+ "saibashi": {
+  "key": "wp:ja:菜箸",
+  "file": "File:Saibashi with normal hashi.jpg",
+  "by": "me (user:Potesara)",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Saibashi_with_normal_hashi.jpg",
+  "alt": []
+ },
+ "zataku": {
+  "key": "wp:Chabudai",
+  "file": "File:Borderless Art Museum NO-MA02n2040.jpg",
+  "by": "663highland",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Borderless_Art_Museum_NO-MA02n2040.jpg",
+  "alt": []
+ },
+ "ohashi": {
+  "key": "wp:ja:割り箸",
+  "file": "File:お箸の持ち帰り袋として お使い下さい (5620690419).jpg",
+  "by": "Kiwamu Okabe from Kanagawa, Japan",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%81%8A%E7%AE%B8%E3%81%AE%E6%8C%81%E3%81%A1%E5%B8%B0%E3%82%8A%E8%A2%8B%E3%81%A8%E3%81%97%E3%81%A6_%E3%81%8A%E4%BD%BF%E3%81%84%E4%B8%8B%E3%81%95%E3%81%84_(5620690419).jpg",
+  "alt": [
+   "File:お箸の1本バラ売り (2914837082).jpg",
+   "File:Waribashi(rikyuu).JPG",
+   "File:歴史を刻め(20210907).jpg",
+   "File:Onigiri (45471964465).jpg",
+   "File:ごま (10769440154).jpg"
+  ]
+ },
+ "taiikukan": {
+  "key": "wp:ja:体育館",
+  "file": "File:Hyogo Prefectural Tatsuno Senior High School02n4272.jpg",
+  "by": "663highland",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Hyogo_Prefectural_Tatsuno_Senior_High_School02n4272.jpg",
+  "alt": []
+ },
+ "undoukai": {
+  "key": "wp:ja:運動会",
+  "file": "File:130928 Takatsuki City Nampeidai elementary school Osaka pref Japan02n.jpg",
+  "by": "663highland",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:130928_Takatsuki_City_Nampeidai_elementary_school_Osaka_pref_Japan02n.jpg",
+  "alt": []
+ },
+ "rajiotaisou": {
+  "key": "wp:Radio calisthenics",
+  "file": "File:ラジオ体操 (28996069870).jpg",
+  "by": "Tatsuo Yamashita from Tokyo, Japan",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%A9%E3%82%B8%E3%82%AA%E4%BD%93%E6%93%8D_(28996069870).jpg",
+  "alt": [
+   "File:ラジオ体操 (173996501).jpg",
+   "File:ラジオ体操 2011-08 (6030579202).jpg",
+   "File:区民健康づくり ラジオ体操広場 (13815827943).jpg",
+   "File:Radio Calisthenics at Yamato city 2019.jpg",
+   "File:Radio calisthenics calendar.jpg"
+  ]
+ },
+ "matsutake": {
+  "key": "wp:Matsutake",
+  "file": "File:Matsutake.jpg",
+  "by": "Tomomarusan",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Matsutake.jpg",
+  "alt": []
+ },
+ "amido": {
+  "key": "wp:ja:網戸",
+  "file": "File:Gekko japonicus.JPG",
+  "by": "おむこさん志望",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Gekko_japonicus.JPG",
+  "alt": []
+ },
+ "shboxsheets": {
+  "key": "wp:Bed sheet",
+  "file": "File:Prześcieradło.jpg",
+  "by": "bartek3_14",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Prze%C5%9Bcierad%C5%82o.jpg",
+  "alt": []
+ },
+ "shsugatami": {
+  "key": "wp:ja:姿見",
+  "file": "File:Lillie Langtry as Cleopatra, full-length portrait, lying on sofa and looking in mirror LCCN98504776.jpg",
+  "by": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Lillie_Langtry_as_Cleopatra,_full-length_portrait,_lying_on_sofa_and_looking_in_mirror_LCCN98504776.jpg",
+  "alt": [
+   "File:Full-length mirror from the Obrenovic's Old Court, Gustav Horton, 1895, Vienna.jpg",
+   "File:Eva Gonzalès - The Full-lenght Mirror.jpg",
+   "File:Cheval glass (psyché) MET 45603.jpg",
+   "File:Full length mirror giving a view into the inner sanctum of Mahabuddha Temple.jpeg",
+   "File:Sybil Sanderson, full-length portrait, standing, facing right, holding up mirror and looking into it LCCN94509767.jpg"
+  ]
+ },
+ "pcnyuuryoku": {
+  "key": "wp:Computer keyboard",
+  "file": "File:Backlit keyboard.jpg",
+  "by": "Colin",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Backlit_keyboard.jpg",
+  "alt": [
+   "File:Camera zoom burst on a Microsoft computer keyboard in Tuntorp 8.jpg",
+   "File:Smaky 100 IMG 4149.jpg",
+   "File:Alt R--入力モード切替 -4- autostart (50390091717).png",
+   "File:Alt R--入力モード切替 -3- ~ .Xmodmap (50389916941).png",
+   "File:亜東印画輯 03 023 \"要入力\".jpg"
+  ]
+ },
+ "ptinko": {
+  "key": "wp:Budgerigar",
+  "file": "File:Budgerigar- Mount Hope.jpg",
+  "by": "JJ Harrison",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Budgerigar-_Mount_Hope.jpg",
+  "alt": [
+   "File:Melopsittacus undulatus - Vogelpark Steinen 02.jpg",
+   "File:Melopsittacus undulatus - Vogelpark Steinen 01.jpg",
+   "File:Melopsittacus undulatus mex180102p6.jpg",
+   "File:Melopsittacus undulatus mex180102.jpg",
+   "File:Melopsittacus undulatus - Vogelpark Steinen 03.jpg"
+  ]
+ },
+ "nktsuno": {
+  "key": "wp:Horn (anatomy)",
+  "file": "File:Alpensteinbock Capra ibex-0801.jpg",
+  "by": "Isiwal",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Alpensteinbock_Capra_ibex-0801.jpg",
+  "alt": [
+   "File:角-bw.png",
+   "File:角-jbw.png",
+   "File:Kawanan Rusa.jpg",
+   "File:African elephant (Loxodonta africana) 3.jpg"
+  ]
+ },
+ "nkkuchibashi": {
+  "key": "wp:Beak",
+  "file": "File:Egret-closeup-beak-eye-minimal-wildlife.jpg",
+  "by": "Marc-Julien-Photography",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Egret-closeup-beak-eye-minimal-wildlife.jpg",
+  "alt": [
+   "File:Flamingo-closeup-eye-beak-water-minimal.jpg",
+   "File:Southern yellow-billed hornbill Orpen Gate beak open closeup.jpg",
+   "File:CLOSEUP OF HAIRY WOODPECKER'S (DENDROCOPUS VILOSUS) HEAD AND BEAK. THIS BIRD LIVES IN THE ADIRONDACK FOREST PRESERVE IN - NARA - 554645.jpg",
+   "File:Greater crested tern has its unique greenish yellow beak.jpg",
+   "File:Eagle Closeup - Flickr - Pen Waggener.jpg"
+  ]
+ },
+ "nkuroko": {
+  "key": "wp:Fish scale",
+  "file": "File:Fish scales.jpg",
+  "by": "Rajesh dangi at English Wikipedia",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Fish_scales.jpg",
+  "alt": []
+ },
+ "egne": {
+  "key": "wp:Root",
+  "file": "File:A Above ground root.JPG",
+  "by": "Thamizhpparithi Maari",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A_Above_ground_root.JPG",
+  "alt": [
+   "File:Agriculture, etc. Wild palm tree showing a tangle of roots above ground LOC matpc.15620.jpg",
+   "File:The tree ground.jpg",
+   "File:This tree is the only one one the world that grows in the sea and grows its roots above the ground and not underground so it is one of the rarest trees in the world andis called the Mangrof tree and is located in Marsa Alam in Egypt.jpg",
+   "File:Stones and tree roots.jpg",
+   "File:Broken Tree in Nai Yang.jpg"
+  ]
+ },
+ "egkuki": {
+  "key": "wp:Plant stem",
+  "file": "File:Closeup of petrified wood (49883693893).jpg",
+  "by": "scott1346 from Mechanicsville, MD, USA",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Closeup_of_petrified_wood_(49883693893).jpg",
+  "alt": [
+   "File:Portulacaria afra 'Red Stem' Closeup 2350px.jpg",
+   "File:Small Hoya kerrii D1310 closeup of stem.jpg",
+   "File:CSIRO ScienceImage 4291 Closeup of recently burnt cane ready for harvest at Frank Balettas farm Brandon near Ayr Burdekin Irrigation Area SE of Townsville.jpg",
+   "File:CSIRO ScienceImage 4292 Closeup of recently burnt cane ready for harvest at Frank Balettas farm Brandon near Ayr Burdekin Irrigation Area SE of Townsville.jpg",
+   "File:Papaver orientale 'Pattys Plum' Head Closeup 2816px.jpg"
+  ]
+ },
+ "hnhimawari": {
+  "key": "wp:Common sunflower",
+  "file": "File:Sunflowers helianthus annuus.jpg",
+  "by": "Bruce Fritz, U.S. Department of Agriculture",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Sunflowers_helianthus_annuus.jpg",
+  "alt": [
+   "File:Helianthus annuus FR 2010.jpg",
+   "File:Helianthus annuus 'Tiffany' in the Jardin botanique Roger-Van den Hende 1.jpg",
+   "File:Helianthus annuus in Gers (1).jpg",
+   "File:Helianthus annuus 'Tall Double Sungold' (sunflower), field of double sunflowers (SaatPilot).jpg",
+   "File:Helianthus annuus field.jpg"
+  ]
+ },
+ "hnbotan": {
+  "key": "wp:ja:ボタン (植物)",
+  "file": "File:Paeonia suffruticosa01 2048.jpg",
+  "by": "663highland",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Paeonia_suffruticosa01_2048.jpg",
+  "alt": []
+ },
+ "trekokage": {
+  "key": "shade under large tree park bench",
+  "file": "File:Shaded picnic tables near warming house in Bancroft Park.jpg",
+  "by": "Aenet",
+  "lic": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Shaded_picnic_tables_near_warming_house_in_Bancroft_Park.jpg",
+  "alt": [
+   "File:Hawkins Park, City Island, NY.jpg",
+   "File:Maurie Jacobs Park in Eugene, Oregon (26733139894).jpg",
+   "File:Maurie Jacobs Park in Eugene, Oregon (27306877806).jpg",
+   "File:Maurie Jacobs Park in Eugene, Oregon (26733940713).jpg",
+   "File:Maurie Jacobs Park in Eugene, Oregon (27064848130).jpg"
+  ]
+ },
+ "kntakenoko": {
+  "key": "wp:Bamboo shoot",
+  "file": "File:Bamboo sprout2.JPG",
+  "by": "Haragayato",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Bamboo_sprout2.JPG",
+  "alt": []
+ },
+ "vgkyabetsu": {
+  "key": "wp:Cabbage",
+  "file": "File:Cabbage Tree Head beach, Shorncliffe IMGP5940.jpg",
+  "by": "John Robert McPherson",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cabbage_Tree_Head_beach,_Shorncliffe_IMGP5940.jpg",
+  "alt": [
+   "File:Cabbage Tree Head land slip, Shorncliffe DSCF7086.jpg",
+   "File:A halved head of white cabbage.jpg",
+   "File:Cabbage Tree Head beach, Shorncliffe IMGP5946.jpg",
+   "File:Cabbage Tree Head beach, Shorncliffe IMGP5945.jpg",
+   "File:Cabbage Tree Head beach, Shorncliffe IMGP5942.jpg"
+  ]
+ },
+ "vgkabocha": {
+  "key": "wp:Kabocha",
+  "file": "File:Kabocha squash dish.jpg",
+  "by": "Sdkb",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kabocha_squash_dish.jpg",
+  "alt": [
+   "File:Red Kabocha Squash.jpg",
+   "File:Danhobak salad (kabocha squash salad).jpg",
+   "File:Winter squash - kabocha.jpg",
+   "File:Cucurbita maxima kabocha USA orange variety.jpg",
+   "File:Kabocha squash at a farm in Varikuntapadu.jpg"
+  ]
+ },
+ "frbanana": {
+  "key": "wp:Banana",
+  "file": "File:Cavendish banana from Maracaibo.jpg",
+  "by": "Wilfredo Rodríguez (Wilfredor)",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cavendish_banana_from_Maracaibo.jpg",
+  "alt": [
+   "File:Table for Badnjak celebration (2026 Christmas Eve, Serbian Christmas celebrations).jpg",
+   "File:Banana on whitebackground.jpg",
+   "File:Kadalikkula.JPG",
+   "File:MAL-M7c-Malaya-Japanese Occupation-10 Dollars ND (1944).jpg",
+   "File:Bananas on black background 02.jpg"
+  ]
+ },
+ "trtsubame": {
+  "key": "wp:Barn swallow",
+  "file": "File:Rauchschwalbe Hirundo rustica.jpg",
+  "by": "Andreas Trepte",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Rauchschwalbe_Hirundo_rustica.jpg",
+  "alt": []
+ },
+ "seasame": {
+  "key": "wp:Great white shark",
+  "file": "File:White shark.jpg",
+  "by": "Pterantula (Terry Goss) at en.wikipedia",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:White_shark.jpg",
+  "alt": []
+ },
+ "skmaguro": {
+  "key": "wp:Pacific bluefin tuna",
+  "file": "File:マグロカレー（鶴亀屋食堂・浅虫温泉）20240127-P1037911.jpg",
+  "by": "くろふね",
+  "lic": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%9E%E3%82%B0%E3%83%AD%E3%82%AB%E3%83%AC%E3%83%BC%EF%BC%88%E9%B6%B4%E4%BA%80%E5%B1%8B%E9%A3%9F%E5%A0%82%E3%83%BB%E6%B5%85%E8%99%AB%E6%B8%A9%E6%B3%89%EF%BC%8920240127-P1037911.jpg",
+  "alt": [
+   "File:北方四島（バフンウニ）ダブル丼（マグロ・ウニ）（鶴亀屋食堂・浅虫温泉）20240127-P1037888.jpg",
+   "File:ダブル丼（本マグロ・生ウニ）（鶴亀屋食堂・浅虫温泉）20220910-P1003061.jpg",
+   "File:Fish4499 - Flickr - NOAA Photo Library.jpg",
+   "File:Chirurgie sur un petit thon pour marquage (Ifremer 00540-65178).jpg",
+   "File:Habit Burger - Ahi Tuna Filet sandwich.jpg"
+  ]
+ },
+ "skaji": {
+  "key": "wp:Japanese jack mackerel",
+  "file": "File:MaAji.jpg",
+  "by": "Izuzuki",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:MaAji.jpg",
+  "alt": []
+ },
+ "skiwashi": {
+  "key": "wp:ja:マイワシ",
+  "file": "File:Sardinops melanostictus.jpg",
+  "by": "Wikimedia Commons",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Sardinops_melanostictus.jpg",
+  "alt": []
+ },
+ "skanago": {
+  "key": "wp:ja:マアナゴ",
+  "file": "File:Conger myriaster.jpg",
+  "by": "Daiju Azuma",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Conger_myriaster.jpg",
+  "alt": []
+ },
+ "skhokke": {
+  "key": "wp:Okhotsk atka mackerel",
+  "file": "File:Pleurogrammus azonus 2.jpg",
+  "by": "No machine-readable author provided. Haplochromis assumed (based on copyright cl",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Pleurogrammus_azonus_2.jpg",
+  "alt": []
  }
 }
