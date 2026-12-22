@@ -6539,18 +6539,12 @@
   "alt": []
  },
  "ptriido": {
-  "key": "dog on leash",
-  "file": "File:中国バス「リードライナー」（専用塗装車両）.JPG",
-  "by": "Naocchi",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E3%83%90%E3%82%B9%E3%80%8C%E3%83%AA%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC%E3%80%8D%EF%BC%88%E5%B0%82%E7%94%A8%E5%A1%97%E8%A3%85%E8%BB%8A%E4%B8%A1%EF%BC%89.JPG",
-  "alt": [
-   "File:リード.jpg",
-   "File:リードするもギャラリー.jpg",
-   "File:リード・トラビスの画像.jpg",
-   "File:リードトラビスの画像.jpg",
-   "File:Prairie dog Theodore Roosevelt NP ND1.jpg"
-  ]
+  "key": "wp:de:Hundeleine",
+  "file": "File:Cave canem.JPG",
+  "by": "Wikimedia Commons",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Cave_canem.JPG",
+  "alt": []
  },
  "ptesa": {
   "key": "wp:Pet food",
@@ -6575,20 +6569,6 @@
   "lic": "CC BY-SA 2.0",
   "url": "https://commons.wikimedia.org/wiki/File:Pets_at_home_-_Forster_Square_Retail_Park_-_geograph.org.uk_-_1156676.jpg",
   "alt": []
- },
- "pthogoneko": {
-  "key": "cat in animal shelter",
-  "file": "File:Hirata Houseイロリ（復元）.jpg",
-  "by": "漱石の猫",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Hirata_House%E3%82%A4%E3%83%AD%E3%83%AA%EF%BC%88%E5%BE%A9%E5%85%83%EF%BC%89.jpg",
-  "alt": [
-   "File:猫です.jpg",
-   "File:富川淳志ハマナス記念碑.jpg",
-   "File:Himawari 20191013-01.jpg",
-   "File:Himawari 20191013-02.jpg",
-   "File:Himawari 20191013-03.jpg"
-  ]
  },
  "zotora": {
   "key": "wp:Tiger",
@@ -7934,16 +7914,12 @@
   ]
  },
  "knooba": {
-  "key": "Perilla frutescens var. crispa green",
-  "file": "File:Green- and purple-leafed shiso (perilla) (531760481).jpg",
-  "by": "Katie from USA",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Green-_and_purple-leafed_shiso_(perilla)_(531760481).jpg",
-  "alt": [
-   "File:Perilla frutescens var. crispa 001.jpg",
-   "File:Perilla frutescens var. crispa 002.jpg",
-   "File:Green shiso perilla.jpg"
-  ]
+  "key": "wp:zh:紫苏",
+  "file": "File:Perilla frutescens' flower.jpg",
+  "by": "Dalgial",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Perilla_frutescens%27_flower.jpg",
+  "alt": []
  },
  "knwasabi": {
   "key": "wp:ja:ワサビ",
@@ -8975,18 +8951,12 @@
   ]
  },
  "trhiyoko": {
-  "key": "baby chicken chick",
-  "file": "File:Common blackbird (Turdus merula) chicks 2 days old.jpg",
-  "by": "Romate",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Common_blackbird_(Turdus_merula)_chicks_2_days_old.jpg",
-  "alt": [
-   "File:Red-capped plover chick444.jpg",
-   "File:Mute swan cygnet pontoon in Prospect Park (80364).jpg",
-   "File:Sa-whitegreen-chickpea.jpg",
-   "File:India - Varanasi green peas - 2714.jpg",
-   "File:049 Jabiru chick in its nest in Encontro das Águas State Park Photo by Giles Laurent.jpg"
-  ]
+  "key": "wp:de:Küken",
+  "file": "File:Chicks hatching USDA95c1973.jpg",
+  "by": "USDA",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Chicks_hatching_USDA95c1973.jpg",
+  "alt": []
  },
  "skayu": {
   "key": "wp:ja:アユ",
@@ -9425,20 +9395,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Sharp_pencil.jpg",
   "alt": []
  },
- "pcdesuku": {
-  "key": "desktop PC monitor keyboard tower",
-  "file": "File:2004, unpacking second-hand computers from France, at CIJEF in Ouagadougou.jpg",
-  "by": "Syced",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:2004,_unpacking_second-hand_computers_from_France,_at_CIJEF_in_Ouagadougou.jpg",
-  "alt": [
-   "File:Magnification app - Sherm for Disabled And Here.png",
-   "File:Mackbook programming.jpg",
-   "File:Student using desktop computer at CIJEF in 2004.jpg",
-   "File:2004, unpacking second-hand computers from France, at CIJEF in Ouagadougou 3.jpg",
-   "File:NTBF volunteers setting up a computer at CIJEF, Ouagadougou.jpg"
-  ]
- },
  "treyashi": {
   "key": "wp:Phoenix canariensis",
   "file": "File:Phoenix canariensis (Puntallana) 01.jpg",
@@ -9448,16 +9404,16 @@
   "alt": []
  },
  "knpakuchii": {
-  "key": "fresh cilantro bunch",
-  "file": "File:Bumbu Rawon.jpg",
-  "by": "Herusutimbul",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Bumbu_Rawon.jpg",
+  "key": "wp:es:Coriandrum sativum",
+  "file": "File:A scene of Coriander leaves.JPG",
+  "by": "Thamizhpparithi Maari",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:A_scene_of_Coriander_leaves.JPG",
   "alt": [
-   "File:A scene of Coriander leaves.JPG",
    "File:日本の「きざみパクチー」.jpg",
-   "File:Flor de Cilantro Mexicano.jpg",
    "File:Coriandrum sativum (Flora of Tajikistan).png",
+   "File:Flor de Cilantro Mexicano.jpg",
+   "File:Flor de Cilantro.jpg",
    "File:Hydroponic herb garden.jpg"
   ]
  },
@@ -9474,5 +9430,21 @@
    "File:Garlic bulbs in a bag.jpg",
    "File:Bulbs of Garlic Displayed For Sale At A Local Market.jpg"
   ]
+ },
+ "ptkubiwa": {
+  "key": "wp:de:Hundehalsband",
+  "file": "File:QuickCollarNeck wb.jpg",
+  "by": "The original uploader was Elf at English Wikipedia.",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:QuickCollarNeck_wb.jpg",
+  "alt": []
+ },
+ "egnae": {
+  "key": "wp:es:Plántula",
+  "file": "File:Cornus seedling.png",
+  "by": "W.H.L. @ USDA-NRCS PLANTS Database",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Cornus_seedling.png",
+  "alt": []
  }
 }
