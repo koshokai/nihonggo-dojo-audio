@@ -4165,53 +4165,43 @@
  },
  "nkwanwan": {
   "q": "dog barking",
-  "w": "ワンワン",
-  "skip": true
+  "w": "ワンワン"
  },
  "nknyaa": {
-  "q": "cat meowing",
-  "w": "ニャー",
-  "skip": true
+  "q": "cat meowing mouth open",
+  "w": "ニャー"
  },
  "nkmoo": {
-  "q": "cow mooing pasture",
-  "w": "モー",
-  "skip": true
+  "q": "cow mooing",
+  "w": "モー"
  },
  "nkhihiin": {
   "q": "horse neighing",
-  "w": "ヒヒーン",
-  "skip": true
+  "w": "ヒヒーン"
  },
  "nkbuubuu": {
-  "q": "domestic pig snout closeup",
-  "w": "ブーブー",
-  "skip": true
+  "q": "piglets feeding",
+  "w": "ブーブー"
  },
  "nkmee": {
   "q": "sheep bleating",
-  "w": "メー",
-  "skip": true
+  "w": "メー"
  },
  "nkkokekokkoo": {
   "q": "rooster crowing",
-  "w": "コケコッコー",
-  "skip": true
+  "w": "コケコッコー"
  },
  "nkchunchun": {
-  "q": "Passer montanus sparrow singing",
-  "w": "チュンチュン",
-  "skip": true
+  "q": "sparrow singing",
+  "w": "チュンチュン"
  },
  "nkkaakaa": {
-  "q": "Corvus macrorhynchos crow calling",
-  "w": "カーカー",
-  "skip": true
+  "q": "crow cawing",
+  "w": "カーカー"
  },
  "nkkerokero": {
-  "q": "Japanese tree frog calling vocal sac",
-  "w": "ケロケロ",
-  "skip": true
+  "q": "frog calling vocal sac",
+  "w": "ケロケロ"
  },
  "nkshippo": {
   "q": "dog wagging tail",
@@ -4255,8 +4245,7 @@
  },
  "nktoumin": {
   "q": "hibernating dormouse",
-  "w": "冬眠",
-  "skip": true
+  "w": "冬眠"
  },
  "nkmure": {
   "q": "herd of deer Nara park",
@@ -4435,9 +4424,8 @@
   "w": "花束"
  },
  "hnhanakotoba": {
-  "q": "floriography language of flowers",
-  "w": "花言葉",
-  "skip": true
+  "q": "yellow roses bouquet",
+  "w": "花言葉"
  },
  "tretake": {
   "q": "Phyllostachys bamboo culms",
@@ -4784,14 +4772,12 @@
   "w": "干し柿"
  },
  "frkajuu": {
-  "q": "fruit juice glass",
-  "w": "果汁",
-  "skip": true
+  "q": "orange juice glass",
+  "w": "果汁"
  },
  "frshun": {
-  "q": "Japanese vegetable market stall",
-  "w": "旬",
-  "skip": true
+  "q": "seasonal vegetables farmers market Japan",
+  "w": "旬"
  },
  "trsuzume": {
   "q": "Passer montanus Japan",
