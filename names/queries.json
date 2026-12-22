@@ -4165,43 +4165,53 @@
  },
  "nkwanwan": {
   "q": "dog barking",
-  "w": "ワンワン"
+  "w": "ワンワン",
+  "skip": true
  },
  "nknyaa": {
   "q": "cat meowing mouth open",
-  "w": "ニャー"
+  "w": "ニャー",
+  "skip": true
  },
  "nkmoo": {
   "q": "cow mooing",
-  "w": "モー"
+  "w": "モー",
+  "skip": true
  },
  "nkhihiin": {
   "q": "horse neighing",
-  "w": "ヒヒーン"
+  "w": "ヒヒーン",
+  "skip": true
  },
  "nkbuubuu": {
   "q": "piglets feeding",
-  "w": "ブーブー"
+  "w": "ブーブー",
+  "skip": true
  },
  "nkmee": {
   "q": "sheep bleating",
-  "w": "メー"
+  "w": "メー",
+  "skip": true
  },
  "nkkokekokkoo": {
   "q": "rooster crowing",
-  "w": "コケコッコー"
+  "w": "コケコッコー",
+  "skip": true
  },
  "nkchunchun": {
   "q": "sparrow singing",
-  "w": "チュンチュン"
+  "w": "チュンチュン",
+  "skip": true
  },
  "nkkaakaa": {
   "q": "crow cawing",
-  "w": "カーカー"
+  "w": "カーカー",
+  "skip": true
  },
  "nkkerokero": {
   "q": "frog calling vocal sac",
-  "w": "ケロケロ"
+  "w": "ケロケロ",
+  "skip": true
  },
  "nkshippo": {
   "q": "dog wagging tail",
@@ -4245,7 +4255,8 @@
  },
  "nktoumin": {
   "q": "hibernating dormouse",
-  "w": "冬眠"
+  "w": "冬眠",
+  "skip": true
  },
  "nkmure": {
   "q": "herd of deer Nara park",
@@ -4425,7 +4436,8 @@
  },
  "hnhanakotoba": {
   "q": "yellow roses bouquet",
-  "w": "花言葉"
+  "w": "花言葉",
+  "skip": true
  },
  "tretake": {
   "q": "Phyllostachys bamboo culms",
@@ -4773,11 +4785,13 @@
  },
  "frkajuu": {
   "q": "orange juice glass",
-  "w": "果汁"
+  "w": "果汁",
+  "skip": true
  },
  "frshun": {
   "q": "seasonal vegetables farmers market Japan",
-  "w": "旬"
+  "w": "旬",
+  "skip": true
  },
  "trsuzume": {
   "q": "Passer montanus Japan",
