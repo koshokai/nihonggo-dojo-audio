@@ -55,7 +55,7 @@ jobs:
         timeout-minutes: 20
         run: |
           which ffmpeg || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
-          pip install -q torch==2.15.0 torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
           pip install -q -e /tmp/MeloTTS numpy
           [ "${{ inputs.which }}" = retake ] && pip install -q funasr modelscope cn2an || true

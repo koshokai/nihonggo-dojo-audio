@@ -207,7 +207,7 @@ jobs:
       - name: Install MeloTTS + Kokoro（MeloTTS 读不好的句子换 Kokoro）
         run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg
-          pip install -q torch==2.15.0 torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
           pip install -q -e /tmp/MeloTTS "kokoro>=0.9" "misaki[zh]" soundfile
           python -m unidic download
@@ -250,7 +250,7 @@ jobs:
       - name: Install MeloTTS + Kokoro + FunASR
         run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg espeak-ng
-          pip install -q torch==2.15.0 torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
           pip install -q -e /tmp/MeloTTS funasr modelscope cn2an "kokoro>=0.9" "misaki[zh]" soundfile
           python -m unidic download
@@ -319,7 +319,7 @@ jobs:
       - name: Install MeloTTS + Kokoro + FunASR
         run: |
           sudo apt-get update -q && sudo apt-get install -yq ffmpeg espeak-ng
-          pip install -q torch==2.15.0 torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           git clone -q --depth 1 https://github.com/myshell-ai/MeloTTS /tmp/MeloTTS
           pip install -q -e /tmp/MeloTTS funasr modelscope cn2an "kokoro>=0.9" "misaki[zh]" soundfile
           python -m unidic download
