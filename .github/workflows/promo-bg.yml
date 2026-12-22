@@ -2,6 +2,10 @@
 name: Promo background photos
 on:
   workflow_dispatch:
+    inputs:
+      q:
+        description: 只找图：关键词用 | 隔开（留空 = 下载 bg-photos.json 里的）
+        default: ''
   push:
     branches: [main]
     paths: [promo/bg-photos.json, promo/fetch_bg.py]
@@ -14,7 +18,19 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: promo
-      - run: python3 promo/fetch_bg.py
+      - name: Search only
+        if: inputs.q != ''
+        env:
+          Q: ${{ inputs.q }}
+        run: pip install -q pillow && python3 promo/find_bg.py "$Q"
+      - uses: actions/upload-artifact@v4
+        if: inputs.q != ''
+        with:
+          name: found
+          path: out
+          retention-days: 3
+      - if: inputs.q == ''
+        run: python3 promo/fetch_bg.py
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"

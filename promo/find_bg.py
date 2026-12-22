@@ -1,0 +1,28 @@
+# 找宣传视频能用的照片（在 GitHub 上跑，promo-bg.yml 手动运行时填 q）：Wikimedia Commons 搜索，只列 CC0 / 公有领域 / CC BY、宽 1600 以上的，
+# 每个关键词出一张带编号的缩略图拼图 out/<n>.jpg 和清单 out/list.json（构建产物，不提交）
+import io, json, os, re, sys, time, urllib.parse, urllib.request
+from PIL import Image, ImageDraw
+UA = 'NihongoDojo/1.0 (https://koshokai.github.io/nihonggo-dojo/; photo credits shown in the video)'
+def get(u):
+    for k in range(5):
+        try: return urllib.request.urlopen(urllib.request.Request(u, headers={'User-Agent': UA}), timeout=60).read()
+        except Exception as e:
+            print('retry', k, str(e)[:60], flush=True); time.sleep(8 * (k + 1))
+os.makedirs('out', exist_ok=True); res = {}
+strip = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s or '')).strip()
+for n, q in enumerate(x.strip() for x in sys.argv[1].split('|')):
+    r = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'format': 'json', 'generator': 'search', 'gsrnamespace': 6, 'gsrsearch': q + ' filetype:bitmap',
+        'gsrlimit': 50, 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata', 'iiurlwidth': 330, 'iiextmetadatafilter': 'LicenseShortName|Artist'}))
+    L = []
+    for p in sorted((json.loads(r) if r else {}).get('query', {}).get('pages', {}).values(), key=lambda p: p['index']):
+        i = p['imageinfo'][0]; m = i['extmetadata']; lic = m.get('LicenseShortName', {}).get('value', '')
+        if re.match(r'^(CC0|Public domain|CC BY [\d.]+)$', lic) and i['width'] >= 1600: L.append({'title': p['title'], 'author': strip(m.get('Artist', {}).get('value')), 'license': lic, 'page': i['descriptionurl'], 'w': i['width'], 'h': i['height'], 'th': i['thumburl']})
+    L = L[:15]; sh = Image.new('RGB', (5 * 330, 3 * 250), 'white'); d = ImageDraw.Draw(sh)
+    for k, x in enumerate(L):
+        b = get(x.pop('th'))
+        if b:
+            im = Image.open(io.BytesIO(b)).convert('RGB'); im.thumbnail((324, 244)); sh.paste(im, (k % 5 * 330, k // 5 * 250)); d.rectangle((k % 5 * 330, k // 5 * 250, k % 5 * 330 + 40, k // 5 * 250 + 24), fill='black'); d.text((k % 5 * 330 + 8, k // 5 * 250 + 6), str(k), fill='yellow')
+        time.sleep(.5)
+    sh.save(f'out/{n}.jpg'); res[q] = L; print('##', n, q, len(L))
+    for k, x in enumerate(L): print('  ', k, x['title'], x['license'], f"{x['w']}x{x['h']}")
+    json.dump(res, open('out/list.json', 'w'), ensure_ascii=False); time.sleep(3)
