@@ -2909,7 +2909,8 @@
  },
  "pcdesuku": {
   "q": "desktop PC monitor keyboard tower",
-  "w": "デスクトップパソコン"
+  "w": "デスクトップパソコン",
+  "wp": "de:Desktop-Computer"
  },
  "pckiiboodo": {
   "q": "Japanese keyboard layout JIS",
@@ -3892,11 +3893,13 @@
  },
  "ptkubiwa": {
   "q": "dog wearing collar portrait",
-  "w": "首輪"
+  "w": "首輪",
+  "wp": "de:Hundehalsband"
  },
  "ptriido": {
   "q": "dog on leash",
-  "w": "リード"
+  "w": "リード",
+  "wp": "de:Hundeleine"
  },
  "ptesa": {
   "q": "dry pet food bowl",
@@ -3925,7 +3928,8 @@
  },
  "pthogoneko": {
   "q": "cat in animal shelter",
-  "w": "保護猫"
+  "w": "保護猫",
+  "skip": true
  },
  "zoraion": {
   "q": "lion Panthera leo male",
@@ -4418,7 +4422,8 @@
  },
  "egnae": {
   "q": "vegetable seedlings in tray",
-  "w": "苗"
+  "w": "苗",
+  "wp": "es:Plántula"
  },
  "egkyuukon": {
   "q": "tulip bulbs",
@@ -4764,7 +4769,8 @@
  },
  "knooba": {
   "q": "Perilla frutescens var. crispa green",
-  "w": "大葉"
+  "w": "大葉",
+  "wp": "zh:紫苏"
  },
  "knmitsuba": {
   "q": "Cryptotaenia japonica mitsuba",
@@ -4783,7 +4789,8 @@
  },
  "knpakuchii": {
   "q": "fresh cilantro bunch",
-  "w": "パクチー"
+  "w": "パクチー",
+  "wp": "es:Coriandrum sativum"
  },
  "knbajiru": {
   "q": "basil leaves Ocimum basilicum",
@@ -4837,7 +4844,8 @@
  },
  "vghourensou": {
   "q": "spinach leaves bunch",
-  "w": "ほうれん草"
+  "w": "ほうれん草",
+  "wp": "ja:ホウレンソウ"
  },
  "vgkomatsuna": {
   "q": "komatsuna",
@@ -5118,7 +5126,8 @@
  },
  "trhiyoko": {
   "q": "baby chicken chick",
-  "w": "ひよこ"
+  "w": "ひよこ",
+  "wp": "de:Küken"
  },
  "trahiru": {
   "q": "American Pekin duck",
