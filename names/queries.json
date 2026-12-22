@@ -1145,7 +1145,7 @@
  "kaimonokago": {
   "q": "Shopping basket supermarket",
   "w": "買い物かご",
-  "wp": "ja:買い物かご"
+  "skip": true
  },
  "kaato": {
   "q": "Shopping cart supermarket",
@@ -1638,7 +1638,7 @@
  "madori": {
   "q": "Japanese apartment floor plan",
   "w": "間取り",
-  "wp": "ja:間取り"
+  "skip": true
  },
  "intaahon": {
   "q": "Intercom door phone",
@@ -1735,7 +1735,7 @@
  "sodaigomi": {
   "q": "oversized garbage sticker Japan",
   "w": "粗大ゴミ",
-  "wp": "ja:粗大ごみ"
+  "skip": true
  },
  "gomisuteba": {
   "q": "Garbage collection point Japan",
@@ -1797,7 +1797,8 @@
  },
  "karasuyokenetto": {
   "q": "garbage net crows Japan",
-  "w": "カラスよけネット"
+  "w": "カラスよけネット",
+  "skip": true
  },
  "kaishuu": {
   "q": "supermarket recycling collection box Japan",
@@ -2471,7 +2472,7 @@
  "shtowelket": {
   "q": "towel blanket タオルケット",
   "w": "タオルケット",
-  "wp": "ja:タオルケット"
+  "skip": true
  },
  "shdenkimoufu": {
   "q": "electric blanket",
@@ -2510,11 +2511,13 @@
  },
  "shbutonbasami": {
   "q": "布団ばさみ",
-  "w": "布団ばさみ"
+  "w": "布団ばさみ",
+  "skip": true
  },
  "shasshuku": {
   "q": "vacuum storage bag 圧縮袋",
-  "w": "圧縮袋"
+  "w": "圧縮袋",
+  "skip": true
  },
  "shnegoza": {
   "q": "ござ い草",
@@ -2537,7 +2540,7 @@
  "shtsupparibou": {
   "q": "突っ張り棒",
   "w": "突っ張り棒",
-  "wp": "ja:突っ張り棒"
+  "skip": true
  },
  "shshuunoubox": {
   "q": "storage box plastic container",
@@ -2564,7 +2567,7 @@
  "shsteelrack": {
   "q": "steel wire shelving rack",
   "w": "スチールラック",
-  "wp": "ja:スチールラック"
+  "skip": true
  },
  "shtansu": {
   "q": "箪笥 tansu chest",
@@ -2706,7 +2709,7 @@
  "nijoshitsuzai": {
   "q": "除湿剤",
   "w": "除湿剤",
-  "wp": "ja:除湿剤"
+  "skip": true
  },
  "nishoushuuzai": {
   "q": "air freshener deodorizer",
@@ -2727,7 +2730,7 @@
  "sowaipaa": {
   "q": "floor wiper sheet mop Japan",
   "w": "フローリングワイパー",
-  "wp": "ja:フローリングワイパー"
+  "skip": true
  },
  "sohouki": {
   "q": "Japanese broom houki",
@@ -2762,7 +2765,7 @@
  "sonetto": {
   "q": "laundry net mesh bag",
   "w": "洗濯ネット",
-  "wp": "ja:洗濯ネット"
+  "skip": true
  },
  "sobasami": {
   "q": "clothespin laundry",
@@ -2799,7 +2802,8 @@
  },
  "sokabitori": {
   "q": "mold remover spray bathroom",
-  "w": "カビ取り剤"
+  "w": "カビ取り剤",
+  "skip": true
  },
  "sojuusou": {
   "q": "baking soda powder cleaning",
@@ -2885,7 +2889,7 @@
  "bushitajiki": {
   "q": "shitajiki pencil board",
   "w": "下敷き",
-  "wp": "Shitajiki"
+  "skip": true
  },
  "bufudebako": {
   "q": "pencil case Japan",
@@ -2904,9 +2908,8 @@
   "w": "ノートパソコン"
  },
  "pcdesuku": {
-  "q": "desktop computer tower",
-  "w": "デスクトップパソコン",
-  "wp": "ja:デスクトップパソコン"
+  "q": "desktop PC monitor keyboard tower",
+  "w": "デスクトップパソコン"
  },
  "pckiiboodo": {
   "q": "Japanese keyboard layout JIS",
@@ -3888,12 +3891,11 @@
   "wp": "Neon tetra"
  },
  "ptkubiwa": {
-  "q": "dog collar",
-  "w": "首輪",
-  "wp": "ja:首輪"
+  "q": "dog wearing collar portrait",
+  "w": "首輪"
  },
  "ptriido": {
-  "q": "dog walking on leash",
+  "q": "dog on leash",
   "w": "リード"
  },
  "ptesa": {
@@ -3922,9 +3924,8 @@
   "wp": "Pet store"
  },
  "pthogoneko": {
-  "q": "cat animal shelter adoption",
-  "w": "保護猫",
-  "wp": "Animal shelter"
+  "q": "cat in animal shelter",
+  "w": "保護猫"
  },
  "zoraion": {
   "q": "lion Panthera leo male",
@@ -4383,7 +4384,7 @@
  "egkuki": {
   "q": "plant stem closeup",
   "w": "茎",
-  "wp": "ja:茎"
+  "skip": true
  },
  "egha": {
   "q": "green leaf closeup",
@@ -4416,9 +4417,8 @@
   "wp": "Vine"
  },
  "egnae": {
-  "q": "tomato seedlings in pots",
-  "w": "苗",
-  "wp": "ja:苗"
+  "q": "vegetable seedlings in tray",
+  "w": "苗"
  },
  "egkyuukon": {
   "q": "tulip bulbs",
@@ -4763,7 +4763,7 @@
   "wp": "ja:ミョウガ"
  },
  "knooba": {
-  "q": "green shiso leaves",
+  "q": "Perilla frutescens var. crispa green",
   "w": "大葉"
  },
  "knmitsuba": {
@@ -4782,9 +4782,8 @@
   "wp": "Zanthoxylum piperitum"
  },
  "knpakuchii": {
-  "q": "coriander leaves cilantro",
-  "w": "パクチー",
-  "wp": "ja:コリアンダー"
+  "q": "fresh cilantro bunch",
+  "w": "パクチー"
  },
  "knbajiru": {
   "q": "basil leaves Ocimum basilicum",
@@ -4837,9 +4836,8 @@
   "wp": "Napa cabbage"
  },
  "vghourensou": {
-  "q": "spinach leaves",
-  "w": "ほうれん草",
-  "wp": "Spinach"
+  "q": "spinach leaves bunch",
+  "w": "ほうれん草"
  },
  "vgkomatsuna": {
   "q": "komatsuna",
@@ -4897,9 +4895,8 @@
   "wp": "Allium tuberosum"
  },
  "vgshouga": {
-  "q": "ginger root",
-  "w": "しょうが",
-  "wp": "de:Ingwer"
+  "q": "fresh ginger rhizome",
+  "w": "しょうが"
  },
  "vgninniku": {
   "q": "garlic bulbs",
@@ -5120,7 +5117,7 @@
   "wp": "Chicken"
  },
  "trhiyoko": {
-  "q": "yellow chicks",
+  "q": "baby chicken chick",
   "w": "ひよこ"
  },
  "trahiru": {
@@ -5239,9 +5236,8 @@
   "wp": "Ocellaris clownfish"
  },
  "skmaguro": {
-  "q": "Thunnus orientalis",
-  "w": "マグロ",
-  "wp": "ja:クロマグロ"
+  "q": "tuna Tsukiji fish market",
+  "w": "マグロ"
  },
  "sksake": {
   "q": "Oncorhynchus keta",
