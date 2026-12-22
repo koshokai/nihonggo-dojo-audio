@@ -6459,18 +6459,12 @@
   ]
  },
  "shkakebuton": {
-  "key": "wp:ja:掛け布団",
-  "file": "File:Blue, pink, white, purple crochet blanket 2.jpg",
-  "by": "999real",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Blue,_pink,_white,_purple_crochet_blanket_2.jpg",
-  "alt": [
-   "File:Blue, pink, white, purple crochet blanket 1.jpg",
-   "File:A blanket designed as a 500 euro banknote (front).JPG",
-   "File:Chupaca Peru- Aguayo- Manta cloth for sale 2019.jpg",
-   "File:Woolen blanket from Salhus Væverier, Norway.jpg",
-   "File:Burel Fábrica Camello Seia.jpg"
-  ]
+  "key": "wp:Duvet",
+  "file": "File:La cama deshecha (2724466831).jpg",
+  "by": "losmininos",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:La_cama_deshecha_(2724466831).jpg",
+  "alt": []
  },
  "ptinu": {
   "key": "wp:Dog",
@@ -8550,14 +8544,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:W_sijimi4041.jpg",
   "alt": []
  },
- "sankakukoonaa": {
-  "key": "wp:ja:三角コーナー",
-  "file": "File:Tokaido-Shinkansen Shin-Yokohama railway track maintenancea yard office 01.jpg",
-  "by": "Dr.yellow",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Tokaido-Shinkansen_Shin-Yokohama_railway_track_maintenancea_yard_office_01.jpg",
-  "alt": []
- },
  "yukata": {
   "key": "wp:Yukata",
   "file": "File:Himeji Yukata Matsuri 2009p1 006.jpg",
@@ -8567,19 +8553,11 @@
   "alt": []
  },
  "reji": {
-  "key": "wp:Cash register",
-  "file": "File:Old National Cash Register.jpg",
-  "by": "Biser Todorov",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Old_National_Cash_Register.jpg",
-  "alt": []
- },
- "takuhaibin": {
-  "key": "wp:ja:宅配便",
-  "file": "File:FEDEX Freight (8915186339).jpg",
-  "by": "Tomás Del Coro from Las Vegas, Nevada, USA",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:FEDEX_Freight_(8915186339).jpg",
+  "key": "wp:Point of sale",
+  "file": "File:Cash Registers.JPG",
+  "by": "Marlith",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Cash_Registers.JPG",
   "alt": []
  },
  "kopiiki": {
@@ -8615,35 +8593,22 @@
   "alt": []
  },
  "kairo": {
-  "key": "wp:Hand warmer",
-  "file": "File:Hand warmer.jpg",
-  "by": "No machine-readable author provided. Velela assumed (based on copyright claims).",
+  "key": "wp:ja:懐炉",
+  "file": "File:Snow crystallization in Akureyri 2005-02-26 17-31-28.jpeg",
+  "by": "Ævar Arnfjörð Bjarmason",
   "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Hand_warmer.jpg",
-  "alt": []
+  "url": "https://commons.wikimedia.org/wiki/File:Snow_crystallization_in_Akureyri_2005-02-26_17-31-28.jpeg",
+  "alt": [
+   "File:JP 日本 Japan 沖繩 OKINAWA Route 253 浦西 Chome AEON Style Food Supermarket January 2025 R12S.jpg",
+   "File:De två huvudtyperna av handvärmare.jpg"
+  ]
  },
  "kashitsuki": {
-  "key": "wp:Humidifier",
-  "file": "File:Furnace humidifier.jpg",
-  "by": "Needforspeed888",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Furnace_humidifier.jpg",
-  "alt": []
- },
- "yukigassen": {
-  "key": "wp:Snowball fight",
-  "file": "File:Fritz Freund - Schneeballschlacht II.jpg",
-  "by": "Fritz Freund",
+  "key": "wp:ja:加湿器",
+  "file": "File:SKJ18主图5.jpg",
+  "by": "Qlptech",
   "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Fritz_Freund_-_Schneeballschlacht_II.jpg",
-  "alt": []
- },
- "sotsugyoushiki": {
-  "key": "wp:ja:卒業式",
-  "file": "File:卒業式 学位読み上げ 01.jpg",
-  "by": "大阪大学",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E5%8D%92%E6%A5%AD%E5%BC%8F_%E5%AD%A6%E4%BD%8D%E8%AA%AD%E3%81%BF%E4%B8%8A%E3%81%92_01.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:SKJ18%E4%B8%BB%E5%9B%BE5.jpg",
   "alt": []
  },
  "nyuugakushiki": {
@@ -8660,57 +8625,6 @@
   "by": "Wikimedia Commons",
   "lic": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Prescription_form_of_Japan.jpg",
-  "alt": []
- },
- "konagusuri": {
-  "key": "wp:ja:散剤",
-  "file": "File:Various-tablets.JPG",
-  "by": "Tatsundo h",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Various-tablets.JPG",
-  "alt": []
- },
- "shippu": {
-  "key": "wp:ja:湿布",
-  "file": "File:Linseed flax (Linum usitatissimum), near Whitsbury - geograph.org.uk - 1377610.jpg",
-  "by": "Trish Steel",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Linseed_flax_(Linum_usitatissimum),_near_Whitsbury_-_geograph.org.uk_-_1377610.jpg",
-  "alt": [
-   "File:Tokuhon.jpg",
-   "File:Schoolgirl Into Nurse- Medical Training in Britain, 1942 D8770.jpg",
-   "File:BandAid.jpg",
-   "File:Schoolgirl Into Nurse- Medical Training in Britain, 1942 D8771.jpg"
-  ]
- },
- "bansoukou": {
-  "key": "wp:Adhesive bandage",
-  "file": "File:Front and back of adhesive bandage sold with esoteric message of alleged 'healing forces' No.2.jpg",
-  "by": "Pittigrilli",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Front_and_back_of_adhesive_bandage_sold_with_esoteric_message_of_alleged_%27healing_forces%27_No.2.jpg",
-  "alt": [
-   "File:Front and back of adhesive bandage sold with esoteric message of alleged 'healing forces'.jpg",
-   "File:Adhesive bandage.jpg",
-   "File:Plåster - Adhesive bandage - 2025.jpg",
-   "File:Adhesive surgical paper tape.jpg",
-   "File:Heftpflaster Cosmopor E 01 (fcm).jpg"
-  ]
- },
- "kyuukyuusha": {
-  "key": "wp:ja:救急車",
-  "file": "File:RTW des SMD.jpg",
-  "by": "Pseudo999",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:RTW_des_SMD.jpg",
-  "alt": []
- },
- "chirashi": {
-  "key": "wp:Flyer (pamphlet)",
-  "file": "File:Without breaking stride, homeward bound commuter as the Staten Island Ferry Terminal reaches for leaflet from street... - NARA - 549907.jpg",
-  "by": "Wil Blanche",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Without_breaking_stride,_homeward_bound_commuter_as_the_Staten_Island_Ferry_Terminal_reaches_for_leaflet_from_street..._-_NARA_-_549907.jpg",
   "alt": []
  },
  "tabehoudai": {
@@ -8745,14 +8659,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Male_student_uniform_in_store_-_Japan_May_03_2019_07-55PM.jpeg",
   "alt": []
  },
- "seeraafuku": {
-  "key": "wp:ja:セーラー服",
-  "file": "File:Heeresgeschichtliches Museum - uniform of sailor from SMS Kaiserin Elisabeth.jpg",
-  "by": "Pudelek",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Heeresgeschichtliches_Museum_-_uniform_of_sailor_from_SMS_Kaiserin_Elisabeth.jpg",
-  "alt": []
- },
  "kingyosukui": {
   "key": "wp:Goldfish scooping",
   "file": "File:20140729 Ichijima-Kawasuso Matsuri 市島川裾祭金魚すくい（丹波市市島町）DSCF0566.JPG",
@@ -8769,14 +8675,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Fan_series.jpg",
   "alt": []
  },
- "hiyakedome": {
-  "key": "wp:Sunscreen",
-  "file": "File:Sunscreen on back under normal and UV light.jpg",
-  "by": "Photograph by Andrew Steele (https://andrewsteele.co.uk), jointly released into ",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Sunscreen_on_back_under_normal_and_UV_light.jpg",
-  "alt": []
- },
  "otsukimi": {
   "key": "wp:Tsukimi",
   "file": "File:Tsukimi,moon-viewing-party,japan.JPG",
@@ -8785,28 +8683,12 @@
   "url": "https://commons.wikimedia.org/wiki/File:Tsukimi,moon-viewing-party,japan.JPG",
   "alt": []
  },
- "tsukimidango": {
-  "key": "wp:ja:月見団子",
-  "file": "File:Mitarashi dango 001.jpg",
-  "by": "Ocdp",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:Mitarashi_dango_001.jpg",
-  "alt": []
- },
  "shichigosan": {
   "key": "wp:Shichi-Go-San",
   "file": "File:Shichigosan boy.jpg",
   "by": "Japanexperterna.se",
   "lic": "CC BY-SA 3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Shichigosan_boy.jpg",
-  "alt": []
- },
- "chitoseame": {
-  "key": "wp:ja:千歳飴",
-  "file": "File:Shichigosan at Ikuta Jinja Shrine.JPG",
-  "by": "Bergmann at Japanese Wikipedia",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Shichigosan_at_Ikuta_Jinja_Shrine.JPG",
   "alt": []
  },
  "oshiire": {
@@ -8831,22 +8713,6 @@
   "by": "Uri",
   "lic": "CC BY-SA 3.0",
   "url": "https://commons.wikimedia.org/wiki/File:%E9%9B%BB%E7%81%AF%E5%88%86%E9%9B%BB%E7%9B%A4_(%E5%9F%8B%E8%BE%BC%E5%9E%8B).JPG",
-  "alt": []
- },
- "aikagi": {
-  "key": "wp:Key (lock)",
-  "file": "File:Solex 99 30 padlock with keys (DSCF2659).jpg",
-  "by": "Trougnouf",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg",
-  "alt": []
- },
- "namagomi": {
-  "key": "wp:Food waste",
-  "file": "File:Food Waste Fiasco (15819007150).jpg",
-  "by": "Sean Aranda",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Food_Waste_Fiasco_(15819007150).jpg",
   "alt": []
  },
  "shoumeishashin": {
@@ -8879,38 +8745,12 @@
   "url": "https://commons.wikimedia.org/wiki/File:Genkinkakitome.jpg",
   "alt": []
  },
- "higasa": {
-  "key": "wp:ja:日傘",
-  "file": "File:この先 段差あり SAFETY FIRST 2017 (35903712790).jpg",
-  "by": "austin Lan from Sendai, Japan",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%81%93%E3%81%AE%E5%85%88_%E6%AE%B5%E5%B7%AE%E3%81%82%E3%82%8A_SAFETY_FIRST_2017_(35903712790).jpg",
-  "alt": [
-   "File:A woman with an umbrella and the confused donut shop - Flickr - Sergiy Galyonkin.jpg"
-  ]
- },
- "biniirugasa": {
-  "key": "wp:ja:ビニール傘",
-  "file": "File:Hà Anh.jpg",
-  "by": "yunguyen666",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:H%C3%A0_Anh.jpg",
-  "alt": []
- },
  "shbutoncover": {
   "key": "wp:Duvet cover",
   "file": "File:Folded duvetcover.JPG",
   "by": "Maniago",
   "lic": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:Folded_duvetcover.JPG",
-  "alt": []
- },
- "shmakuracover": {
-  "key": "wp:ja:枕カバー",
-  "file": "File:Dakimakura, 2view s-2424069217.webp",
-  "by": "冷床系",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Dakimakura,_2view_s-2424069217.webp",
   "alt": []
  },
  "shbutontataki": {
@@ -8921,42 +8761,12 @@
   "url": "https://commons.wikimedia.org/wiki/File:Mattenklopper.jpg",
   "alt": []
  },
- "shnegoza": {
-  "key": "wp:ja:茣蓙",
-  "file": "File:干し (35048241826).jpg",
-  "by": "sayo ts",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E5%B9%B2%E3%81%97_(35048241826).jpg",
-  "alt": [
-   "File:NDL-DC 1304641 Utagawa Kunisada crd.jpg",
-   "File:Africa day celebration a the office of a company.62.jpg",
-   "File:災害用救援物資 日本赤十字社 毛布 緊急セット バスタオル RYOBI (40492414631).jpg",
-   "File:スギナ干し.jpg",
-   "File:Nissin Cup noodle and Soup noodle 1.jpg"
-  ]
- },
- "shfukku": {
-  "key": "wp:Hook",
-  "file": "File:KamAZ-53213 Kranaufbau.jpg",
-  "by": "Photographer: Mosbatho",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:KamAZ-53213_Kranaufbau.jpg",
-  "alt": []
- },
  "shcolorbox": {
   "key": "wp:ja:カラーボックス",
   "file": "File:IKEA Billy bookshelf (80x106 cm birch veneer).jpg",
   "by": "Magnus Bäck",
   "lic": "Public domain",
   "url": "https://commons.wikimedia.org/wiki/File:IKEA_Billy_bookshelf_(80x106_cm_birch_veneer).jpg",
-  "alt": []
- },
- "shhangerrack": {
-  "key": "wp:Clothes valet",
-  "file": "File:Gentleman's Oak Valet.jpg",
-  "by": "Ben Coombs",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Gentleman%27s_Oak_Valet.jpg",
   "alt": []
  },
  "shkyuuban": {
@@ -8983,22 +8793,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Ziplock.jpg",
   "alt": []
  },
- "nibodysoap": {
-  "key": "wp:Shower gel",
-  "file": "File:Shower Gel.jpg",
-  "by": "Chris Nichols",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Shower_Gel.jpg",
-  "alt": []
- },
- "nihandsoap": {
-  "key": "wp:ja:ハンドソープ",
-  "file": "File:Soap Shop, Tübingen (2019).jpg",
-  "by": "Olga Ernst",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Soap_Shop,_T%C3%BCbingen_(2019).jpg",
-  "alt": []
- },
  "sohyouhaku": {
   "key": "wp:ja:漂白剤",
   "file": "File:Kitchen bleach.JPG",
@@ -9006,30 +8800,6 @@
   "lic": "CC BY-SA 3.0",
   "url": "https://commons.wikimedia.org/wiki/File:Kitchen_bleach.JPG",
   "alt": []
- },
- "sojuusou": {
-  "key": "wp:Sodium bicarbonate",
-  "file": "File:Tamale pie close-up 2.jpg",
-  "by": "Michelle Tribe from Ottawa, Canada",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Tamale_pie_close-up_2.jpg",
-  "alt": [
-   "File:Chocolate cake home made.jpg"
-  ]
- },
- "bukuriafairu": {
-  "key": "wp:ja:クリアファイル",
-  "file": "File:クリアファイル用 1 (2).jpg",
-  "by": "Quita2002",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%82%AF%E3%83%AA%E3%82%A2%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E7%94%A8_1_(2).jpg",
-  "alt": [
-   "File:(Wisconsin) Frohlik, John - 34th Infantry (Militia), Company D - DPLA - 43e0270038a4810241309694a4f2a7cf.jpg",
-   "File:(New Jersey) Harak, Lewis - 35th Infantry, Company K - DPLA - 8b3ada86ab1a26f5ab28a614a374d241.jpg",
-   "File:Teal, George W - Unit- 153rd National Guard, Infantry, Company- K - Enlistment Rank- Pvt, Discharge Rank- Pvt - DPLA - 5780632906bcee11c2cdd24dff2356f5.jpg",
-   "File:Miller, Benjamin T - Unit- 168th Infantry (Drafted Militia), Company- H - Enlistment Rank- Pvt, Discharge Rank- Pvt - DPLA - 693accd7d11d58ec908a9ff500f77dd3.jpg",
-   "File:Rhodes, William - 2nd Battalion, Veteran Reserve Corps, Company 151 - DPLA - 926b75dbe653ccba8a74607a8c31abd1.jpg"
-  ]
  },
  "bunori": {
   "key": "wp:Glue stick",
@@ -9040,11 +8810,11 @@
   "alt": []
  },
  "bujougi": {
-  "key": "wp:Ruler",
-  "file": "File:Diverse·Maßstäbe,15.365.jpg",
-  "by": "Geof",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Diverse%C2%B7Ma%C3%9Fst%C3%A4be,15.365.jpg",
+  "key": "wp:ja:定規",
+  "file": "File:定規.jpg",
+  "by": "Wikimedia Commons",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:%E5%AE%9A%E8%A6%8F.jpg",
   "alt": []
  },
  "pckopiiyoushi": {
@@ -9093,14 +8863,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_machu._-_2009_INTERNATIONAL_CHIBA_EKIDEN_(%E5%9B%BD%E9%9A%9B%E5%8D%83%E8%91%89%E9%A7%85%E4%BC%9D_2009)_3rd_Leg.jpg",
   "alt": []
  },
- "spriree": {
-  "key": "wp:Relay race",
-  "file": "File:Gold Relay UK WOC 2008-crop.jpg",
-  "by": "derivative work: Una Smith (talk)\nGold_Relay_United_Kingdom_WOC_2008.jpg: Pernak",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Gold_Relay_UK_WOC_2008-crop.jpg",
-  "alt": []
- },
  "oujogingu": {
   "key": "wp:Jogging",
   "file": "File:Girls jog along Morro Strand State Beach.jpg",
@@ -9116,20 +8878,6 @@
   "lic": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:2021-05-15_04_45_03_A_sample_of_Kirkland_Trail_Mix_in_the_Dulles_section_of_Sterling,_Loudoun_County,_Virginia.jpg",
   "alt": []
- },
- "ourantan": {
-  "key": "wp:Lantern",
-  "file": "File:Torii path with lantern at Fushimi Inari Taisha Shrine, Kyoto, Japan.jpg",
-  "by": "Basile Morin",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine,_Kyoto,_Japan.jpg",
-  "alt": [
-   "File:Dülmen, St.-Viktor-Kirche, Eingangsportal -- 2021 -- 4504-10.jpg",
-   "File:TulipStair QueensHouse Greenwich.jpg",
-   "File:Korfu (GR), Korfu, Alte Festung -- 2018 -- 1137.jpg",
-   "File:Reception lounge at Amantaka luxury Resort & Hotel at blue hour in Luang Prabang Laos.jpg",
-   "File:Carved wooden bench furniture and crafts at Heuan Chan heritage house in Luang Prabang Laos.jpg"
-  ]
  },
  "zokirin": {
   "key": "wp:Giraffe",
@@ -9646,5 +9394,143 @@
   "lic": "CC BY-SA 2.5",
   "url": "https://commons.wikimedia.org/wiki/File:Pleurogrammus_azonus_2.jpg",
   "alt": []
+ },
+ "toumorokoshi": {
+  "key": "wp:ja:焼きとうもろこし",
+  "file": "File:Street stall - 焼きとうもろこし (28465840).jpg",
+  "by": "Kanko*",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Street_stall_-_%E7%84%BC%E3%81%8D%E3%81%A8%E3%81%86%E3%82%82%E3%82%8D%E3%81%93%E3%81%97_(28465840).jpg",
+  "alt": [
+   "File:イカ焼き フランクフルト とうもろこし 2016 (31004730032).jpg",
+   "File:Sopa Paraguaya.jpg",
+   "File:Sopa Ryguasu.png",
+   "File:Sopa paraguaya (porción de bandeja).jpg",
+   "File:Sopa paraguaya (servida en tabla de madera).jpg"
+  ]
+ },
+ "sukyuuaarukoodo": {
+  "key": "wp:QR code",
+  "file": "File:Qr Code Free.png",
+  "by": "Superplural",
+  "lic": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Qr_Code_Free.png",
+  "alt": [
+   "File:QR Code pointé.jpg",
+   "File:QR Code Linking to QR Code Apps.png",
+   "File:QR code symbols-Version 1.png",
+   "File:QR code symbols-Version 2.png",
+   "File:QR code symbols-Version 3.png"
+  ]
+ },
+ "mskuwagata": {
+  "key": "wp:Stag beetle",
+  "file": "File:Redish stag beetle on my hand.jpg",
+  "by": "KKPCW",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Redish_stag_beetle_on_my_hand.jpg",
+  "alt": [
+   "File:Female stag beetle on the ground.jpg",
+   "File:Redish stag beetle on the ground - 4.jpg",
+   "File:Redish stag beetle on the ground - 1.jpg",
+   "File:Redish stag beetle on the ground - 2.jpg",
+   "File:Redish stag beetle on the ground - 3.jpg"
+  ]
+ },
+ "nkhane": {
+  "key": "wp:ja:羽毛",
+  "file": "File:羽-bw.png",
+  "by": "See user in the \"File history\" section.",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E7%BE%BD-bw.png",
+  "alt": [
+   "File:NDL1308779 関羽の道行 寿帝公関羽.jpg",
+   "File:NDL1307201 関羽道行・花川戸助六.jpg",
+   "File:Ademwortels (pneumatoforen) van een moerascipres (Taxodium distichum) 09-02-2023 (d.j.b.).jpg",
+   "File:20190925 UEBAESOU CO.,LTD.上羽絵惣株式会社.jpg",
+   "File:20210104 UEBAESOU CO.,LTD.上羽絵惣株式会社.jpg"
+  ]
+ },
+ "egmizuyari": {
+  "key": "watering plants watering can garden",
+  "file": "File:Watering plants with a green watering can during a sunny day in a garden setting.jpg",
+  "by": "Shixart1985",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Watering_plants_with_a_green_watering_can_during_a_sunny_day_in_a_garden_setting.jpg",
+  "alt": [
+   "File:Colorful watering can on stone edge near flowering plants in a sunny garden setting.jpg",
+   "File:Watering plants.jpg",
+   "File:Child waters tomato plants with orange watering can in garden.jpg",
+   "File:Old metal watering can resting on a garden edge in a greenhouse.jpg",
+   "File:Child watering plants in a vibrant garden on a sunny day.jpg"
+  ]
+ },
+ "hnhanataba": {
+  "key": "wp:Flower bouquet",
+  "file": "File:Dülmen, St.-Viktor-Kirche, Innenansicht, Altar -- 2018 -- 0552-6.jpg",
+  "by": "Dietmar Rabich",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_St.-Viktor-Kirche,_Innenansicht,_Altar_--_2018_--_0552-6.jpg",
+  "alt": [
+   "File:Poppies bouquet 2017 G1.jpg",
+   "File:Heiligengrabe, Kloster Stift zum Heiligengrabe, Heiliggrabkapelle -- 2017 -- 0015-21.jpg",
+   "File:Rose and carnation flower bouquet 01.jpg",
+   "File:Elevators vestibule with flower bouquets at InterContinental Hotel Singapore.jpg",
+   "File:Royal Wedding Stockholm 2010-Slottsbacken-05 edit.jpg"
+  ]
+ },
+ "kntaranome": {
+  "key": "wp:ja:タラノキ",
+  "file": "File:ピーマンの芽.jpg",
+  "by": "MoriyaHaruki",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%94%E3%83%BC%E3%83%9E%E3%83%B3%E3%81%AE%E8%8A%BD.jpg",
+  "alt": [
+   "File:Tempura 天ぷら (118047644).jpg",
+   "File:Flower, Devil's tomato (Apple of Sodom) - Flickr - nekonomania.jpg",
+   "File:亜細亜大観 03 006 \"西湖 （その三）\".jpg"
+  ]
+ },
+ "vgshouga": {
+  "key": "wp:ja:ショウガ",
+  "file": "File:Ginger Plant vs.jpg",
+  "by": "Venkatx5",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ginger_Plant_vs.jpg",
+  "alt": [
+   "File:Zingiber officinale 230935597.jpg",
+   "File:Cultivo de Jengibre (Zingiber officinale), Takiwasi, Perú.jpg",
+   "File:Gingembre (marché de Bergerac).jpg",
+   "File:Münster, Wochenmarkt -- 2017 -- 2332.jpg",
+   "File:Zingiber officinale 1123783.jpg"
+  ]
+ },
+ "frringo": {
+  "key": "wp:Apple",
+  "file": "File:Apfel-Fuji.jpg",
+  "by": "Superbass",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Apfel-Fuji.jpg",
+  "alt": [
+   "File:Fuji apple with PLU code.jpg",
+   "File:Fuji Apples (126311895).jpeg",
+   "File:Fuji apple.jpg",
+   "File:Fuji apple in a black background.jpg",
+   "File:Fuji apple in a black background 02.jpg"
+  ]
+ },
+ "frkiui": {
+  "key": "wp:ja:キウイフルーツ",
+  "file": "File:Kiwi (Actinidia chinensis) 1 Luc Viatour.jpg",
+  "by": "Luc Viatour",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Kiwi_(Actinidia_chinensis)_1_Luc_Viatour.jpg",
+  "alt": [
+   "File:Kiwifruit 'Gold' cross section.jpg",
+   "File:Kiwifruit 'Red Passion' cross section - Italy.jpg",
+   "File:Kiwifruit cross section.jpg",
+   "File:Kiwi aka.jpg",
+   "File:(kiwifruit or Chinese gooseberry) is the edible berry of a woody vine in the genus Actinidia.JPG"
+  ]
  }
 }
