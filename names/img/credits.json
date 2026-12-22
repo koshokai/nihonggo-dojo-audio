@@ -6539,17 +6539,17 @@
   "alt": []
  },
  "ptriido": {
-  "key": "dog walking on leash",
-  "file": "File:Dog on leash, walking in the Red Rocks Park, Morrison, Colorado 16.jpg",
-  "by": "Lovemedead",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Dog_on_leash,_walking_in_the_Red_Rocks_Park,_Morrison,_Colorado_16.jpg",
+  "key": "dog on leash",
+  "file": "File:中国バス「リードライナー」（専用塗装車両）.JPG",
+  "by": "Naocchi",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E3%83%90%E3%82%B9%E3%80%8C%E3%83%AA%E3%83%BC%E3%83%89%E3%83%A9%E3%82%A4%E3%83%8A%E3%83%BC%E3%80%8D%EF%BC%88%E5%B0%82%E7%94%A8%E5%A1%97%E8%A3%85%E8%BB%8A%E4%B8%A1%EF%BC%89.JPG",
   "alt": [
-   "File:Dog on a Leash, Wassenaarse Slag, Netherlands-DSC02431.jpg",
-   "File:Dog walking on Walden Recreation Ground - geograph.org.uk - 1655814.jpg",
-   "File:Visitor walking dog leash rialto beach hikers c bubar march 06-2015 (17184427098).jpg",
-   "File:Girl walking dog 001.jpg",
-   "File:Dog walking woman.jpg"
+   "File:リード.jpg",
+   "File:リードするもギャラリー.jpg",
+   "File:リード・トラビスの画像.jpg",
+   "File:リードトラビスの画像.jpg",
+   "File:Prairie dog Theodore Roosevelt NP ND1.jpg"
   ]
  },
  "ptesa": {
@@ -6577,12 +6577,18 @@
   "alt": []
  },
  "pthogoneko": {
-  "key": "wp:Animal shelter",
-  "file": "File:Letnie vol'ery.jpg",
-  "by": "(Yuri Triboy) Юрий Трибой",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Letnie_vol%27ery.jpg",
-  "alt": []
+  "key": "cat in animal shelter",
+  "file": "File:Hirata Houseイロリ（復元）.jpg",
+  "by": "漱石の猫",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Hirata_House%E3%82%A4%E3%83%AD%E3%83%AA%EF%BC%88%E5%BE%A9%E5%85%83%EF%BC%89.jpg",
+  "alt": [
+   "File:猫です.jpg",
+   "File:富川淳志ハマナス記念碑.jpg",
+   "File:Himawari 20191013-01.jpg",
+   "File:Himawari 20191013-02.jpg",
+   "File:Himawari 20191013-03.jpg"
+  ]
  },
  "zotora": {
   "key": "wp:Tiger",
@@ -7455,14 +7461,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Oryzias_latipes(Hamamatsu,Shizuoka,Japan,2007)-1.jpg",
   "alt": []
  },
- "ptkubiwa": {
-  "key": "wp:ja:首輪",
-  "file": "File:Kayan woman with neck rings.jpg",
-  "by": "Steve Evans",
-  "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Kayan_woman_with_neck_rings.jpg",
-  "alt": []
- },
  "pttsumetogi": {
   "key": "wp:Scratching post",
   "file": "File:Homemade scratching post.jpg",
@@ -7936,17 +7934,15 @@
   ]
  },
  "knooba": {
-  "key": "green shiso leaves",
-  "file": "File:大葉卷柏植株.jpg",
-  "by": "丘崈",
-  "lic": "CC0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E8%91%89%E5%8D%B7%E6%9F%8F%E6%A4%8D%E6%A0%AA.jpg",
+  "key": "Perilla frutescens var. crispa green",
+  "file": "File:Green- and purple-leafed shiso (perilla) (531760481).jpg",
+  "by": "Katie from USA",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Green-_and_purple-leafed_shiso_(perilla)_(531760481).jpg",
   "alt": [
-   "File:Zostera marina.jpeg",
-   "File:大葉桃花心木 Swietenia macrophylla 20210327101510 02.jpg",
-   "File:大葉桃花心木 Swietenia macrophylla 20210327101510 01.jpg",
-   "File:Zostera marina Shikoku Aquarium.jpg",
-   "File:大葉高島屋.JPG"
+   "File:Perilla frutescens var. crispa 001.jpg",
+   "File:Perilla frutescens var. crispa 002.jpg",
+   "File:Green shiso perilla.jpg"
   ]
  },
  "knwasabi": {
@@ -7971,14 +7967,6 @@
   "by": "Bayartai",
   "lic": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:Napa_cabbages.png",
-  "alt": []
- },
- "vghourensou": {
-  "key": "wp:Spinach",
-  "file": "File:Spinacia oleracea Spinazie bloeiend.jpg",
-  "by": "Rasbak",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Spinacia_oleracea_Spinazie_bloeiend.jpg",
   "alt": []
  },
  "vgpiiman": {
@@ -8930,14 +8918,6 @@
    "File:Peonies for pleasure (16208627120).jpg"
   ]
  },
- "egnae": {
-  "key": "wp:ja:苗",
-  "file": "File:Maler der Grabkammer des Sennudem 001.jpg",
-  "by": "Painter of the burial chamber of Sennedjem",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Maler_der_Grabkammer_des_Sennudem_001.jpg",
-  "alt": []
- },
  "hnrabendaa": {
   "key": "wp:Lavandula",
   "file": "File:Lavender fields, Furano (48254611081).jpg",
@@ -8995,17 +8975,17 @@
   ]
  },
  "trhiyoko": {
-  "key": "yellow chicks",
-  "file": "File:A pair of Yellow-crowned Night Herons (Nyctanassa violacea) with chicks - Cape May County, New Jersey, USA.png",
-  "by": "Chuck Homler, Focus On Wildlife",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:A_pair_of_Yellow-crowned_Night_Herons_(Nyctanassa_violacea)_with_chicks_-_Cape_May_County,_New_Jersey,_USA.png",
+  "key": "baby chicken chick",
+  "file": "File:Common blackbird (Turdus merula) chicks 2 days old.jpg",
+  "by": "Romate",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Common_blackbird_(Turdus_merula)_chicks_2_days_old.jpg",
   "alt": [
-   "File:Yellow chicks on a table.jpg",
-   "File:2026-06-21 Yellow-legged gull chicks on Berlenga Grande 08.jpg",
-   "File:2026-06-21 Yellow-legged gull chicks on Berlenga Grande 01.jpg",
-   "File:2026-06-21 Yellow-legged gull chicks on Berlenga Grande 10.jpg",
-   "File:2026-06-21 Yellow-legged gull chicks on Berlenga Grande 03.jpg"
+   "File:Red-capped plover chick444.jpg",
+   "File:Mute swan cygnet pontoon in Prospect Park (80364).jpg",
+   "File:Sa-whitegreen-chickpea.jpg",
+   "File:India - Varanasi green peas - 2714.jpg",
+   "File:049 Jabiru chick in its nest in Encontro das Águas State Park Photo by Giles Laurent.jpg"
   ]
  },
  "skayu": {
@@ -9175,14 +9155,6 @@
    "File:Broken Tree in Nai Yang.jpg"
   ]
  },
- "egkuki": {
-  "key": "wp:ja:茎",
-  "file": "File:Betula platyphylla var. japonica,7013906 Akiyoshi Matsuoka.JPG",
-  "by": "松岡明芳",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Betula_platyphylla_var._japonica,7013906_Akiyoshi_Matsuoka.JPG",
-  "alt": []
- },
  "hnhimawari": {
   "key": "wp:Common sunflower",
   "file": "File:Sunflowers helianthus annuus.jpg",
@@ -9274,17 +9246,17 @@
   "alt": []
  },
  "skmaguro": {
-  "key": "wp:ja:クロマグロ",
-  "file": "File:北方四島（バフンウニ）ダブル丼（マグロ・ウニ）（鶴亀屋食堂・浅虫温泉）20240127-P1037888.jpg",
-  "by": "くろふね",
-  "lic": "CC BY 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%96%B9%E5%9B%9B%E5%B3%B6%EF%BC%88%E3%83%90%E3%83%95%E3%83%B3%E3%82%A6%E3%83%8B%EF%BC%89%E3%83%80%E3%83%96%E3%83%AB%E4%B8%BC%EF%BC%88%E3%83%9E%E3%82%B0%E3%83%AD%E3%83%BB%E3%82%A6%E3%83%8B%EF%BC%89%EF%BC%88%E9%B6%B4%E4%BA%80%E5%B1%8B%E9%A3%9F%E5%A0%82%E3%83%BB%E6%B5%85%E8%99%AB%E6%B8%A9%E6%B3%89%EF%BC%8920240127-P1037888.jpg",
+  "key": "tuna Tsukiji fish market",
+  "file": "File:Moving auctioned tuna with a cart called a neko Historical photo of Tsukiji fish market 2005.jpg",
+  "by": "sodai gomi",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Moving_auctioned_tuna_with_a_cart_called_a_neko_Historical_photo_of_Tsukiji_fish_market_2005.jpg",
   "alt": [
-   "File:ダブル丼（本マグロ・生ウニ）（鶴亀屋食堂・浅虫温泉）20220910-P1003061.jpg",
-   "File:Fish4499 - Flickr - NOAA Photo Library.jpg",
-   "File:Chirurgie sur un petit thon pour marquage (Ifremer 00540-65178).jpg",
-   "File:Habit Burger - Ahi Tuna Filet sandwich.jpg",
-   "File:マグロ 山掛け (1533147778).jpg"
+   "File:Cutting up tuna with a bandsaw Historical photo of Tsukiji fish market 2005.jpg",
+   "File:August 2007 Tsukiji fish market 27.jpg",
+   "File:August 2007 Tsukiji fish market 7.jpg",
+   "File:August 2007 Tsukiji fish market 15.jpg",
+   "File:Tsukiji Fish market and Tuna edit.jpg"
   ]
  },
  "skaji": {
@@ -9378,12 +9350,18 @@
   "alt": []
  },
  "vgshouga": {
-  "key": "wp:de:Ingwer",
-  "file": "File:Zingiber officinale - Köhler–s Medizinal-Pflanzen-146.jpg",
-  "by": "Franz Eugen Köhler",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Zingiber_officinale_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-146.jpg",
-  "alt": []
+  "key": "fresh ginger rhizome",
+  "file": "File:Fresh ginger rhizome 01.jpg",
+  "by": "Friday musa",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Fresh_ginger_rhizome_01.jpg",
+  "alt": [
+   "File:Fresh ginger rhizome 02.jpg",
+   "File:Liat Portal for Foodie Disorder - Fresh ginger root from San Francisco farmers market.jpg",
+   "File:Ginger Yogic Secrets.png",
+   "File:Zingiber officinale fresh rhizome.JPG",
+   "File:Vendor selling ginger, red onions, pawpaw, and cut coconut in a Nigerian market.jpg"
+  ]
  },
  "frringo": {
   "key": "wp:Apple",
@@ -9448,17 +9426,17 @@
   "alt": []
  },
  "pcdesuku": {
-  "key": "wp:ja:デスクトップパソコン",
-  "file": "File:Broadway tower edit.jpg",
-  "by": "The author is Newton2 (cropped by Yummifruitbat)",
-  "lic": "CC BY 2.5",
-  "url": "https://commons.wikimedia.org/wiki/File:Broadway_tower_edit.jpg",
+  "key": "desktop PC monitor keyboard tower",
+  "file": "File:2004, unpacking second-hand computers from France, at CIJEF in Ouagadougou.jpg",
+  "by": "Syced",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:2004,_unpacking_second-hand_computers_from_France,_at_CIJEF_in_Ouagadougou.jpg",
   "alt": [
-   "File:Eiffel Tower and Pont Alexandre III at night.jpg",
-   "File:NHHC-2001-91-18 Desktop Computer Tower (29463057591).jpg",
-   "File:Falcon Northwest Tiki micro-tower desktop PC.png",
-   "File:Falcon Northwest Mach V full tower desktop PC.png",
-   "File:A person working on old desktop computer.jpg"
+   "File:Magnification app - Sherm for Disabled And Here.png",
+   "File:Mackbook programming.jpg",
+   "File:Student using desktop computer at CIJEF in 2004.jpg",
+   "File:2004, unpacking second-hand computers from France, at CIJEF in Ouagadougou 3.jpg",
+   "File:NTBF volunteers setting up a computer at CIJEF, Ouagadougou.jpg"
   ]
  },
  "treyashi": {
@@ -9470,12 +9448,18 @@
   "alt": []
  },
  "knpakuchii": {
-  "key": "wp:ja:コリアンダー",
-  "file": "File:Illustration Coriandrum sativum0.jpg",
-  "by": "Prof. Dr. Otto Wilhelm Thomé",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Illustration_Coriandrum_sativum0.jpg",
-  "alt": []
+  "key": "fresh cilantro bunch",
+  "file": "File:Bumbu Rawon.jpg",
+  "by": "Herusutimbul",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bumbu_Rawon.jpg",
+  "alt": [
+   "File:A scene of Coriander leaves.JPG",
+   "File:日本の「きざみパクチー」.jpg",
+   "File:Flor de Cilantro Mexicano.jpg",
+   "File:Coriandrum sativum (Flora of Tajikistan).png",
+   "File:Hydroponic herb garden.jpg"
+  ]
  },
  "vgninniku": {
   "key": "wp:ja:ニンニク",
