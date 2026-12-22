@@ -100,7 +100,7 @@
  "sankakukoonaa": {
   "q": "sink corner strainer",
   "w": "三角コーナー",
-  "wp": "ja:三角コーナー"
+  "skip": true
  },
  "kankisen": {
   "q": "range hood kitchen",
@@ -577,7 +577,7 @@
  "reji": {
   "q": "Japanese convenience store register",
   "w": "レジ",
-  "wp": "Cash register"
+  "wp": "Point of sale"
  },
  "rejibukuro": {
   "q": "plastic shopping bag",
@@ -619,7 +619,7 @@
  "takuhaibin": {
   "q": "takkyubin parcel delivery Japan",
   "w": "宅配便",
-  "wp": "ja:宅配便"
+  "skip": true
  },
  "kopiiki": {
   "q": "multi copy machine convenience store Japan",
@@ -862,7 +862,7 @@
  "kairo": {
   "q": "Disposable hand warmer",
   "w": "カイロ",
-  "wp": "Hand warmer"
+  "wp": "ja:懐炉"
  },
  "yutanpo": {
   "q": "yutanpo",
@@ -883,7 +883,7 @@
  "kashitsuki": {
   "q": "Humidifier",
   "w": "加湿器",
-  "wp": "Humidifier"
+  "wp": "ja:加湿器"
  },
  "hanten": {
   "q": "hanten jacket",
@@ -896,7 +896,7 @@
  "yukigassen": {
   "q": "snowball fight",
   "w": "雪合戦",
-  "wp": "Snowball fight"
+  "skip": true
  },
  "yukikaki": {
   "q": "snow shoveling",
@@ -1027,7 +1027,7 @@
  "sotsugyoushiki": {
   "q": "university graduation ceremony hakama Japan",
   "w": "卒業式",
-  "wp": "ja:卒業式"
+  "skip": true
  },
  "nyuugakushiki": {
   "q": "school entrance ceremony Japan",
@@ -1091,7 +1091,7 @@
  "konagusuri": {
   "q": "powdered medicine sachet",
   "w": "粉薬",
-  "wp": "ja:散剤"
+  "skip": true
  },
  "megusuri": {
   "q": "eye drops bottle",
@@ -1100,12 +1100,12 @@
  "shippu": {
   "q": "medicated pain relief patch",
   "w": "湿布",
-  "wp": "ja:湿布"
+  "skip": true
  },
  "bansoukou": {
   "q": "Adhesive bandage",
   "w": "絆創膏",
-  "wp": "Adhesive bandage"
+  "wp": "ja:絆創膏"
  },
  "masuku": {
   "q": "Surgical face masks box",
@@ -1136,7 +1136,7 @@
  "kyuukyuusha": {
   "q": "Ambulance Tokyo Fire Department",
   "w": "救急車",
-  "wp": "ja:救急車"
+  "skip": true
  },
  "suupaa": {
   "q": "Japanese supermarket interior",
@@ -1196,7 +1196,7 @@
  "chirashi": {
   "q": "Supermarket flyer Japan",
   "w": "チラシ",
-  "wp": "Flyer (pamphlet)"
+  "skip": true
  },
  "shouhikigen": {
   "q": "use by date label Japanese food",
@@ -1391,7 +1391,7 @@
  "seeraafuku": {
   "q": "Japanese sailor school uniform",
   "w": "セーラー服",
-  "wp": "ja:セーラー服"
+  "skip": true
  },
  "bukatsu": {
   "q": "Japanese high school club practice",
@@ -1486,7 +1486,7 @@
  "hiyakedome": {
   "q": "Sunscreen bottle",
   "w": "日焼け止め",
-  "wp": "Sunscreen"
+  "skip": true
  },
  "necchuushou": {
   "q": "heatstroke prevention sign Japan",
@@ -1552,7 +1552,7 @@
  "tsukimidango": {
   "q": "Tsukimi dango",
   "w": "月見団子",
-  "wp": "ja:月見団子"
+  "skip": true
  },
  "sanma": {
   "q": "grilled sanma saury",
@@ -1608,7 +1608,7 @@
  "chitoseame": {
   "q": "chitose ame candy",
   "w": "千歳飴",
-  "wp": "ja:千歳飴"
+  "skip": true
  },
  "bunkasai": {
   "q": "Japanese school festival bunkasai",
@@ -1710,7 +1710,7 @@
  "aikagi": {
   "q": "House keys",
   "w": "合鍵",
-  "wp": "Key (lock)"
+  "skip": true
  },
  "shitsugaiki": {
   "q": "air conditioner outdoor unit balcony Japan",
@@ -1756,7 +1756,7 @@
  "namagomi": {
   "q": "Kitchen waste food scraps",
   "w": "生ゴミ",
-  "wp": "Food waste"
+  "skip": true
  },
  "pettobotoru": {
   "q": "PET bottles recycling Japan",
@@ -2207,12 +2207,12 @@
  "higasa": {
   "q": "parasol Japan summer street",
   "w": "日傘",
-  "wp": "ja:日傘"
+  "skip": true
  },
  "biniirugasa": {
   "q": "Clear plastic umbrella",
   "w": "ビニール傘",
-  "wp": "ja:ビニール傘"
+  "skip": true
  },
  "zutsuu": {
   "q": "woman with headache",
@@ -2434,7 +2434,7 @@
  "shkakebuton": {
   "q": "kakebuton Japanese duvet comforter",
   "w": "掛け布団",
-  "wp": "ja:掛け布団"
+  "wp": "Duvet"
  },
  "shbutoncover": {
   "q": "duvet cover bedding",
@@ -2448,7 +2448,7 @@
  "shmakuracover": {
   "q": "pillowcase",
   "w": "枕カバー",
-  "wp": "ja:枕カバー"
+  "skip": true
  },
  "shsheets": {
   "q": "bed sheet white",
@@ -2519,7 +2519,7 @@
  "shnegoza": {
   "q": "ござ い草",
   "w": "寝ござ",
-  "wp": "ja:茣蓙"
+  "skip": true
  },
  "shhondana": {
   "q": "bookshelf Japan room",
@@ -2528,7 +2528,7 @@
  "shfukku": {
   "q": "wall hook coat",
   "w": "フック",
-  "wp": "Hook"
+  "skip": true
  },
  "shhangaa": {
   "q": "clothes hanger",
@@ -2578,7 +2578,7 @@
  "shhangerrack": {
   "q": "garment rack clothes rail",
   "w": "ハンガーラック",
-  "wp": "Clothes valet"
+  "skip": true
  },
  "shshokkidana": {
   "q": "食器棚",
@@ -2676,12 +2676,12 @@
  "nibodysoap": {
   "q": "body wash bottle",
   "w": "ボディソープ",
-  "wp": "Shower gel"
+  "skip": true
  },
  "nihandsoap": {
   "q": "hand soap dispenser",
   "w": "ハンドソープ",
-  "wp": "ja:ハンドソープ"
+  "skip": true
  },
  "nitsumekae": {
   "q": "詰め替え 洗剤",
@@ -2804,7 +2804,7 @@
  "sojuusou": {
   "q": "baking soda powder cleaning",
   "w": "重曹",
-  "wp": "Sodium bicarbonate"
+  "skip": true
  },
  "bushaapen": {
   "q": "mechanical pencil Japan",
@@ -2846,7 +2846,7 @@
  "bukuriafairu": {
   "q": "clear file plastic folder Japan",
   "w": "クリアファイル",
-  "wp": "ja:クリアファイル"
+  "skip": true
  },
  "buhasami": {
   "q": "scissors stationery",
@@ -2872,7 +2872,7 @@
  "bujougi": {
   "q": "ruler stationery",
   "w": "定規",
-  "wp": "Ruler"
+  "wp": "ja:定規"
  },
  "bunooto": {
   "q": "notebook Japan school",
@@ -3334,7 +3334,7 @@
  "spriree": {
   "q": "relay race baton pass",
   "w": "リレー",
-  "wp": "Relay race"
+  "skip": true
  },
  "spshiai": {
   "q": "sports match Japan stadium",
@@ -3483,7 +3483,7 @@
  "ourantan": {
   "q": "camping lantern",
   "w": "ランタン",
-  "wp": "Lantern"
+  "skip": true
  },
  "oubaabekyuu": {
   "q": "barbecue grill outdoor Japan",
