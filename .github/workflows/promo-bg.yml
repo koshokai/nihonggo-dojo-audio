@@ -37,4 +37,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add promo/bg || true
-          git diff --cached --quiet || { git commit -qm "promo: background photos (Wikimedia Commons)" && git pull -q --rebase && git push -q; }
+          git diff --cached --quiet || { git commit -qm "promo: background photos (Wikimedia Commons)" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i * 4)); done; git fetch -q && git merge-base --is-ancestor HEAD origin/main; }

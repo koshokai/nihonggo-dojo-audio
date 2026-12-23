@@ -21,4 +21,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add promo/sfx promo/sfx-cand.json 2>/dev/null || true
-          git diff --cached --quiet || { git commit -qm "promo: sounds (Wikimedia Commons)" && git pull -q --rebase && git push -q; }
+          git diff --cached --quiet || { git commit -qm "promo: sounds (Wikimedia Commons)" && for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep $((i * 4)); done; git fetch -q && git merge-base --is-ancestor HEAD origin/main; }
