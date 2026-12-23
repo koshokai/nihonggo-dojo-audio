@@ -28,7 +28,7 @@ for n, q in enumerate(x.strip() for x in sys.argv[1].split('|')):
         i = p['imageinfo'][0]; m = i['extmetadata']; lic = m.get('LicenseShortName', {}).get('value', '')
         if re.match(r'^(CC0|Public domain|CC BY [\d.]+)$', lic) and i['width'] >= 1600: L.append({'title': p['title'], 'author': strip(m.get('Artist', {}).get('value')), 'license': lic, 'page': i['descriptionurl'], 'w': i['width'], 'h': i['height'], 'th': i['thumburl']})
     print('全部', len(P), '合格', len(L), sorted({p['imageinfo'][0]['extmetadata'].get('LicenseShortName', {}).get('value', '?') for p in P.values() if 'imageinfo' in p}))
-    L = L[:15]; sh = Image.new('RGB', (5 * 330, 3 * 250), 'white'); d = ImageDraw.Draw(sh)
+    L = L[:30]; sh = Image.new('RGB', (5 * 330, max(1, (len(L) + 4) // 5) * 250), 'white'); d = ImageDraw.Draw(sh)
     for k, x in enumerate(L):
         b = get(x.pop('th'))
         if b:
