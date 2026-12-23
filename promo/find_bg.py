@@ -13,7 +13,13 @@ strip = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s or '')).strip()
 for n, q in enumerate(x.strip() for x in sys.argv[1].split('|')):
     # cat:分类名 → 直接列分类里的图（搜索服务过载时用）
     G = {'generator': 'categorymembers', 'gcmtitle': 'Category:' + q[4:], 'gcmtype': 'file', 'gcmlimit': 200} if q.startswith('cat:') else {'generator': 'search', 'gsrnamespace': 6, 'gsrsearch': q + ' filetype:bitmap', 'gsrlimit': 50}
-    r = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'format': 'json', **G, 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata', 'iiurlwidth': 330, 'iiextmetadatafilter': 'LicenseShortName|Artist'}))
+    if q.startswith('sub:'):   # sub:分类名 → 只列子分类的名字
+        r = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'format': 'json', 'list': 'categorymembers', 'cmtitle': 'Category:' + q[4:], 'cmtype': 'subcat', 'cmlimit': 300}))
+        print('子分类', q[4:], [m['title'][9:] for m in json.loads(r or '{}').get('query', {}).get('categorymembers', [])]); continue
+    for _ in range(4):   # 搜索服务过载时等一等再试
+      r = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({'action': 'query', 'format': 'json', **G, 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata', 'iiurlwidth': 330, 'iiextmetadatafilter': 'LicenseShortName|Artist'}))
+      if b'too-busy' not in (r or b''): break
+      time.sleep(12)
     J = json.loads(r) if r else {}; P = J.get('query', {}).get('pages', {})
     if not P: print('空的返回：', (r or b'')[:300])
     L = []
@@ -27,7 +33,7 @@ for n, q in enumerate(x.strip() for x in sys.argv[1].split('|')):
         b = get(x.pop('th'))
         if b:
             im = Image.open(io.BytesIO(b)).convert('RGB'); im.thumbnail((324, 244)); sh.paste(im, (k % 5 * 330, k // 5 * 250)); d.rectangle((k % 5 * 330, k // 5 * 250, k % 5 * 330 + 40, k // 5 * 250 + 24), fill='black'); d.text((k % 5 * 330 + 8, k // 5 * 250 + 6), str(k), fill='yellow')
-        time.sleep(.5)
+        time.sleep(.2)
     sh.save(f'out/{n}.jpg'); res[q] = L; print('##', n, q, len(L))
     for k, x in enumerate(L): print('  ', k, x['title'], x['license'], f"{x['w']}x{x['h']}")
-    json.dump(res, open('out/list.json', 'w'), ensure_ascii=False); time.sleep(3)
+    json.dump(res, open('out/list.json', 'w'), ensure_ascii=False); time.sleep(1)
