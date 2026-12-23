@@ -1,0 +1,51 @@
+# 会员文字内容复制一份到 Cloudflare R2（脚本：主仓库 tools/r2_mirror.py）：网页从 R2 下载，不占 Supabase 每月的流出流量。
+# 每 3 小时自动检查一次（没有改动时只读几十 KB 的版本表），也可以手动运行；会员录音、每日时事的录音做完以后会自动跟着跑。日志只有数字。
+# Supabase 被限制（额度用完）时这里会失败，GitHub 会发邮件：等于一个提醒。
+name: Member content mirror
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_run:
+    workflows: ['Member audio', 'Import member content']
+    types: [completed]
+permissions:
+  contents: read
+concurrency:
+  group: member-mirror
+  cancel-in-progress: false
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      SUPABASE_URL: https://tpwljbzjixdggqjsgltf.supabase.co
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      R2_ACCOUNT_ID: ${{ secrets.R2_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-dev
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          ref: wip-en
+          path: src
+          sparse-checkout: tools
+      # 先记版本、再取内容：顺序不能反（见脚本说明）
+      - run: cd src/tools && python3 r2_mirror.py versions "$RUNNER_TEMP/v.json"
+      - uses: actions/checkout@v4
+        with:
+          repository: koshokai/nihonggo-dojo-content
+          token: ${{ secrets.MAIN_REPO_TOKEN }}
+          path: content
+          sparse-checkout: dist
+      # get_file 在 gen_member_audio 里，它要 numpy
+      - name: Push
+        shell: bash -o pipefail {0}
+        run: |
+          pip install -q numpy
+          cd src/tools
+          python3 r2_mirror.py push "$RUNNER_TEMP/v.json" ../../content/dist 2>&1 | python3 -u -c "import sys
+          for l in sys.stdin: print(l.rstrip() if l.isascii() and chr(39) not in l and chr(34) not in l else '  (detail hidden)', flush=True)"
