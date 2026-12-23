@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json, promo/lines-day-ja.json, promo/lines-zhja-ja.json, promo/lines-enja-ja.json, promo/lines-plan-ja.json, promo/lines-plan-zhja-ja.json, promo/lines-avatar-ja.json, promo/lines-cute-cat.json, promo/lines-cute-panda.json, promo/lines-slides-ja.json, promo/lines-slides2-ja.json, promo/lines-film-ja.json, promo/lines-gb-cat.json, promo/lines-gb-panda.json, promo/lines-use-ja.json, promo/lines-drama1-rin.json, promo/lines-drama1-clerk.json, promo/lines-drama1-nb.json, promo/lines-drama2-rin.json, promo/lines-drama2-nb.json, promo/lines-tour-ja.json, promo/lines-drama3-rin.json, promo/lines-drama3-clerk.json, promo/lines-drama3-nb.json, promo/lines-story4-ja.json]
+    paths: [promo/lines-ja2.json, promo/lines-pain-ja.json, promo/lines-day-ja.json, promo/lines-zhja-ja.json, promo/lines-enja-ja.json, promo/lines-plan-ja.json, promo/lines-plan-zhja-ja.json, promo/lines-avatar-ja.json, promo/lines-cute-cat.json, promo/lines-cute-panda.json, promo/lines-slides-ja.json, promo/lines-slides2-ja.json, promo/lines-film-ja.json, promo/lines-gb-cat.json, promo/lines-gb-panda.json, promo/lines-use-ja.json, promo/lines-drama1-rin.json, promo/lines-drama1-clerk.json, promo/lines-drama1-nb.json, promo/lines-drama2-rin.json, promo/lines-drama2-nb.json, promo/lines-tour-ja.json, promo/lines-drama3-rin.json, promo/lines-drama3-clerk.json, promo/lines-drama3-nb.json, promo/lines-story4-ja.json, promo/lines-story5-ja.json]
 permissions:
   contents: write
 jobs:
@@ -50,6 +50,7 @@ jobs:
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-drama3-nb.json; then mkdir -p promo/voice-drama3 && PAUSE=0.5 python3 promo/voice.py promo/lines-drama3-nb.json promo/voice-drama3 14; fi
           # 日本生活小故事第4集（原创稿，不是 App 里的文章）：春日部つむぎ(8)，和前几集一样
           if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-story4-ja.json; then mkdir -p promo/voice-story4 && python3 promo/voice.py promo/lines-story4-ja.json promo/voice-story4 8; fi
+          if git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -q lines-story5-ja.json; then mkdir -p promo/voice-story5 && python3 promo/voice.py promo/lines-story5-ja.json promo/voice-story5 8; fi
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
