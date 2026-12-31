@@ -9502,19 +9502,19 @@
   "alt": []
  },
  "fqpapaiya": {
-  "key": "wp:Papaya",
-  "file": "File:Carica papaya - Köhler–s Medizinal-Pflanzen-029.jpg",
-  "by": "Franz Eugen Köhler, Köhler's Medizinal-Pflanzen",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Carica_papaya_-_K%C3%B6hler%E2%80%93s_Medizinal-Pflanzen-029.jpg",
+  "key": "File:Papaya half.jpg",
+  "file": "File:Papaya half.jpg",
+  "by": "OKJaguar",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Papaya_half.jpg",
   "alt": []
  },
  "fqabokado": {
-  "key": "wp:Avocado",
-  "file": "File:Persea americana fruit 2.JPG",
-  "by": "B.navez",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Persea_americana_fruit_2.JPG",
+  "key": "wp:Avocado toast",
+  "file": "File:Avocado toast at Voyager Espresso (33134505776).jpg",
+  "by": "Bex Walton from London, England",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Avocado_toast_at_Voyager_Espresso_(33134505776).jpg",
   "alt": []
  },
  "fqrazuberii": {
@@ -9534,17 +9534,17 @@
   "alt": []
  },
  "fqsudachi": {
-  "key": "wp:Sudachi",
-  "file": "File:アニーのアイスクリーム屋さん(すだちのマーマレード，フルーツケーキ，クリームチーズ)2021-10-08-16-58-30-634.jpg",
-  "by": "経済特区",
+  "key": "wp:ja:スダチ",
+  "file": "File:A green sudachi citrus fruit against white background.png",
+  "by": "Leo219",
   "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%82%A2%E3%83%8B%E3%83%BC%E3%81%AE%E3%82%A2%E3%82%A4%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E5%B1%8B%E3%81%95%E3%82%93(%E3%81%99%E3%81%A0%E3%81%A1%E3%81%AE%E3%83%9E%E3%83%BC%E3%83%9E%E3%83%AC%E3%83%BC%E3%83%89%EF%BC%8C%E3%83%95%E3%83%AB%E3%83%BC%E3%83%84%E3%82%B1%E3%83%BC%E3%82%AD%EF%BC%8C%E3%82%AF%E3%83%AA%E3%83%BC%E3%83%A0%E3%83%81%E3%83%BC%E3%82%BA)2021-10-08-16-58-30-634.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:A_green_sudachi_citrus_fruit_against_white_background.png",
   "alt": [
-   "File:アニーのアイスクリーム(イチゴ，生チョコ，すだちのマーマレード，クッキー).jpg",
+   "File:Ripe sudachi fruit.jpg",
+   "File:Lemon Lime and Sudachi.jpg",
    "File:Sudachi.JPG",
-   "File:Sudachi en caisse.jpg",
    "File:Grape and sudachi.JPG",
-   "File:Naoshichi.jpg"
+   "File:American Matsutake mushroom with Tokushiman Sudachi in 2009.jpg"
   ]
  },
  "fqkabosu": {
@@ -9580,19 +9580,19 @@
   "alt": []
  },
  "fqpasshon": {
-  "key": "wp:Passiflora edulis",
-  "file": "File:Passiflora edulis forma flavicarpa.jpg",
-  "by": "Unknown authorUnknown author",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Passiflora_edulis_forma_flavicarpa.jpg",
+  "key": "File:Passion fruits - whole and halved.jpg",
+  "file": "File:Passion fruits - whole and halved.jpg",
+  "by": "Ivar Leidus",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Passion_fruits_-_whole_and_halved.jpg",
   "alt": []
  },
  "fqmangosu": {
-  "key": "wp:Mangosteen",
-  "file": "File:Berthe Hoola van Nooten48.jpg",
-  "by": "Berthe Hoola van Nooten (1817-1892), Pieter De Pannemaeker (lithographer)",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Berthe_Hoola_van_Nooten48.jpg",
+  "key": "File:Mangosteens - whole and opened.jpg",
+  "file": "File:Mangosteens - whole and opened.jpg",
+  "by": "Ivar Leidus",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Mangosteens_-_whole_and_opened.jpg",
   "alt": []
  },
  "fqdorian": {
@@ -9656,19 +9656,25 @@
   "alt": []
  },
  "sqsawara": {
-  "key": "wp:Japanese Spanish mackerel",
-  "file": "File:Scomberomorus niphonius Naturalis Biodiversity Center - RMNH.ART.192 - Scomberomorus nichonius (Cuvier) - Kawahara Keiga - 1823 - 1829 - Siebold Collection - pencil drawing - water colour.jpeg",
-  "by": "(Cuvier)",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Scomberomorus_niphonius_Naturalis_Biodiversity_Center_-_RMNH.ART.192_-_Scomberomorus_nichonius_(Cuvier)_-_Kawahara_Keiga_-_1823_-_1829_-_Siebold_Collection_-_pencil_drawing_-_water_colour.jpeg",
-  "alt": []
+  "key": "wp:ja:サワラ",
+  "file": "File:西金砂のサワラ.jpg",
+  "by": "Koda6029",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%87%91%E7%A0%82%E3%81%AE%E3%82%B5%E3%83%AF%E3%83%A9.jpg",
+  "alt": [
+   "File:Chamaecyparis pisifera.jpg",
+   "File:Scomberomorus niphonius 1.jpg",
+   "File:サワラのぬか漬け、とポテトサラダ.jpg",
+   "File:Chamaecyparis pisifera at Mizunomori Water Botanical Garden.jpg",
+   "File:Chamaecyparis pisifera 'Wawel' Cyprysik groszkowy 2023-04-30 03.jpg"
+  ]
  },
  "sqnishin": {
-  "key": "wp:Pacific herring",
-  "file": "File:Clupea pallasii pallasii.jpg",
-  "by": "AnonymousUnknown author",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Clupea_pallasii_pallasii.jpg",
+  "key": "wp:ja:ニシン",
+  "file": "File:Clupea pallasii by OpenCage.jpg",
+  "by": "Wikimedia Commons",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Clupea_pallasii_by_OpenCage.jpg",
   "alt": []
  },
  "sqkinme": {
@@ -9712,11 +9718,11 @@
   "alt": []
  },
  "sqtobiuo": {
-  "key": "wp:Flying fish",
-  "file": "File:Sailfin flyingfish.jpg",
-  "by": "David Starr Jordan and Barton Warren Evermann",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Sailfin_flyingfish.jpg",
+  "key": "wp:ja:トビウオ",
+  "file": "File:Cheilopogon melanurusPCCA20070623-3956B.jpg",
+  "by": "Patrick Coin (Patrick Coin)",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Cheilopogon_melanurusPCCA20070623-3956B.jpg",
   "alt": []
  },
  "sqhamo": {
@@ -9792,11 +9798,11 @@
   "alt": []
  },
  "sqnamagaki": {
-  "key": "wp:Oyster",
-  "file": "File:Crassostrea gigas p1040848.jpg",
-  "by": "David Monniaux",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Crassostrea_gigas_p1040848.jpg",
+  "key": "File:Oysters on the half shell, raw.jpg",
+  "file": "File:Oysters on the half shell, raw.jpg",
+  "by": "User:Youdontsmellbad",
+  "lic": "CC BY-SA 1.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Oysters_on_the_half_shell,_raw.jpg",
   "alt": []
  },
  "sqkazunoko": {
@@ -9816,11 +9822,11 @@
   "alt": []
  },
  "rkmijin": {
-  "key": "wp:Mincing",
-  "file": "File:Meat grinder 1.jpg",
-  "by": "Anfuehrer",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Meat_grinder_1.jpg",
+  "key": "File:Chopped Onions.JPG",
+  "file": "File:Chopped Onions.JPG",
+  "by": "DrCruse",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Chopped_Onions.JPG",
   "alt": []
  },
  "rkkizamu": {
@@ -9846,18 +9852,12 @@
   "alt": []
  },
  "rkmazeru": {
-  "key": "mixing batter bowl spoon",
-  "file": "File:Laeken Royal Greenhouses (15).jpg",
-  "by": "Michiel Dumon",
+  "key": "File:Pour Molasses into a Mixing Bowl.JPG",
+  "file": "File:Pour Molasses into a Mixing Bowl.JPG",
+  "by": "ParentingPatch",
   "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Laeken_Royal_Greenhouses_(15).jpg",
-  "alt": [
-   "File:Lovely Neoclassical vase at an entrance of the Grădina Icoanei Park.jpg",
-   "File:Greek krater, 460-440 BCE Wellcome L0057296.jpg",
-   "File:Pinck Krater with floral motifs.jpg",
-   "File:Hermitage hall 269 - 02.jpg",
-   "File:Vase 'Stolen Kiss'.jpg"
-  ]
+  "url": "https://commons.wikimedia.org/wiki/File:Pour_Molasses_into_a_Mixing_Bowl.JPG",
+  "alt": []
  },
  "rkkoneru": {
   "key": "wp:Kneading",
@@ -9868,11 +9868,11 @@
   "alt": []
  },
  "rkawadateru": {
-  "key": "wp:Whipped cream",
-  "file": "File:Hot chocolate (2).jpg",
-  "by": "masatoshi_ from Kyoto, Japan",
+  "key": "File:Whipped Cream.jpg",
+  "file": "File:Whipped Cream.jpg",
+  "by": "Rhett Sutphin",
   "lic": "CC BY 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Hot_chocolate_(2).jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Whipped_Cream.jpg",
   "alt": []
  },
  "rkmizukiri": {
@@ -9898,11 +9898,11 @@
   "alt": []
  },
  "rkhakaru": {
-  "key": "wp:Kitchen scale",
-  "file": "File:Balance à tabac 1850.JPG",
-  "by": "Photographie personnelle User:Poussin jean",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Balance_%C3%A0_tabac_1850.JPG",
+  "key": "File:Kitchen Scale (4108662942).jpg",
+  "file": "File:Kitchen Scale (4108662942).jpg",
+  "by": "Veganbaking.net from USA",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kitchen_Scale_(4108662942).jpg",
   "alt": []
  },
  "rhniru": {
@@ -9922,11 +9922,11 @@
   "alt": []
  },
  "rhageru": {
-  "key": "wp:Deep frying",
-  "file": "File:Frying range.JPG",
-  "by": "Rathfelder at English Wikipedia",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Frying_range.JPG",
+  "key": "wp:ja:揚げ物",
+  "file": "File:Deep-fried foods with dipping sauce.jpg",
+  "by": "jeffreyw",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Deep-fried_foods_with_dipping_sauce.jpg",
   "alt": []
  },
  "rhmusu": {
@@ -9983,27 +9983,13 @@
    "File:Mapo Tofu (8840681150).jpg"
   ]
  },
- "rhajimi": {
-  "key": "tasting soup spoon cook",
-  "file": "File:Helota gemmata in the sap field of Quercus serrata at midnight 01b.jpg",
-  "by": "Nmspec",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Helota_gemmata_in_the_sap_field_of_Quercus_serrata_at_midnight_01b.jpg",
-  "alt": []
- },
  "janishi": {
-  "key": "JR West 223 series shinkaisoku",
-  "file": "File:ポイ捨て禁止 見てますよ JR西日本 (20423156631).jpg",
-  "by": "Michelle Lai Lai from Tokyo, Japan",
-  "lic": "CC BY-SA 2.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E3%83%9D%E3%82%A4%E6%8D%A8%E3%81%A6%E7%A6%81%E6%AD%A2_%E8%A6%8B%E3%81%A6%E3%81%BE%E3%81%99%E3%82%88_JR%E8%A5%BF%E6%97%A5%E6%9C%AC_(20423156631).jpg",
-  "alt": [
-   "File:JR West Miss JR Hiroshima Sash.jpg",
-   "File:JR西日本225系HF419編成.jpg",
-   "File:JR West 683-6000 N02 Seat.jpg",
-   "File:JR西日本では、節電に取り組んでおります。 2013 (12283587184).jpg",
-   "File:JR West 683-6000 N02 Gallery Space.jpg"
-  ]
+  "key": "wp:ja:JR西日本225系電車",
+  "file": "File:Series225-0-I7-Rapid (2021-09-07).jpg",
+  "by": "Himeji-Higashi11184",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Series225-0-I7-Rapid_(2021-09-07).jpg",
+  "alt": []
  },
  "jahokuriku": {
   "key": "E7 series Shinkansen Kagayaki",
@@ -10085,34 +10071,6 @@
    "File:普通黄 新快速白 (14762928572).jpg"
   ]
  },
- "jrsotomawari": {
-  "key": "Yamanote Line Shibuya platform",
-  "file": "File:山田西IC（外回り）.JPG",
-  "by": "Oka21000",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E7%94%B0%E8%A5%BFIC%EF%BC%88%E5%A4%96%E5%9B%9E%E3%82%8A%EF%BC%89.JPG",
-  "alt": [
-   "File:JR西日本天満駅外回り駅名標.jpg",
-   "File:JR西日本天満駅外回り構内図.jpg",
-   "File:JR西日本桜ノ宮駅外回り時刻表.jpg",
-   "File:JR西日本天満駅外回り各駅出口案内.jpg",
-   "File:JR西日本桜ノ宮駅外回り駅名標.jpg"
-  ]
- },
- "jrkudari": {
-  "key": "Tokyo station shinkansen platform crowd",
-  "file": "File:Malojapass Böhringer 2018.jpg",
-  "by": "Feel free to use my photos, but please mention me as the author and if you want ",
-  "lic": "CC BY-SA 3.0 at",
-  "url": "https://commons.wikimedia.org/wiki/File:Malojapass_B%C3%B6hringer_2018.jpg",
-  "alt": [
-   "File:RhB Ge 6-6 II Versam-Safien.jpg",
-   "File:Valle de Pineta - Portillo de Tella 01.jpg",
-   "File:NDL1303616 霞ケせき宿下り.jpg",
-   "File:NDL1310641 於宿下り遊参双六.jpg",
-   "File:NDL1302127 上方震下り瓢磐鯰の化物.jpg"
-  ]
- },
  "jrunchinbako": {
   "key": "運賃箱",
   "file": "File:運賃箱２.jpg",
@@ -10175,6 +10133,366 @@
   "by": "穂波栞",
   "lic": "CC BY 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:18kippu_5day.jpg",
+  "alt": []
+ },
+ "fqkokonattsu": {
+  "key": "wp:ja:ココナッツ",
+  "file": "File:Coconuts on Tree 4.jpg",
+  "by": "Dcubillas",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Coconuts_on_Tree_4.jpg",
+  "alt": []
+ },
+ "sqhotaruika": {
+  "key": "File:Hotaruika 002 for sale in Tokyo.jpg",
+  "file": "File:Hotaruika 002 for sale in Tokyo.jpg",
+  "by": "投稿者",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Hotaruika_002_for_sale_in_Tokyo.jpg",
+  "alt": []
+ },
+ "rkarau": {
+  "key": "File:CSIRO ScienceImage 2709 Cleaning Vegies in Running Water.jpg",
+  "file": "File:CSIRO ScienceImage 2709 Cleaning Vegies in Running Water.jpg",
+  "by": "Tracey Nicholls, CSIRO",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2709_Cleaning_Vegies_in_Running_Water.jpg",
+  "alt": []
+ },
+ "rkkawamuku": {
+  "key": "File:Potatoe peeling.jpg",
+  "file": "File:Potatoe peeling.jpg",
+  "by": "Codename at Polish Wikipedia",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Potatoe_peeling.jpg",
+  "alt": []
+ },
+ "rkusugiri": {
+  "key": "File:Shallots - sliced and whole.jpg",
+  "file": "File:Shallots - sliced and whole.jpg",
+  "by": "No machine-readable author provided. Charles P. assumed (based on copyright clai",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Shallots_-_sliced_and_whole.jpg",
+  "alt": []
+ },
+ "rksengiri": {
+  "key": "wp:Julienning",
+  "file": "File:Julienned, sliced carrot and daikon do chua.jpg",
+  "by": "HungryHuy",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Julienned,_sliced_carrot_and_daikon_do_chua.jpg",
+  "alt": []
+ },
+ "rkorosu": {
+  "key": "wp:ja:大根おろし",
+  "file": "File:丸亀製麺 大根おろし.jpg",
+  "by": "Kyu3a",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%B8%E4%BA%80%E8%A3%BD%E9%BA%BA_%E5%A4%A7%E6%A0%B9%E3%81%8A%E3%82%8D%E3%81%97.jpg",
+  "alt": []
+ },
+ "rktoku": {
+  "key": "File:Beating egg whites before yolk.jpg",
+  "file": "File:Beating egg whites before yolk.jpg",
+  "by": "Nillerdk",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Beating_egg_whites_before_yolk.jpg",
+  "alt": []
+ },
+ "rktsukeru": {
+  "key": "wp:Pickled cucumber",
+  "file": "File:Pickle.jpg",
+  "by": "Renee Comet (photographer)",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Pickle.jpg",
+  "alt": []
+ },
+ "rhyuderu": {
+  "key": "File:Spaghetti-cooking.jpg",
+  "file": "File:Spaghetti-cooking.jpg",
+  "by": "Eloquence at English Wikipedia\n\nLater versions were uploaded by Chameleon at en.",
+  "lic": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Spaghetti-cooking.jpg",
+  "alt": []
+ },
+ "rhyaku": {
+  "key": "wp:ja:塩焼き",
+  "file": "File:Sparidae、鯛 DSCF1202.JPG",
+  "by": "松岡明芳",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sparidae%E3%80%81%E9%AF%9B_DSCF1202.JPG",
+  "alt": []
+ },
+ "rhwakasu": {
+  "key": "File:2008-07-05 Water boiling in cooking pot.jpg",
+  "file": "File:2008-07-05 Water boiling in cooking pot.jpg",
+  "by": "Ildar Sagdejev (Specious)",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:2008-07-05_Water_boiling_in_cooking_pot.jpg",
+  "alt": []
+ },
+ "rhatatameru": {
+  "key": "File:SopaAlbondigasPot.JPG",
+  "file": "File:SopaAlbondigasPot.JPG",
+  "by": "Thelmadatter",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:SopaAlbondigasPot.JPG",
+  "alt": []
+ },
+ "rhaburu": {
+  "key": "wp:ja:炙り",
+  "file": "File:Meat fillets being grilled.jpg",
+  "by": "Manuel QC",
+  "lic": "CC BY-SA 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Meat_fillets_being_grilled.jpg",
+  "alt": []
+ },
+ "rhurakaesu": {
+  "key": "File:Blintzes in frying pan.jpg",
+  "file": "File:Blintzes in frying pan.jpg",
+  "by": "Andrevan",
+  "lic": "CC BY-SA 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Blintzes_in_frying_pan.jpg",
+  "alt": []
+ },
+ "rhkogeru": {
+  "key": "File:Two pieces of burnt toast.jpg",
+  "file": "File:Two pieces of burnt toast.jpg",
+  "by": "Sheep purple",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Two_pieces_of_burnt_toast.jpg",
+  "alt": []
+ },
+ "rhsamasu": {
+  "key": "wp:Chocolate chip cookie",
+  "file": "File:Choco chip cookie.png",
+  "by": "brainloc on sxc.hu (Bob Smith)",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png",
+  "alt": []
+ },
+ "rhhiyasu": {
+  "key": "File:Ice-cold beer bottle.jpg",
+  "file": "File:Ice-cold beer bottle.jpg",
+  "by": "Ruth Hartnup from Vancouver, Canada",
+  "lic": "CC BY 2.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Ice-cold_beer_bottle.jpg",
+  "alt": []
+ },
+ "jahokkaidou": {
+  "key": "wp:ja:JR北海道キハ261系気動車",
+  "file": "File:JR北海道の優先席.jpg",
+  "by": "Super HOKUTO",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:JR%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E5%84%AA%E5%85%88%E5%B8%AD.jpg",
+  "alt": [
+   "File:JR-Hokkaido main office.JPG",
+   "File:JR北海道733系 JR厚別駅1番線にて.jpg",
+   "File:KawasakiJRH100.jpg",
+   "File:JR北海道 芦野駅 (55330163564).jpg",
+   "File:除雪車 JR北海道 (4270416928).jpg"
+  ]
+ },
+ "jahigashi": {
+  "key": "wp:ja:JR東日本E235系電車",
+  "file": "File:Series-E235-0 9.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Series-E235-0_9.jpg",
+  "alt": []
+ },
+ "jatoukai": {
+  "key": "wp:ja:JR東海315系電車",
+  "file": "File:Series315 C6.jpg",
+  "by": "ひろばのさるの",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Series315_C6.jpg",
+  "alt": []
+ },
+ "jashikoku": {
+  "key": "wp:ja:JR四国8600系電車",
+  "file": "File:JR shikoku 8600 series EMU 8602+8752 kanonji.jpg",
+  "by": "Spaceaero2",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:JR_shikoku_8600_series_EMU_8602%2B8752_kanonji.jpg",
+  "alt": []
+ },
+ "jakyuushuu": {
+  "key": "wp:ja:ゆふいんの森",
+  "file": "File:KiHa183-1000 Yufuin no Mori II Hakata 19980700.jpg",
+  "by": "DAJF",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:KiHa183-1000_Yufuin_no_Mori_II_Hakata_19980700.jpg",
+  "alt": [
+   "File:YUFUIN NO MORI AND KiHa220.JPG",
+   "File:JRK Yufuin-no-Mori Kiha71 Kiha72.jpg",
+   "File:Yufuin no Mori interior 2024 3.jpg",
+   "File:Yufuin no Mori interior 2024 1.jpg",
+   "File:Yufuin no Mori interior 2024 2.jpg"
+  ]
+ },
+ "jakamotsu": {
+  "key": "wp:ja:JR貨物EF210形電気機関車",
+  "file": "File:JRF EF210-4 20140517.jpg",
+  "by": "Mitsuki-2368",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:JRF_EF210-4_20140517.jpg",
+  "alt": []
+ },
+ "jatoukaidou": {
+  "key": "wp:ja:新幹線N700系電車",
+  "file": "File:Shinkansen N700 z15.jpg",
+  "by": "TC411-507 at Japanese Wikipedia",
+  "lic": "CC BY 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Shinkansen_N700_z15.jpg",
+  "alt": []
+ },
+ "jatouhoku": {
+  "key": "wp:ja:新幹線E5系・H5系電車",
+  "file": "File:Series-E5-U15 Yamabiko-50.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Series-E5-U15_Yamabiko-50.jpg",
+  "alt": []
+ },
+ "jakyuushuus": {
+  "key": "wp:ja:新幹線800系電車",
+  "file": "File:800 Series in Kagoshima-Chuo.jpg",
+  "by": "Kazehayashi",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:800_Series_in_Kagoshima-Chuo.jpg",
+  "alt": []
+ },
+ "jayamanote": {
+  "key": "wp:ja:山手線",
+  "file": "File:Yamanote-Line-E235.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Yamanote-Line-E235.jpg",
+  "alt": []
+ },
+ "jakanjou": {
+  "key": "wp:ja:JR西日本323系電車",
+  "file": "File:Series323-LS21.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Series323-LS21.jpg",
+  "alt": []
+ },
+ "jashounan": {
+  "key": "wp:ja:JR東日本E233系電車",
+  "file": "File:JRE Series-E233-T4.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:JRE_Series-E233-T4.jpg",
+  "alt": []
+ },
+ "jaseto": {
+  "key": "wp:ja:瀬戸大橋",
+  "file": "File:JP-Kagawa-Great-Seto-Bridge-Minami Bisan-Seto-Bridge.jpg",
+  "by": "Kanchi1979",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:JP-Kagawa-Great-Seto-Bridge-Minami_Bisan-Seto-Bridge.jpg",
+  "alt": []
+ },
+ "jananbaa": {
+  "key": "wp:ja:駅ナンバリング",
+  "file": "File:Station Numbering in Japan.png",
+  "by": "ButuCC, CrossHatch (A), Nishitoko (B)",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Station_Numbering_in_Japan.png",
+  "alt": []
+ },
+ "jrkaisoku": {
+  "key": "wp:ja:中央線快速",
+  "file": "File:JRE Series-E233-T4 12cars.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:JRE_Series-E233-T4_12cars.jpg",
+  "alt": []
+ },
+ "jrtokubetsu": {
+  "key": "wp:ja:特別快速",
+  "file": "File:中央特快E233系.JPG",
+  "by": "銚電神",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%A4%AE%E7%89%B9%E5%BF%ABE233%E7%B3%BB.JPG",
+  "alt": [
+   "File:JRE Series-E233-T1.jpg",
+   "File:JR Chūō Line E233 Series.JPG",
+   "File:Series-E233-T71.jpg",
+   "File:E233系0番台 T23編成.jpg",
+   "File:JR East Railway Company E233-0 T12 20190512.jpg"
+  ]
+ },
+ "jrtokkyuu": {
+  "key": "wp:ja:JR東日本E353系電車",
+  "file": "File:Series E353 S107.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Series_E353_S107.jpg",
+  "alt": []
+ },
+ "jrchokutsuu": {
+  "key": "wp:ja:直通運転",
+  "file": "File:Sanyo-5000 Kintetsu-9020 Hanshin-8000 hanshin-amagasaki.JPG",
+  "by": "Shin-kansai",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Sanyo-5000_Kintetsu-9020_Hanshin-8000_hanshin-amagasaki.JPG",
+  "alt": []
+ },
+ "jrwanman": {
+  "key": "File:Minobu-Line 313.jpg",
+  "file": "File:Minobu-Line 313.jpg",
+  "by": "Itasan",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Minobu-Line_313.jpg",
+  "alt": []
+ },
+ "jrdoabotan": {
+  "key": "wp:ja:半自動ドア",
+  "file": "File:阪神5816系ドア開閉ボタン.jpg",
+  "by": "NatsuTV",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:%E9%98%AA%E7%A5%9E5816%E7%B3%BB%E3%83%89%E3%82%A2%E9%96%8B%E9%96%89%E3%83%9C%E3%82%BF%E3%83%B3.jpg",
+  "alt": [
+   "File:阪神5823系ドア開閉ボタン.jpg",
+   "File:阪神5808系ドア開閉ボタン.jpg",
+   "File:313系ドアボタン（2023年2月）.jpg",
+   "File:近鉄8A系 トイレ内ドアボタン(施錠).jpg",
+   "File:近鉄8A系 トイレ内ドアボタン(解錠).jpg"
+  ]
+ },
+ "jrmujin": {
+  "key": "wp:ja:無人駅",
+  "file": "File:Shimodate-Niko-mae-eki-1.jpg",
+  "by": "Ribbon at Japanese Wikipedia",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Shimodate-Niko-mae-eki-1.jpg",
+  "alt": []
+ },
+ "jrtansen": {
+  "key": "wp:ja:単線",
+  "file": "File:08 tory railtrack ubt.jpeg",
+  "by": "Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com]",
+  "lic": "CC BY 2.5",
+  "url": "https://commons.wikimedia.org/wiki/File:08_tory_railtrack_ubt.jpeg",
+  "alt": []
+ },
+ "jrguriin": {
+  "key": "wp:ja:JR東日本E231系電車",
+  "file": "File:JRE Series-E231 B11.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:JRE_Series-E231_B11.jpg",
+  "alt": []
+ },
+ "jrmidori": {
+  "key": "File:Kagoshima-Chuo-STA Midorino-Madoguchi.jpg",
+  "file": "File:Kagoshima-Chuo-STA Midorino-Madoguchi.jpg",
+  "by": "MaedaAkihiko",
+  "lic": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Kagoshima-Chuo-STA_Midorino-Madoguchi.jpg",
   "alt": []
  }
 }
