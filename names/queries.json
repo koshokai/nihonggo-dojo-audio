@@ -5490,7 +5490,8 @@
  "sqsawara": {
   "q": "Scomberomorus niphonius",
   "w": "サワラ",
-  "wp": "ja:サワラ"
+  "wp": "ja:サワラ",
+  "skip": 1
  },
  "sqnishin": {
   "q": "Pacific herring fish",
@@ -5575,7 +5576,7 @@
  "sqnamagaki": {
   "q": "raw oysters plate lemon",
   "w": "生ガキ",
-  "file": "File:Oysters on the half shell, raw.jpg"
+  "file": "File:Plate of oysters with lemon.jpg"
  },
  "sqhotaruika": {
   "q": "hotaruika firefly squid food",
@@ -5610,7 +5611,7 @@
  "rkusugiri": {
   "q": "sliced onion cutting board",
   "w": "薄切りにする",
-  "file": "File:Shallots - sliced and whole.jpg"
+  "skip": 1
  },
  "rksengiri": {
   "q": "shredded cabbage",
@@ -5670,7 +5671,8 @@
  "rktoku": {
   "q": "beaten eggs bowl",
   "w": "卵を溶く",
-  "file": "File:Beating egg whites before yolk.jpg"
+  "file": "File:Beating egg whites before yolk.jpg",
+  "skip": 1
  },
  "rkmizukiri": {
   "q": "draining pasta colander",
@@ -5785,7 +5787,8 @@
  "rhfuta": {
   "q": "cooking pot with lid stove",
   "w": "ふたをする",
-  "wp": "ja:鍋"
+  "wp": "ja:鍋",
+  "skip": 1
  },
  "rhaku": {
   "q": "skimming broth ladle",
@@ -5814,7 +5817,8 @@
  "rhsamasu": {
   "q": "cookies cooling rack",
   "w": "冷ます",
-  "wp": "Chocolate chip cookie"
+  "wp": "Chocolate chip cookie",
+  "skip": 1
  },
  "rhhiyasu": {
   "q": "beer bottles ice bucket",
@@ -5824,12 +5828,13 @@
  "rhmoritsukeru": {
   "q": "kaiseki plating dish",
   "w": "盛り付ける",
-  "wp": "ja:懐石"
+  "wp": "ja:懐石",
+  "skip": 1
  },
  "jahokkaidou": {
   "q": "JR Hokkaido train snow",
   "w": "JR北海道",
-  "wp": "ja:JR北海道キハ261系気動車"
+  "file": "File:JRH Kiha261 ST1108 as Hokuto at Hakodate 20231224.jpg"
  },
  "jahigashi": {
   "q": "JR East train station platform Tokyo E235",
@@ -5864,7 +5869,8 @@
  "jazairaisen": {
   "q": "在来線 のりかえ 新幹線 改札",
   "w": "在来線",
-  "wp": "ja:在来線"
+  "wp": "ja:在来線",
+  "skip": 1
  },
  "jatoukaidou": {
   "q": "N700 Shinkansen Mount Fuji",
@@ -5898,7 +5904,7 @@
  "jashounan": {
   "q": "Shonan-Shinjuku Line E233",
   "w": "湘南新宿ライン",
-  "wp": "ja:JR東日本E233系電車"
+  "file": "File:JRE E233-3000 ShonanShinjuku.jpg"
  },
  "jaseto": {
   "q": "Great Seto Bridge train",
@@ -5925,7 +5931,8 @@
  "jarosenzu": {
   "q": "railway route map Japan station fare",
   "w": "路線図",
-  "wp": "ja:路線図"
+  "wp": "ja:路線図",
+  "skip": 1
  },
  "jananbaa": {
   "q": "JR East station sign numbering JY",
@@ -5988,7 +5995,8 @@
  "jrkirihanashi": {
   "q": "train coupling uncoupling Japan station",
   "w": "切り離し",
-  "wp": "ja:増解結"
+  "wp": "ja:増解結",
+  "skip": 1
  },
  "jrwanman": {
   "q": "ワンマン 列車",
@@ -6034,7 +6042,7 @@
  "jrguriin": {
   "q": "JR Green Car train symbol",
   "w": "グリーン車",
-  "wp": "ja:JR東日本E231系電車"
+  "file": "File:Saro E233-3005.JPG"
  },
  "jrmidori": {
   "q": "みどりの窓口",
