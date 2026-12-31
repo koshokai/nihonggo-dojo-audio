@@ -5352,5 +5352,647 @@
   "q": "Corbicula japonica",
   "w": "シジミ",
   "wp": "ja:シジミ"
+ },
+ "fqorenji": {
+  "q": "orange fruit whole and cut",
+  "w": "オレンジ",
+  "wp": "Orange (fruit)"
+ },
+ "fqgureepu": {
+  "q": "grapefruit cut half",
+  "w": "グレープフルーツ",
+  "wp": "Grapefruit"
+ },
+ "fqshain": {
+  "q": "Shine Muscat grapes",
+  "w": "シャインマスカット",
+  "wp": "ja:シャインマスカット"
+ },
+ "fqyounashi": {
+  "q": "European pear fruit",
+  "w": "洋梨",
+  "wp": "Pear"
+ },
+ "fqanzu": {
+  "q": "apricots fruit",
+  "w": "あんず",
+  "wp": "Apricot"
+ },
+ "fqzakuro": {
+  "q": "pomegranate opened fruit",
+  "w": "ざくろ",
+  "wp": "Pomegranate"
+ },
+ "fqraichi": {
+  "q": "lychee fruit peeled",
+  "w": "ライチ",
+  "wp": "Lychee"
+ },
+ "fqdoragon": {
+  "q": "pitaya dragon fruit cut",
+  "w": "ドラゴンフルーツ",
+  "wp": "Pitaya"
+ },
+ "fqpapaiya": {
+  "q": "papaya fruit cut",
+  "w": "パパイヤ",
+  "wp": "Papaya"
+ },
+ "fqabokado": {
+  "q": "avocado cut half",
+  "w": "アボカド",
+  "wp": "Avocado"
+ },
+ "fqkokonattsu": {
+  "q": "coconut fruit opened",
+  "w": "ココナッツ",
+  "wp": "Coconut"
+ },
+ "fqrazuberii": {
+  "q": "raspberries",
+  "w": "ラズベリー",
+  "wp": "Raspberry"
+ },
+ "fqpuruun": {
+  "q": "prune plums fruit",
+  "w": "プルーン",
+  "wp": "Prune"
+ },
+ "fqsudachi": {
+  "q": "sudachi citrus fruit",
+  "w": "すだち",
+  "wp": "Sudachi"
+ },
+ "fqkabosu": {
+  "q": "kabosu citrus fruit",
+  "w": "かぼす",
+  "wp": "Kabosu"
+ },
+ "fqkinkan": {
+  "q": "kumquat fruit",
+  "w": "金柑",
+  "wp": "Kumquat"
+ },
+ "fqhassaku": {
+  "q": "hassaku citrus",
+  "w": "はっさく",
+  "wp": "ja:ハッサク"
+ },
+ "fqiyokan": {
+  "q": "iyokan citrus",
+  "w": "いよかん",
+  "wp": "ja:イヨカン"
+ },
+ "fqpasshon": {
+  "q": "passion fruit cut half",
+  "w": "パッションフルーツ",
+  "wp": "Passiflora edulis"
+ },
+ "fqmangosu": {
+  "q": "mangosteen fruit opened",
+  "w": "マンゴスチン",
+  "wp": "Mangosteen"
+ },
+ "fqdorian": {
+  "q": "durian fruit",
+  "w": "ドリアン",
+  "wp": "Durian"
+ },
+ "fqraimu": {
+  "q": "lime fruit cut",
+  "w": "ライム",
+  "wp": "Lime (fruit)"
+ },
+ "fqkarin": {
+  "q": "Pseudocydonia sinensis fruit",
+  "w": "かりん",
+  "wp": "Pseudocydonia"
+ },
+ "sqkajiki": {
+  "q": "swordfish steak OR marlin fish",
+  "w": "カジキ",
+  "wp": "Swordfish"
+ },
+ "sqhamachi": {
+  "q": "hamachi sushi nigiri",
+  "w": "ハマチ"
+ },
+ "sqkanpachi": {
+  "q": "Seriola dumerili",
+  "w": "カンパチ",
+  "wp": "Greater amberjack"
+ },
+ "sqsuzuki": {
+  "q": "Lateolabrax japonicus",
+  "w": "スズキ",
+  "wp": "Japanese sea bass"
+ },
+ "sqsawara": {
+  "q": "Scomberomorus niphonius",
+  "w": "サワラ",
+  "wp": "Japanese Spanish mackerel"
+ },
+ "sqnishin": {
+  "q": "Pacific herring fish",
+  "w": "ニシン",
+  "wp": "Pacific herring"
+ },
+ "sqkinme": {
+  "q": "Beryx splendens",
+  "w": "キンメダイ",
+  "wp": "Beryx splendens"
+ },
+ "sqnodoguro": {
+  "q": "Doederleinia berycoides",
+  "w": "ノドグロ",
+  "wp": "ja:アカムツ"
+ },
+ "sqtachiuo": {
+  "q": "Trichiurus lepturus fish",
+  "w": "タチウオ",
+  "wp": "Largehead hairtail"
+ },
+ "sqankou": {
+  "q": "Lophius litulon",
+  "w": "アンコウ",
+  "wp": "Lophius"
+ },
+ "sqkawahagi": {
+  "q": "Stephanolepis cirrhifer",
+  "w": "カワハギ",
+  "wp": "ja:カワハギ"
+ },
+ "sqtobiuo": {
+  "q": "flying fish in flight",
+  "w": "トビウオ",
+  "wp": "Flying fish"
+ },
+ "sqhamo": {
+  "q": "hamo pike conger dish",
+  "w": "ハモ",
+  "wp": "ja:ハモ"
+ },
+ "sqkisu": {
+  "q": "Sillago japonica",
+  "w": "シロギス",
+  "wp": "Japanese whiting"
+ },
+ "sqnijimasu": {
+  "q": "rainbow trout",
+  "w": "ニジマス",
+  "wp": "Rainbow trout"
+ },
+ "sqdojou": {
+  "q": "Misgurnus anguillicaudatus",
+  "w": "ドジョウ",
+  "wp": "Pond loach"
+ },
+ "sqkoi": {
+  "q": "koi carp pond",
+  "w": "鯉",
+  "wp": "Koi"
+ },
+ "sqshirasu": {
+  "q": "shirasu don",
+  "w": "しらす",
+  "wp": "ja:しらす丼"
+ },
+ "sqawabi": {
+  "q": "abalone",
+  "w": "アワビ",
+  "wp": "Abalone"
+ },
+ "sqsazae": {
+  "q": "sazae tsuboyaki",
+  "w": "サザエ",
+  "wp": "ja:サザエ"
+ },
+ "sqhamaguri": {
+  "q": "hamaguri clam",
+  "w": "ハマグリ",
+  "wp": "ja:ハマグリ"
+ },
+ "sqnamagaki": {
+  "q": "raw oysters plate lemon",
+  "w": "生ガキ",
+  "wp": "Oyster"
+ },
+ "sqhotaruika": {
+  "q": "hotaruika firefly squid food",
+  "w": "ホタルイカ",
+  "wp": "ja:ホタルイカ"
+ },
+ "sqkazunoko": {
+  "q": "kazunoko",
+  "w": "数の子",
+  "wp": "ja:数の子"
+ },
+ "sqmentaiko": {
+  "q": "mentaiko",
+  "w": "明太子",
+  "wp": "ja:辛子明太子"
+ },
+ "rkarau": {
+  "q": "washing vegetables sink water",
+  "w": "野菜を洗う"
+ },
+ "rkkawamuku": {
+  "q": "peeling potato with peeler",
+  "w": "皮をむく"
+ },
+ "rkhanbun": {
+  "q": "tomato cut in half knife",
+  "w": "半分に切る"
+ },
+ "rkusugiri": {
+  "q": "sliced onion cutting board",
+  "w": "薄切りにする"
+ },
+ "rksengiri": {
+  "q": "shredded cabbage",
+  "w": "千切りにする"
+ },
+ "rkmijin": {
+  "q": "minced garlic chopping",
+  "w": "みじん切りにする",
+  "wp": "Mincing"
+ },
+ "rkkakugiri": {
+  "q": "diced vegetables cubes",
+  "w": "角切りにする",
+  "wp": "Dice (food)"
+ },
+ "rkrangiri": {
+  "q": "carrot chunks cut",
+  "w": "乱切りにする"
+ },
+ "rkkizamu": {
+  "q": "chopped scallions",
+  "w": "刻む"
+ },
+ "rkorosu": {
+  "q": "grated daikon oroshi",
+  "w": "すりおろす"
+ },
+ "rktsubusu": {
+  "q": "mashing potatoes masher",
+  "w": "つぶす",
+  "wp": "Mashed potato"
+ },
+ "rkmazeru": {
+  "q": "mixing batter bowl spoon",
+  "w": "混ぜる"
+ },
+ "rkkoneru": {
+  "q": "kneading dough hands",
+  "w": "こねる",
+  "wp": "Kneading"
+ },
+ "rkawadateru": {
+  "q": "whipped cream whisk bowl",
+  "w": "泡立てる",
+  "wp": "Whipped cream"
+ },
+ "rkwaru": {
+  "q": "cracking egg bowl",
+  "w": "卵を割る"
+ },
+ "rktoku": {
+  "q": "beaten eggs bowl",
+  "w": "卵を溶く"
+ },
+ "rkmizukiri": {
+  "q": "draining pasta colander",
+  "w": "水を切る"
+ },
+ "rkshiofuru": {
+  "q": "sprinkling salt hand food",
+  "w": "塩をふる"
+ },
+ "rkshitaaji": {
+  "q": "marinated raw chicken bowl",
+  "w": "下味をつける",
+  "wp": "Marination"
+ },
+ "rktsukeru": {
+  "q": "japanese pickled cucumber tsukemono",
+  "w": "きゅうりを漬ける"
+ },
+ "rkmabusu": {
+  "q": "chicken pieces coated in flour",
+  "w": "粉をまぶす"
+ },
+ "rkkaitou": {
+  "q": "frozen meat thawing",
+  "w": "解凍する"
+ },
+ "rkhakaru": {
+  "q": "kitchen scale flour weighing",
+  "w": "分量を量る",
+  "wp": "Kitchen scale"
+ },
+ "rhniru": {
+  "q": "nimono simmered daikon",
+  "w": "煮る",
+  "wp": "ja:煮物"
+ },
+ "rhyuderu": {
+  "q": "boiling pasta pot water",
+  "w": "ゆでる"
+ },
+ "rhyaku": {
+  "q": "grilled fish charcoal shioyaki",
+  "w": "魚を焼く"
+ },
+ "rhitameru": {
+  "q": "stir frying vegetables wok",
+  "w": "炒める",
+  "wp": "Stir frying"
+ },
+ "rhageru": {
+  "q": "deep frying tempura oil",
+  "w": "揚げる",
+  "wp": "Deep frying"
+ },
+ "rhmusu": {
+  "q": "bamboo steamer dumplings steam",
+  "w": "蒸す",
+  "wp": "Steaming"
+ },
+ "rhtaku": {
+  "q": "rice cooker cooked rice",
+  "w": "ご飯を炊く",
+  "wp": "ja:炊飯"
+ },
+ "rhwakasu": {
+  "q": "kettle boiling stove steam",
+  "w": "お湯を沸かす"
+ },
+ "rhatatameru": {
+  "q": "heating soup pot stove",
+  "w": "温める"
+ },
+ "rhchin": {
+  "q": "microwave oven kitchen",
+  "w": "チンする",
+  "wp": "Microwave oven"
+ },
+ "rhnikomu": {
+  "q": "beef stew simmering pot",
+  "w": "煮込む",
+  "wp": "Stew"
+ },
+ "rhaburu": {
+  "q": "aburi salmon sushi",
+  "w": "あぶる"
+ },
+ "rhurakaesu": {
+  "q": "flipping pancake",
+  "w": "裏返す"
+ },
+ "rhkogeru": {
+  "q": "burnt toast",
+  "w": "焦げる"
+ },
+ "rhyowabi": {
+  "q": "gas stove flame low blue",
+  "w": "弱火にする",
+  "wp": "Gas stove"
+ },
+ "rhfuta": {
+  "q": "cooking pot with lid stove",
+  "w": "ふたをする"
+ },
+ "rhaku": {
+  "q": "skimming broth ladle",
+  "w": "アクを取る"
+ },
+ "rhdashi": {
+  "q": "katsuobushi dashi pot",
+  "w": "だしを取る",
+  "wp": "Dashi"
+ },
+ "rhtoromi": {
+  "q": "mapo tofu",
+  "w": "とろみをつける"
+ },
+ "rhajitsuke": {
+  "q": "soy sauce miso salt seasonings japanese",
+  "w": "味付けする"
+ },
+ "rhajimi": {
+  "q": "tasting soup spoon cook",
+  "w": "味見する"
+ },
+ "rhsamasu": {
+  "q": "cookies cooling rack",
+  "w": "冷ます"
+ },
+ "rhhiyasu": {
+  "q": "beer bottles ice bucket",
+  "w": "ビールを冷やす"
+ },
+ "rhmoritsukeru": {
+  "q": "kaiseki plating dish",
+  "w": "盛り付ける"
+ },
+ "jahokkaidou": {
+  "q": "JR Hokkaido train snow",
+  "w": "JR北海道"
+ },
+ "jahigashi": {
+  "q": "JR East train station platform Tokyo E235",
+  "w": "JR東日本"
+ },
+ "jatoukai": {
+  "q": "JR Central 313 series train",
+  "w": "JR東海"
+ },
+ "janishi": {
+  "q": "JR West 223 series shinkaisoku",
+  "w": "JR西日本"
+ },
+ "jashikoku": {
+  "q": "JR Shikoku train",
+  "w": "JR四国"
+ },
+ "jakyuushuu": {
+  "q": "Yufuin no Mori train",
+  "w": "JR九州"
+ },
+ "jakamotsu": {
+  "q": "JR Freight container train",
+  "w": "JR貨物"
+ },
+ "jazairaisen": {
+  "q": "在来線 のりかえ 新幹線 改札",
+  "w": "在来線"
+ },
+ "jatoukaidou": {
+  "q": "N700 Shinkansen Mount Fuji",
+  "w": "東海道新幹線"
+ },
+ "jatouhoku": {
+  "q": "E5 series Shinkansen Hayabusa",
+  "w": "東北新幹線"
+ },
+ "jahokuriku": {
+  "q": "E7 series Shinkansen Kagayaki",
+  "w": "北陸新幹線"
+ },
+ "jakyuushuus": {
+  "q": "Kyushu Shinkansen 800 series",
+  "w": "九州新幹線"
+ },
+ "jayamanote": {
+  "q": "Yamanote Line E235 train",
+  "w": "山手線"
+ },
+ "jakanjou": {
+  "q": "Osaka Loop Line 323 series",
+  "w": "大阪環状線"
+ },
+ "jashounan": {
+  "q": "Shonan-Shinjuku Line E233",
+  "w": "湘南新宿ライン"
+ },
+ "jaseto": {
+  "q": "Great Seto Bridge train",
+  "w": "瀬戸大橋線"
+ },
+ "jaic": {
+  "q": "Suica ICOCA card",
+  "w": "交通系ICカード"
+ },
+ "jamatagi": {
+  "q": "自動改札機 IC Suica",
+  "w": "エリアまたぎ"
+ },
+ "jashitetsu": {
+  "q": "Hankyu Railway train",
+  "w": "私鉄"
+ },
+ "jasansek": {
+  "q": "Ainokaze Toyama Railway train",
+  "w": "第三セクター"
+ },
+ "jarosenzu": {
+  "q": "railway route map Japan station fare",
+  "w": "路線図"
+ },
+ "jananbaa": {
+  "q": "JR East station sign numbering JY",
+  "w": "駅ナンバリング"
+ },
+ "jrfutsuu": {
+  "q": "JR local train countryside Japan",
+  "w": "普通列車"
+ },
+ "jrkaisoku": {
+  "q": "JR Chuo Line Rapid E233",
+  "w": "快速"
+ },
+ "jrshinkaisoku": {
+  "q": "JR West 225 series train",
+  "w": "新快速"
+ },
+ "jrtokubetsu": {
+  "q": "中央特快 E233",
+  "w": "特別快速"
+ },
+ "jrtsuukin": {
+  "q": "通勤快速 電車 rush hour platform Tokyo",
+  "w": "通勤快速"
+ },
+ "jrtokkyuu": {
+  "q": "JR limited express train Azusa E353",
+  "w": "特急"
+ },
+ "jrchokutsuu": {
+  "q": "Tokyo Metro Tozai Line JR through service E231-800",
+  "w": "直通運転"
+ },
+ "jruchimawari": {
+  "q": "Yamanote Line platform sign",
+  "w": "内回り"
+ },
+ "jrsotomawari": {
+  "q": "Yamanote Line Shibuya platform",
+  "w": "外回り"
+ },
+ "jrnobori": {
+  "q": "Japanese station platform sign 上り",
+  "w": "上り"
+ },
+ "jrkudari": {
+  "q": "Tokyo station shinkansen platform crowd",
+  "w": "下り"
+ },
+ "jrkirihanashi": {
+  "q": "train coupling uncoupling Japan station",
+  "w": "切り離し"
+ },
+ "jrwanman": {
+  "q": "ワンマン 列車",
+  "w": "ワンマン運転"
+ },
+ "jrunchinbako": {
+  "q": "運賃箱",
+  "w": "運賃箱"
+ },
+ "jrdoabotan": {
+  "q": "train door button Japan 半自動ドア",
+  "w": "ドアボタン"
+ },
+ "jrmujin": {
+  "q": "unstaffed railway station Japan rural",
+  "w": "無人駅"
+ },
+ "jrtansen": {
+  "q": "single track railway Japan",
+  "w": "単線"
+ },
+ "jrtsuuka": {
+  "q": "passing train station platform Japan express",
+  "w": "通過待ち"
+ },
+ "jrhasshahyou": {
+  "q": "JR station departure board LED Japan",
+  "w": "発車標"
+ },
+ "jrshitei": {
+  "q": "Shinkansen seats interior ordinary car",
+  "w": "指定席"
+ },
+ "jrjiyuu": {
+  "q": "自由席 新幹線",
+  "w": "自由席"
+ },
+ "jrguriin": {
+  "q": "JR Green Car train symbol",
+  "w": "グリーン車",
+  "wp": "ja:グリーン車"
+ },
+ "jrmidori": {
+  "q": "みどりの窓口",
+  "w": "みどりの窓口",
+  "wp": "ja:みどりの窓口"
+ },
+ "jrseishun": {
+  "q": "青春18きっぷ",
+  "w": "青春18きっぷ",
+  "wp": "ja:青春18きっぷ"
+ },
+ "jrmiawase": {
+  "q": "運転見合わせ 駅",
+  "w": "運転見合わせ"
+ },
+ "jrfurikae": {
+  "q": "Tokyo station crowd delay",
+  "w": "振替輸送"
+ },
+ "jrdaiya": {
+  "q": "Japanese railway timetable station board",
+  "w": "ダイヤ改正"
  }
 }
