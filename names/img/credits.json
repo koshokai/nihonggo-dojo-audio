@@ -9655,20 +9655,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Suzuki201302.jpg",
   "alt": []
  },
- "sqsawara": {
-  "key": "wp:ja:サワラ",
-  "file": "File:西金砂のサワラ.jpg",
-  "by": "Koda6029",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%87%91%E7%A0%82%E3%81%AE%E3%82%B5%E3%83%AF%E3%83%A9.jpg",
-  "alt": [
-   "File:Chamaecyparis pisifera.jpg",
-   "File:Scomberomorus niphonius 1.jpg",
-   "File:サワラのぬか漬け、とポテトサラダ.jpg",
-   "File:Chamaecyparis pisifera at Mizunomori Water Botanical Garden.jpg",
-   "File:Chamaecyparis pisifera 'Wawel' Cyprysik groszkowy 2023-04-30 03.jpg"
-  ]
- },
  "sqnishin": {
   "key": "wp:ja:ニシン",
   "file": "File:Clupea pallasii by OpenCage.jpg",
@@ -9798,11 +9784,11 @@
   "alt": []
  },
  "sqnamagaki": {
-  "key": "File:Oysters on the half shell, raw.jpg",
-  "file": "File:Oysters on the half shell, raw.jpg",
-  "by": "User:Youdontsmellbad",
-  "lic": "CC BY-SA 1.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Oysters_on_the_half_shell,_raw.jpg",
+  "key": "File:Plate of oysters with lemon.jpg",
+  "file": "File:Plate of oysters with lemon.jpg",
+  "by": "Wilfredo Rodríguez (Wilfredor)",
+  "lic": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Plate_of_oysters_with_lemon.jpg",
   "alt": []
  },
  "sqkazunoko": {
@@ -10167,14 +10153,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Potatoe_peeling.jpg",
   "alt": []
  },
- "rkusugiri": {
-  "key": "File:Shallots - sliced and whole.jpg",
-  "file": "File:Shallots - sliced and whole.jpg",
-  "by": "No machine-readable author provided. Charles P. assumed (based on copyright clai",
-  "lic": "Public domain",
-  "url": "https://commons.wikimedia.org/wiki/File:Shallots_-_sliced_and_whole.jpg",
-  "alt": []
- },
  "rksengiri": {
   "key": "wp:Julienning",
   "file": "File:Julienned, sliced carrot and daikon do chua.jpg",
@@ -10189,14 +10167,6 @@
   "by": "Kyu3a",
   "lic": "CC BY-SA 4.0",
   "url": "https://commons.wikimedia.org/wiki/File:%E4%B8%B8%E4%BA%80%E8%A3%BD%E9%BA%BA_%E5%A4%A7%E6%A0%B9%E3%81%8A%E3%82%8D%E3%81%97.jpg",
-  "alt": []
- },
- "rktoku": {
-  "key": "File:Beating egg whites before yolk.jpg",
-  "file": "File:Beating egg whites before yolk.jpg",
-  "by": "Nillerdk",
-  "lic": "CC BY 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:Beating_egg_whites_before_yolk.jpg",
   "alt": []
  },
  "rktsukeru": {
@@ -10263,14 +10233,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Two_pieces_of_burnt_toast.jpg",
   "alt": []
  },
- "rhsamasu": {
-  "key": "wp:Chocolate chip cookie",
-  "file": "File:Choco chip cookie.png",
-  "by": "brainloc on sxc.hu (Bob Smith)",
-  "lic": "CC BY 2.5",
-  "url": "https://commons.wikimedia.org/wiki/File:Choco_chip_cookie.png",
-  "alt": []
- },
  "rhhiyasu": {
   "key": "File:Ice-cold beer bottle.jpg",
   "file": "File:Ice-cold beer bottle.jpg",
@@ -10280,18 +10242,12 @@
   "alt": []
  },
  "jahokkaidou": {
-  "key": "wp:ja:JR北海道キハ261系気動車",
-  "file": "File:JR北海道の優先席.jpg",
-  "by": "Super HOKUTO",
-  "lic": "CC BY-SA 3.0",
-  "url": "https://commons.wikimedia.org/wiki/File:JR%E5%8C%97%E6%B5%B7%E9%81%93%E3%81%AE%E5%84%AA%E5%85%88%E5%B8%AD.jpg",
-  "alt": [
-   "File:JR-Hokkaido main office.JPG",
-   "File:JR北海道733系 JR厚別駅1番線にて.jpg",
-   "File:KawasakiJRH100.jpg",
-   "File:JR北海道 芦野駅 (55330163564).jpg",
-   "File:除雪車 JR北海道 (4270416928).jpg"
-  ]
+  "key": "File:JRH Kiha261 ST1108 as Hokuto at Hakodate 20231224.jpg",
+  "file": "File:JRH Kiha261 ST1108 as Hokuto at Hakodate 20231224.jpg",
+  "by": "掬茶",
+  "lic": "CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:JRH_Kiha261_ST1108_as_Hokuto_at_Hakodate_20231224.jpg",
+  "alt": []
  },
  "jahigashi": {
   "key": "wp:ja:JR東日本E235系電車",
@@ -10380,11 +10336,11 @@
   "alt": []
  },
  "jashounan": {
-  "key": "wp:ja:JR東日本E233系電車",
-  "file": "File:JRE Series-E233-T4.jpg",
-  "by": "MaedaAkihiko",
+  "key": "File:JRE E233-3000 ShonanShinjuku.jpg",
+  "file": "File:JRE E233-3000 ShonanShinjuku.jpg",
+  "by": "Shokawasharyo",
   "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:JRE_Series-E233-T4.jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:JRE_E233-3000_ShonanShinjuku.jpg",
   "alt": []
  },
  "jaseto": {
@@ -10480,11 +10436,11 @@
   "alt": []
  },
  "jrguriin": {
-  "key": "wp:ja:JR東日本E231系電車",
-  "file": "File:JRE Series-E231 B11.jpg",
-  "by": "MaedaAkihiko",
-  "lic": "CC BY-SA 4.0",
-  "url": "https://commons.wikimedia.org/wiki/File:JRE_Series-E231_B11.jpg",
+  "key": "File:Saro E233-3005.JPG",
+  "file": "File:Saro E233-3005.JPG",
+  "by": "Toshinori baba",
+  "lic": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Saro_E233-3005.JPG",
   "alt": []
  },
  "jrmidori": {
