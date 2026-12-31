@@ -5396,17 +5396,17 @@
  "fqpapaiya": {
   "q": "papaya fruit cut",
   "w": "パパイヤ",
-  "wp": "Papaya"
+  "file": "File:Papaya half.jpg"
  },
  "fqabokado": {
   "q": "avocado cut half",
   "w": "アボカド",
-  "wp": "Avocado"
+  "wp": "Avocado toast"
  },
  "fqkokonattsu": {
   "q": "coconut fruit opened",
   "w": "ココナッツ",
-  "wp": "Coconut"
+  "wp": "ja:ココナッツ"
  },
  "fqrazuberii": {
   "q": "raspberries",
@@ -5421,7 +5421,7 @@
  "fqsudachi": {
   "q": "sudachi citrus fruit",
   "w": "すだち",
-  "wp": "Sudachi"
+  "wp": "ja:スダチ"
  },
  "fqkabosu": {
   "q": "kabosu citrus fruit",
@@ -5446,12 +5446,12 @@
  "fqpasshon": {
   "q": "passion fruit cut half",
   "w": "パッションフルーツ",
-  "wp": "Passiflora edulis"
+  "file": "File:Passion fruits - whole and halved.jpg"
  },
  "fqmangosu": {
   "q": "mangosteen fruit opened",
   "w": "マンゴスチン",
-  "wp": "Mangosteen"
+  "file": "File:Mangosteens - whole and opened.jpg"
  },
  "fqdorian": {
   "q": "durian fruit",
@@ -5490,12 +5490,12 @@
  "sqsawara": {
   "q": "Scomberomorus niphonius",
   "w": "サワラ",
-  "wp": "Japanese Spanish mackerel"
+  "wp": "ja:サワラ"
  },
  "sqnishin": {
   "q": "Pacific herring fish",
   "w": "ニシン",
-  "wp": "Pacific herring"
+  "wp": "ja:ニシン"
  },
  "sqkinme": {
   "q": "Beryx splendens",
@@ -5525,7 +5525,7 @@
  "sqtobiuo": {
   "q": "flying fish in flight",
   "w": "トビウオ",
-  "wp": "Flying fish"
+  "wp": "ja:トビウオ"
  },
  "sqhamo": {
   "q": "hamo pike conger dish",
@@ -5575,12 +5575,12 @@
  "sqnamagaki": {
   "q": "raw oysters plate lemon",
   "w": "生ガキ",
-  "wp": "Oyster"
+  "file": "File:Oysters on the half shell, raw.jpg"
  },
  "sqhotaruika": {
   "q": "hotaruika firefly squid food",
   "w": "ホタルイカ",
-  "wp": "ja:ホタルイカ"
+  "file": "File:Hotaruika 002 for sale in Tokyo.jpg"
  },
  "sqkazunoko": {
   "q": "kazunoko",
@@ -5594,37 +5594,44 @@
  },
  "rkarau": {
   "q": "washing vegetables sink water",
-  "w": "野菜を洗う"
+  "w": "野菜を洗う",
+  "file": "File:CSIRO ScienceImage 2709 Cleaning Vegies in Running Water.jpg"
  },
  "rkkawamuku": {
   "q": "peeling potato with peeler",
-  "w": "皮をむく"
+  "w": "皮をむく",
+  "file": "File:Potatoe peeling.jpg"
  },
  "rkhanbun": {
   "q": "tomato cut in half knife",
-  "w": "半分に切る"
+  "w": "半分に切る",
+  "skip": 1
  },
  "rkusugiri": {
   "q": "sliced onion cutting board",
-  "w": "薄切りにする"
+  "w": "薄切りにする",
+  "file": "File:Shallots - sliced and whole.jpg"
  },
  "rksengiri": {
   "q": "shredded cabbage",
-  "w": "千切りにする"
+  "w": "千切りにする",
+  "wp": "Julienning"
  },
  "rkmijin": {
   "q": "minced garlic chopping",
   "w": "みじん切りにする",
-  "wp": "Mincing"
+  "file": "File:Chopped Onions.JPG"
  },
  "rkkakugiri": {
   "q": "diced vegetables cubes",
   "w": "角切りにする",
-  "wp": "Dice (food)"
+  "wp": "Dice (food)",
+  "skip": 1
  },
  "rkrangiri": {
   "q": "carrot chunks cut",
-  "w": "乱切りにする"
+  "w": "乱切りにする",
+  "skip": 1
  },
  "rkkizamu": {
   "q": "chopped scallions",
@@ -5632,7 +5639,8 @@
  },
  "rkorosu": {
   "q": "grated daikon oroshi",
-  "w": "すりおろす"
+  "w": "すりおろす",
+  "wp": "ja:大根おろし"
  },
  "rktsubusu": {
   "q": "mashing potatoes masher",
@@ -5641,7 +5649,8 @@
  },
  "rkmazeru": {
   "q": "mixing batter bowl spoon",
-  "w": "混ぜる"
+  "w": "混ぜる",
+  "file": "File:Pour Molasses into a Mixing Bowl.JPG"
  },
  "rkkoneru": {
   "q": "kneading dough hands",
@@ -5651,15 +5660,17 @@
  "rkawadateru": {
   "q": "whipped cream whisk bowl",
   "w": "泡立てる",
-  "wp": "Whipped cream"
+  "file": "File:Whipped Cream.jpg"
  },
  "rkwaru": {
   "q": "cracking egg bowl",
-  "w": "卵を割る"
+  "w": "卵を割る",
+  "skip": 1
  },
  "rktoku": {
   "q": "beaten eggs bowl",
-  "w": "卵を溶く"
+  "w": "卵を溶く",
+  "file": "File:Beating egg whites before yolk.jpg"
  },
  "rkmizukiri": {
   "q": "draining pasta colander",
@@ -5667,7 +5678,8 @@
  },
  "rkshiofuru": {
   "q": "sprinkling salt hand food",
-  "w": "塩をふる"
+  "w": "塩をふる",
+  "skip": 1
  },
  "rkshitaaji": {
   "q": "marinated raw chicken bowl",
@@ -5676,20 +5688,23 @@
  },
  "rktsukeru": {
   "q": "japanese pickled cucumber tsukemono",
-  "w": "きゅうりを漬ける"
+  "w": "きゅうりを漬ける",
+  "wp": "Pickled cucumber"
  },
  "rkmabusu": {
   "q": "chicken pieces coated in flour",
-  "w": "粉をまぶす"
+  "w": "粉をまぶす",
+  "skip": 1
  },
  "rkkaitou": {
   "q": "frozen meat thawing",
-  "w": "解凍する"
+  "w": "解凍する",
+  "skip": 1
  },
  "rkhakaru": {
   "q": "kitchen scale flour weighing",
   "w": "分量を量る",
-  "wp": "Kitchen scale"
+  "file": "File:Kitchen Scale (4108662942).jpg"
  },
  "rhniru": {
   "q": "nimono simmered daikon",
@@ -5698,11 +5713,13 @@
  },
  "rhyuderu": {
   "q": "boiling pasta pot water",
-  "w": "ゆでる"
+  "w": "ゆでる",
+  "file": "File:Spaghetti-cooking.jpg"
  },
  "rhyaku": {
   "q": "grilled fish charcoal shioyaki",
-  "w": "魚を焼く"
+  "w": "魚を焼く",
+  "wp": "ja:塩焼き"
  },
  "rhitameru": {
   "q": "stir frying vegetables wok",
@@ -5712,7 +5729,7 @@
  "rhageru": {
   "q": "deep frying tempura oil",
   "w": "揚げる",
-  "wp": "Deep frying"
+  "wp": "ja:揚げ物"
  },
  "rhmusu": {
   "q": "bamboo steamer dumplings steam",
@@ -5726,11 +5743,13 @@
  },
  "rhwakasu": {
   "q": "kettle boiling stove steam",
-  "w": "お湯を沸かす"
+  "w": "お湯を沸かす",
+  "file": "File:2008-07-05 Water boiling in cooking pot.jpg"
  },
  "rhatatameru": {
   "q": "heating soup pot stove",
-  "w": "温める"
+  "w": "温める",
+  "file": "File:SopaAlbondigasPot.JPG"
  },
  "rhchin": {
   "q": "microwave oven kitchen",
@@ -5744,28 +5763,34 @@
  },
  "rhaburu": {
   "q": "aburi salmon sushi",
-  "w": "あぶる"
+  "w": "あぶる",
+  "wp": "ja:炙り"
  },
  "rhurakaesu": {
   "q": "flipping pancake",
-  "w": "裏返す"
+  "w": "裏返す",
+  "file": "File:Blintzes in frying pan.jpg"
  },
  "rhkogeru": {
   "q": "burnt toast",
-  "w": "焦げる"
+  "w": "焦げる",
+  "file": "File:Two pieces of burnt toast.jpg"
  },
  "rhyowabi": {
   "q": "gas stove flame low blue",
   "w": "弱火にする",
-  "wp": "Gas stove"
+  "wp": "Gas stove",
+  "skip": 1
  },
  "rhfuta": {
   "q": "cooking pot with lid stove",
-  "w": "ふたをする"
+  "w": "ふたをする",
+  "wp": "ja:鍋"
  },
  "rhaku": {
   "q": "skimming broth ladle",
-  "w": "アクを取る"
+  "w": "アクを取る",
+  "skip": 1
  },
  "rhdashi": {
   "q": "katsuobushi dashi pot",
@@ -5778,63 +5803,78 @@
  },
  "rhajitsuke": {
   "q": "soy sauce miso salt seasonings japanese",
-  "w": "味付けする"
+  "w": "味付けする",
+  "skip": 1
  },
  "rhajimi": {
   "q": "tasting soup spoon cook",
-  "w": "味見する"
+  "w": "味見する",
+  "skip": 1
  },
  "rhsamasu": {
   "q": "cookies cooling rack",
-  "w": "冷ます"
+  "w": "冷ます",
+  "wp": "Chocolate chip cookie"
  },
  "rhhiyasu": {
   "q": "beer bottles ice bucket",
-  "w": "ビールを冷やす"
+  "w": "ビールを冷やす",
+  "file": "File:Ice-cold beer bottle.jpg"
  },
  "rhmoritsukeru": {
   "q": "kaiseki plating dish",
-  "w": "盛り付ける"
+  "w": "盛り付ける",
+  "wp": "ja:懐石"
  },
  "jahokkaidou": {
   "q": "JR Hokkaido train snow",
-  "w": "JR北海道"
+  "w": "JR北海道",
+  "wp": "ja:JR北海道キハ261系気動車"
  },
  "jahigashi": {
   "q": "JR East train station platform Tokyo E235",
-  "w": "JR東日本"
+  "w": "JR東日本",
+  "wp": "ja:JR東日本E235系電車"
  },
  "jatoukai": {
   "q": "JR Central 313 series train",
-  "w": "JR東海"
+  "w": "JR東海",
+  "wp": "ja:JR東海315系電車"
  },
  "janishi": {
   "q": "JR West 223 series shinkaisoku",
-  "w": "JR西日本"
+  "w": "JR西日本",
+  "wp": "ja:JR西日本225系電車"
  },
  "jashikoku": {
   "q": "JR Shikoku train",
-  "w": "JR四国"
+  "w": "JR四国",
+  "wp": "ja:JR四国8600系電車"
  },
  "jakyuushuu": {
   "q": "Yufuin no Mori train",
-  "w": "JR九州"
+  "w": "JR九州",
+  "wp": "ja:ゆふいんの森"
  },
  "jakamotsu": {
   "q": "JR Freight container train",
-  "w": "JR貨物"
+  "w": "JR貨物",
+  "wp": "ja:JR貨物EF210形電気機関車"
  },
  "jazairaisen": {
   "q": "在来線 のりかえ 新幹線 改札",
-  "w": "在来線"
+  "w": "在来線",
+  "wp": "ja:在来線"
  },
  "jatoukaidou": {
   "q": "N700 Shinkansen Mount Fuji",
-  "w": "東海道新幹線"
+  "w": "東海道新幹線",
+  "wp": "ja:新幹線N700系電車"
  },
  "jatouhoku": {
   "q": "E5 series Shinkansen Hayabusa",
-  "w": "東北新幹線"
+  "w": "東北新幹線",
+  "wp": "ja:新幹線E5系・H5系電車"
  },
  "jahokuriku": {
   "q": "E7 series Shinkansen Kagayaki",
@@ -5842,23 +5882,28 @@
  },
  "jakyuushuus": {
   "q": "Kyushu Shinkansen 800 series",
-  "w": "九州新幹線"
+  "w": "九州新幹線",
+  "wp": "ja:新幹線800系電車"
  },
  "jayamanote": {
   "q": "Yamanote Line E235 train",
-  "w": "山手線"
+  "w": "山手線",
+  "wp": "ja:山手線"
  },
  "jakanjou": {
   "q": "Osaka Loop Line 323 series",
-  "w": "大阪環状線"
+  "w": "大阪環状線",
+  "wp": "ja:JR西日本323系電車"
  },
  "jashounan": {
   "q": "Shonan-Shinjuku Line E233",
-  "w": "湘南新宿ライン"
+  "w": "湘南新宿ライン",
+  "wp": "ja:JR東日本E233系電車"
  },
  "jaseto": {
   "q": "Great Seto Bridge train",
-  "w": "瀬戸大橋線"
+  "w": "瀬戸大橋線",
+  "wp": "ja:瀬戸大橋"
  },
  "jaic": {
   "q": "Suica ICOCA card",
@@ -5866,7 +5911,8 @@
  },
  "jamatagi": {
   "q": "自動改札機 IC Suica",
-  "w": "エリアまたぎ"
+  "w": "エリアまたぎ",
+  "skip": 1
  },
  "jashitetsu": {
   "q": "Hankyu Railway train",
@@ -5878,11 +5924,13 @@
  },
  "jarosenzu": {
   "q": "railway route map Japan station fare",
-  "w": "路線図"
+  "w": "路線図",
+  "wp": "ja:路線図"
  },
  "jananbaa": {
   "q": "JR East station sign numbering JY",
-  "w": "駅ナンバリング"
+  "w": "駅ナンバリング",
+  "wp": "ja:駅ナンバリング"
  },
  "jrfutsuu": {
   "q": "JR local train countryside Japan",
@@ -5890,7 +5938,8 @@
  },
  "jrkaisoku": {
   "q": "JR Chuo Line Rapid E233",
-  "w": "快速"
+  "w": "快速",
+  "wp": "ja:中央線快速"
  },
  "jrshinkaisoku": {
   "q": "JR West 225 series train",
@@ -5898,43 +5947,53 @@
  },
  "jrtokubetsu": {
   "q": "中央特快 E233",
-  "w": "特別快速"
+  "w": "特別快速",
+  "wp": "ja:特別快速"
  },
  "jrtsuukin": {
   "q": "通勤快速 電車 rush hour platform Tokyo",
-  "w": "通勤快速"
+  "w": "通勤快速",
+  "skip": 1
  },
  "jrtokkyuu": {
   "q": "JR limited express train Azusa E353",
-  "w": "特急"
+  "w": "特急",
+  "wp": "ja:JR東日本E353系電車"
  },
  "jrchokutsuu": {
   "q": "Tokyo Metro Tozai Line JR through service E231-800",
-  "w": "直通運転"
+  "w": "直通運転",
+  "wp": "ja:直通運転"
  },
  "jruchimawari": {
   "q": "Yamanote Line platform sign",
-  "w": "内回り"
+  "w": "内回り",
+  "skip": 1
  },
  "jrsotomawari": {
   "q": "Yamanote Line Shibuya platform",
-  "w": "外回り"
+  "w": "外回り",
+  "skip": 1
  },
  "jrnobori": {
   "q": "Japanese station platform sign 上り",
-  "w": "上り"
+  "w": "上り",
+  "skip": 1
  },
  "jrkudari": {
   "q": "Tokyo station shinkansen platform crowd",
-  "w": "下り"
+  "w": "下り",
+  "skip": 1
  },
  "jrkirihanashi": {
   "q": "train coupling uncoupling Japan station",
-  "w": "切り離し"
+  "w": "切り離し",
+  "wp": "ja:増解結"
  },
  "jrwanman": {
   "q": "ワンマン 列車",
-  "w": "ワンマン運転"
+  "w": "ワンマン運転",
+  "file": "File:Minobu-Line 313.jpg"
  },
  "jrunchinbako": {
   "q": "運賃箱",
@@ -5942,19 +6001,23 @@
  },
  "jrdoabotan": {
   "q": "train door button Japan 半自動ドア",
-  "w": "ドアボタン"
+  "w": "ドアボタン",
+  "wp": "ja:半自動ドア"
  },
  "jrmujin": {
   "q": "unstaffed railway station Japan rural",
-  "w": "無人駅"
+  "w": "無人駅",
+  "wp": "ja:無人駅"
  },
  "jrtansen": {
   "q": "single track railway Japan",
-  "w": "単線"
+  "w": "単線",
+  "wp": "ja:単線"
  },
  "jrtsuuka": {
   "q": "passing train station platform Japan express",
-  "w": "通過待ち"
+  "w": "通過待ち",
+  "skip": 1
  },
  "jrhasshahyou": {
   "q": "JR station departure board LED Japan",
@@ -5971,12 +6034,12 @@
  "jrguriin": {
   "q": "JR Green Car train symbol",
   "w": "グリーン車",
-  "wp": "ja:グリーン車"
+  "wp": "ja:JR東日本E231系電車"
  },
  "jrmidori": {
   "q": "みどりの窓口",
   "w": "みどりの窓口",
-  "wp": "ja:みどりの窓口"
+  "file": "File:Kagoshima-Chuo-STA Midorino-Madoguchi.jpg"
  },
  "jrseishun": {
   "q": "青春18きっぷ",
@@ -5985,14 +6048,17 @@
  },
  "jrmiawase": {
   "q": "運転見合わせ 駅",
-  "w": "運転見合わせ"
+  "w": "運転見合わせ",
+  "skip": 1
  },
  "jrfurikae": {
   "q": "Tokyo station crowd delay",
-  "w": "振替輸送"
+  "w": "振替輸送",
+  "skip": 1
  },
  "jrdaiya": {
   "q": "Japanese railway timetable station board",
-  "w": "ダイヤ改正"
+  "w": "ダイヤ改正",
+  "skip": 1
  }
 }

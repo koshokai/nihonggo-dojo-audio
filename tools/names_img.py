@@ -71,7 +71,10 @@ def get(url, tries=12):
 
 def api(params):
     d = get('https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode({**params, 'format': 'json', 'formatversion': 2}))
-    return json.loads(d) if d else {}
+    r = json.loads(d) if d else {}
+    if r.get('error'):   # 限流时有的接口不返回 429，而是 200 + error（看起来像「没有结果」）
+        print('  接口错误：', r['error'].get('code'))
+    return r
 
 
 def info(titles):
